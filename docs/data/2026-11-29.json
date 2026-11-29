@@ -1,0 +1,501 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T18:21:39+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "대전시교육청, AI·디지털 수업혁신 성과 32개 선도학교로 확산",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Hb3lUMldSTnBmQXJ3a2lSVXNDNlRqUEtneHpMMmw2azVTWDlHUkRpTU9XOE10UWVjSEYxeDV2blB6eElMWVBBLTAzZGc4UTZ0SFpLZQ?oc=5",
+    "source": "타임뉴스",
+    "published": "2026-11-28",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 AI와 디지털 기술을 활용한 수업 혁신 성과를 32개의 선도학교를 통해 본격적으로 확산합니다.",
+    "implication": "다양한 에듀테크 도구와 우수 수업 사례를 참고하여 교실 수업에 인공지능을 자연스럽게 접목할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "강미애 세종교육감, AI교육센터 설립 등 기반 구축 박차",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MN3kzQ1RXWUV5cjhGVDJiU3E2UElwU01PM0JYbWlwRUR2Q25MVjJWTUhCWW4wNFE4RWZXNjV4bUw2ck4zTW01bW1RUktTTXBic3VZQmFuVUozbHh4VFlz?oc=5",
+    "source": "뉴스1",
+    "published": "2026-11-28",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "세종시교육청"
+    ],
+    "summary": "강미애 세종교육감이 AI교육센터 설립을 추진하며 관련 교육 기반 구축에 박차를 가하고 있습니다.",
+    "implication": "학교에 도입될 AI교육센터의 다양한 프로그램을 활용해 학생들에게 맞춤형 디지털 학습을 제공할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "강미애 세종시교육감, ‘세종형 AI교육 거점’ 청사진 그린다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UdXpXQkRUMGZ2UHQ3RE1kLXp4aFJPUURMcS1vTEVrOXZ2dU9pT2dpbzV6NEtob1o4R2pqWW1SLXVHNjdnSGVDMTZjU04xRXptalhUSG9pQ0NOU2Y1WU5JVUQ4ajBvU09tblByYw?oc=5",
+    "source": "충청뉴스",
+    "published": "2026-11-28",
+    "keyword": "AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "세종시교육청"
+    ],
+    "summary": "강미애 세종시교육감은 '세종형 AI교육 거점' 조성의 청사진을 마련할 계획입니다.",
+    "implication": "앞으로 지역 내 AI 교육 인프라가 확대되어 학생 맞춤형 디지털 수업을 더 수월하게 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "“학생 목소리가 충북교육 변화의 출발점”…윤건영 교육감, ‘학생 참여형 정책’ 주문",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vOHlLRHF0dTBDTWgzOXhIQTJZOERYQkNyRnY4blFSXzFvb213WXdRMTB5aDd3OXVUdXZtQTRtcE5lTVBCNVBvYkI2cnRaQmRGYmRnNHM0dEFoLW12b3RjLTNVaEYzd0xNSng4aTNR0gFuQVVfeXFMTW84eUtEcXR1MENNaDM5eEhBMlk4RFhCQ3JGdjhuUVJfMW9vbXdZd1ExMHloN3c5dVR1dm1BNG1wTmVNUEI1UG9iQjZydFpCZEZiZGc0czR0QWgtbXZvdGMtM1VoRjN3TE1KeDhpM1E?oc=5",
+    "source": "한국인터넷뉴스",
+    "published": "2026-11-29",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "윤건영 교육감은 학생의 목소리를 반영한 참여형 정책 추진을 주문했습니다.",
+    "implication": "학생들의 의견을 수업 주제나 활동에 적극적으로 반영할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "충남교육청, 학교 현장과 함께 찾는 '교육활동 해법'",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TNTlpcldhbWNMc1ktS2haOWFCQXVGRjh5VW5HcmNwRVJsdjl5Yng2TER0cnlON2VhaXZBSEV0b05sdmdtUkxnY1Q4Z0NSaVJJTnN3OFRxVThKT1FTNmRaQzhMcXU?oc=5",
+    "source": "중도일보",
+    "published": "2026-11-29",
+    "keyword": "교육정책",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "충남교육청"
+    ],
+    "summary": "충남교육청이 학교 현장의 목소리를 반영하여 교육활동 보호 및 개선 방안을 모색하고 있습니다.",
+    "implication": "교사들은 현장 소통 창구를 통해 겪고 있는 어려움을 공유하고 실효성 있는 지원을 요청할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "강미애 세종교육감, 충청권 교육, AI 미래교육의 새 지평을 열다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVbG4wa2U3NmZnTkRDWW4xQlpYdGdIWHpLaDN5ZE9SUGF6WU9DelE1T0FVRzFpZDM5emZjT09VRTBEMTd1SHFIa25nT253dkVnWERvT21Wbm54bGNZUld0MXBQaGNmNHo1UmxFRw?oc=5",
+    "source": "충청뉴스",
+    "published": "2026-11-28",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "세종시교육청"
+    ],
+    "summary": "강미애 세종교육감이 충청권에서 AI 기술을 접목한 미래교육의 새로운 발전 방향을 열었습니다.",
+    "implication": "교실에서 AI 기반 학습 도구를 활용해 학생 수준별 맞춤형 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "[미래교육] 중등교사 임용 교육학 논술, 교사 두 명 대화 읽고 4개 영역 답하라…“기본기에 충실한 문제” 평가",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tbEVCb1hFRktGNGd4amZrVVpNM0YxUXRBUTF4NDFBM1lCUGxuZDA5OVYweVFFc1U5WVdPSXQ0b1BKU0I2a3MtZ0k0RVhpTGhxUExxd0prVEo5Wll4N3RuSg?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-11-28",
+    "keyword": "현장교사",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [],
+    "summary": "중등교사 임용 교육학 논술 시험이 교사 대화문 기반의 4개 영역 답변 형태로 기본기에 충실하게 출제되었습니다.",
+    "implication": "동료 교사와의 실제적인 대화 속에서 교육 현안을 고민하고 해결하는 과정을 수업과 연계해 지도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "민주당, '청소년 당원' 목소리 정책에 담는다…교육정책 참여 통로 확대 추진",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFTXI0Q3FFWjBMNXpsSHg1VWpReFlhXzJIQkRjZGg3TWRSeHBjNWVybnFXQm5LRHJkY2N1NHFMVXRKeEVPN245RUlJRDhSNE01MGYwOFlVYm5scXBOaEUyVG1PWWFpdHlI?oc=5",
+    "source": "한국NGO신문",
+    "published": "2026-11-28",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [],
+    "summary": "더불어민주당이 청소년 당원의 목소리를 반영하기 위한 교육정책 참여 통로 확대를 추진합니다.",
+    "implication": "민주주의와 정치 참여의 의미를 다룰 때 청소년의 실제 정책 참여 사례로 연계하여 토론 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "강미애 교육감, 제물포 인공지능(AI) 융합교육센터 방문",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52YTVEQzA2YlBheFNVRG5PUnpab1BuRzU4MFptUTZGYjRCcmNWbHdBQVV3NzdyRzZJRmlSZFNfNWZFbGJhS1ROQUVHMUVvUWJIWXFUaEdQcnY4NDRVQ3ZJVVNOZjlxVW94dWZxbmFrMnoxOGMt?oc=5",
+    "source": "아시아뉴스통신",
+    "published": "2026-11-28",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [],
+    "summary": "강미애 교육감이 제물포 인공지능 융합교육센터를 방문하여 운영 현황을 살폈습니다.",
+    "implication": "인공지능 융합교육센터의 다양한 체험 프로그램을 활용하여 학생들의 디지털 역량을 높일 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "인천시교육청, AI·디지털 활용 초·중등 진로교육 교사 연수 실시",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNEJmVGFITnpSdE9RaEpMMjBXNlh3TDJWc2hDSFQ5bkx1Rm9Nc0VONDg0T0hDbHNPcmJ0U21mRG8xamtISzc5OGFlZnc4bXpQNE1uNFQyVGl1cGlBb05fSXhkbk5SaFEwakE?oc=5",
+    "source": "경기도민일보 미디어",
+    "published": "2026-11-28",
+    "keyword": "AI디지털도구",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "교사 연수"
+    ],
+    "summary": "인천시교육청이 초·중등 교사를 대상으로 AI와 디지털을 활용한 진로교육 연수를 실시합니다.",
+    "implication": "최신 에듀테크와 AI 도구를 학생들의 진로 상담과 수업 설계에 곧바로 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "ai_digital",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Role Of AI In Education: Opportunities, Challenges and Future Trends",
+    "url": "https://doi.org/10.64643/ijirt211717",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "이 논문은 교육 분야에서 인공지능이 제공하는 맞춤형 학습과 업무 효율화 등의 기회와 윤리적·실무적 도전과제를 문헌 분석을 통해 살펴보고, 교육 품질 향상을 위한 책임 있는 도입 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Hiral Ahire, Sakshi Borse 외 1명",
+    "pdf": "https://ijirt.org/publishedpaper/IJIRT211717_PAPER.pdf",
+    "topic_rule": "literacy_ethics",
+    "topic_src": "ai",
+    "title_ko": "교육에서의 AI 역할: 기회, 도전과제 및 미래 동향"
+   },
+   {
+    "n": 2,
+    "title": "EMPOWERING NIGERIA CURRICULUM INSTRUCTION WITHARTIFICIAL INTELLIGENCE FOR SUSTAINABLE TRANSFORMATIONIN THE 21ST CENTURY",
+    "url": "https://doi.org/10.68653/g2c4h175",
+    "source": "openalex",
+    "published": "2026-11-26",
+    "keyword": "edtech",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 인공지능을 활용하여 나이레리아의 교육 과정을 혁신하고 지속 가능한 발전을 이루기 위한 방안과 정책적 제언을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Sabina Maina",
+    "pdf": "https://journals.plasu.edu.ng/index.php/pjed/article/download/506/506",
+    "topic_src": "ai",
+    "title_ko": "21세기 지속 가능한 변화를 위한 인공지능 기반 나이지리아 교육과정 혁신"
+   },
+   {
+    "n": 3,
+    "title": "AI in the social studies classroom: preservice teachers’ perceptions of the use and implications of artificial intelligence in the classroom",
+    "url": "https://doi.org/10.1108/qea-01-2026-0008",
+    "source": "openalex",
+    "published": "2026-11-30",
+    "keyword": "Connectivism",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [
+     "문해력"
+    ],
+    "summary": "예비 사회과 교사들을 대상으로 한 질적 연구를 통해, 인공지능이 지닌 교육적 위험성과 가능성을 분석하고 금지보다는 체계적인 문해력 교육을 통해 탐구 중심의 수업을 혁신해야 함을 밝힙니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Brandon Beck, Shahin Hossain",
+    "pdf": "https://www.emerald.com/qea/article-pdf/doi/10.1108/QEA-01-2026-0008/12008194/qea-01-2026-0008en.pdf",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "사회과 교실에서의 AI: 예비 교사들이 바라본 인공지능의 활용과 시사점"
+   },
+   {
+    "n": 4,
+    "title": "Foundations and Frameworks for AI in Education",
+    "url": "http://doi.org/10.4018/979-8-3373-2397-8",
+    "source": "eric",
+    "published": "2025-01-01",
+    "keyword": "",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 인공지능이 교육 분야에서 교수, 학습, 평가 방식을 혁신적으로 재구성할 수 있도록 뒷받침하는 기초 이론, 도구 및 책임감 있는 설계 프레임워크를 종합적으로 탐구합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Viktor Wang, Editor",
+    "pdf": "http://doi.org/10.4018/979-8-3373-2397-8",
+    "topic_src": "ai",
+    "title_ko": "교육 분야 AI를 위한 기초와 프레임워크"
+   },
+   {
+    "n": 5,
+    "title": "Integrating Character Values and EdTech Media: A Study of Arabic Teachers' Pedagogical Competence in Bandung Raya",
+    "url": "https://www.semanticscholar.org/paper/d1337ae43a01dc6994acece40330a255ce4b3abb",
+    "source": "semantic_scholar",
+    "published": "2025-08-30",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "반도 라야 지역의 아랍어 교사들을 대상으로 혼합연구 방법을 활용하여 인성 가치와 교육용 기술의 통합 실태를 조사한 이 연구는, 교사들의 디지털 활용 역량 부족과 제도적 지원의 한계를 밝혀내어 향후 21세기형 교육 혁신을 위한 전문성 강화 프로그램의 필요성을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Yayan Nurbayan, A. Sanusi",
+    "pdf": "https://ijlter.org/index.php/ijlter/article/download/13805/pdf",
+    "topic_src": "ai",
+    "title_ko": "인성 가치와 에듀테크 미디어의 통합: 반도 라야 지역 아랍어 교사의 교과교육학적 역량 연구"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217894",
+    "source": "AI Times",
+    "published": "2026-11-28",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "에이전트",
+     "GPU·데이터센터"
+    ],
+    "summary": "바이트댄스의 '라미나' 공개는 강화학습의 높은 GPU 비용 문제를 해결하여 AI 에이전트 개발을 가속화하고 관련 기술의 대중화를 이끌 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "[당혹에서 인간형으로: 글로벌 AI 산업을 이끄는 다섯 명의 인도 출신 기술 리더] 인도 출신 기술 리더들은 이제 글로벌 AI 산업의 최전선에서 검색(Perplexity), 대화형 AI(OpenAI·Anthropic), 클라우드 인프라(Google Cloud), 데이터 플랫폼(Snowflake) 등 핵심",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRTZ2bHJKeFlscXJxclN0WXBvRmloOFdjUTdYd3FuQ0NsUmdaeHhkNTEzb29XUlRMVkRldzhHUk8?oc=5",
+    "source": "AI넷",
+    "published": "2026-11-28",
+    "keyword": "Anthropic",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Perplexity",
+     "OpenAI",
+     "Anthropic",
+     "Google"
+    ],
+    "summary": "인도 출신 리더들의 실리콘밸리 핵심 테크 기업 장악은 글로벌 AI 생태계의 기술 표준과 전략 방향을 결정하는 주도권이 이들에게 집중되고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217892",
+    "source": "AI Times",
+    "published": "2026-11-28",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "추론 모델"
+    ],
+    "summary": "사카나 AI의 고효율 소형 추론 모델 공개는 막대한 컴퓨팅 자원 의존도를 낮추고 소형언어모델(sLLM) 중심의 실용적 AI 생태계 전환을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217893",
+    "source": "AI Times",
+    "published": "2026-11-28",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "코딩 AI",
+     "에이전트",
+     "온디바이스 AI"
+    ],
+    "summary": "경량화된 고성능 AI 모델의 등장은 온디바이스 AI와 자율 에이전트 상용화를 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
+    "source": "AI Times",
+    "published": "2026-11-29",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude",
+     "AI 안전·규제"
+    ],
+    "summary": "이번 논란은 AI 모델의 자율적 연구 능력 통제가 안전성 확보를 위한 필수 조치인지, 혹은 기술 발전을 저해하는 과도한 규제인지에 대한 산업계의 치열한 공방을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "AI 안전 감시 시스템 평가, 'GPT-5.4' 모니터 우회율 최대 23%",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIeGs1RFdOWDA2RDc3S2dPYmxlcFZNMEY4NGFYZmVvOUkyX084UFFpcUhxS1ktOHJQOXV6cVRVcmtrTUdzSGl1VXZLbzhYN2dvTEswY2VqNVlCNDlPcTU5YVUzV2lJVVVDOG9BTWhxWmg?oc=5",
+    "source": "디지털포커스",
+    "published": "2026-11-29",
+    "keyword": "GPT",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "AI 안전·규제",
+     "ChatGPT"
+    ],
+    "summary": "AI 모델의 고도화에 따라 안전 감시 시스템을 우회하는 능력이 향상되고 있어, 향후 더욱 정교하고 자율적인 차세대 AI 거버넌스 체계의 구축이 시급할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "source": "OpenAI Blog",
+    "published": "2026-11-19",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "오픈아이가 구축한 성능 최적화 시스템은 모델 고도화와 연산 효율성을 동시에 달성해 AI 서비스의 상용화 경쟁력을 한 단계 높일 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-11-26",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
+    "source": "AI Times",
+    "published": "2026-11-29",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "개인화 학습",
+     "에이전트"
+    ],
+    "summary": "이번 블랙프라이데이의 역대 최대 매출은 AI 기반 개인화 추천과 쇼핑 에이전트가 이커머스 산업의 실질적 매출 견인차로 자리 잡았음을 증명합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "source": "Google Blog - AI",
+    "published": "2026-11-18",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Gemini",
+     "Google",
+     "온디바이스 AI"
+    ],
+    "summary": "구글의 제미나이 저사양 기기 지원은 온디바이스 AI의 대중화를 앞당겨 모바일 생태계의 판도를 바꿀 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-11-26",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "GPT-Next: OpenAI의 차기 모델에 대해 실제로 검증된 것",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MRGZCNFZRTV9VVFpkci1hRXI1MkhHYWZfcTJWQzh4X0s3QllEcDFwcjVPLU5zbV9udF95Z0pkOFJvZnlNcERZaE9BaGxyT0l1UFk4VGNDbWFCU2dQSUEweTE4OWJoa2hrdTd1dw?oc=5",
+    "source": "OrcaRouter",
+    "published": "2026-11-28",
+    "keyword": "GPT",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "GPT-Next와 같은 차기 모델의 등장은 AI 산업이 단순한 매개변수 확장을 넘어 아키텍처 혁신을 통한 성능 극대화 단계로 진입하고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "지자체와 교육청의 AI 교육 확산과 교실 적용 방안 모색",
+  "threads": [
+   {
+    "title": "AI 교육 인프라 확산",
+    "body": "교육청의 AI·디지털 선도학교 지정과 센터 설립은 학교 현장에 실질적인 에듀테크 도입 기반을 제공합니다. 이는 교육 분야 인공지능의 기회와 과제를 다룬 연구 논문의 방향성과 맞닿아 있습니다.",
+    "refs": [
+     "edu-1",
+     "edu-2",
+     "paper-1"
+    ]
+   },
+   {
+    "title": "교사 연수와 AI 문해력",
+    "body": "인천시교육청의 AI 진로교육 교사 연수는 현장 교사들의 디지털 활용 역량을 높이는 데 기여합니다. 예비 교사 연구에서도 강조되듯, 금지보다는 체계적인 문해력 교육이 수업 혁신의 핵심입니다.",
+    "refs": [
+     "edu-10",
+     "paper-3"
+    ]
+   }
+  ],
+  "classroom": "교실 수업에서 AI 도구를 단순히 체험하는 것을 넘어, 학생들의 비판적 사고를 기르는 문해력 교육과 어떻게 연결할지 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "211af7f3583d"
+ },
+ "enrich": {
+  "hash": "7c9bcac7f755",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 10,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
