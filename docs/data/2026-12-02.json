@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T03:05:45+09:00",
+ "generated_at": "2026-12-02T04:11:48+09:00",
  "sections": {
   "edu": [
    {
@@ -45,14 +45,13 @@
     "source": "아주경제",
     "published": "2026-12-01",
     "keyword": "교육혁신",
-    "topic": "ai_digital",
+    "topic": "classroom",
     "kind": "opinion",
     "entities": [],
     "summary": "AI를 이용한 시험 부정 사태의 해결책은 자기 주도적인 교육 혁신에 있다는 내용입니다.",
     "implication": "학생 스스로 학습 과정을 설계하고 평가하는 자기 주도적 활동을 수업에 도입할 수 있습니다.",
     "ai": true,
     "dup_of": "2026-12-01",
-    "topic_rule": "classroom",
     "topic_src": "ai"
    },
    {
@@ -79,14 +78,13 @@
     "source": "파이낸셜뉴스",
     "published": "2026-12-01",
     "keyword": "교육정책",
-    "topic": "teacher",
+    "topic": "policy",
     "kind": null,
     "entities": [],
     "summary": "현장 교사들이 직접 연구한 교실 속 교육 문제 해결법이 실제 교육정책으로 반영됩니다.",
     "implication": "교사들은 현장 연구 사례를 참고하여 자신만의 수업 개선 아이디어를 시도할 수 있습니다.",
     "ai": true,
     "dup_of": "2026-12-01",
-    "topic_rule": "policy",
     "topic_src": "ai"
    },
    {
@@ -201,7 +199,7 @@
     "dup_of": "2026-12-01",
     "topic_rule": "learning_sci",
     "topic_src": "ai",
-    "title_ko": "유치원 교육 기술 통합: 학습 몰입에 미치는 영향"
+    "title_ko": "유치원 교육 기술 통합: 학습 참여도에 미치는 영향"
    },
    {
     "n": 2,
@@ -223,7 +221,7 @@
     "pdf": "https://journals.ipsintelligentsia.com/humanities-arts-social-sciences/index.php/ije/article/download/70/55",
     "dup_of": "2026-12-01",
     "topic_src": "ai",
-    "title_ko": "나이지리아 북서부 맞춤형 교실 수업을 위한 가상 언어 튜터로서 생성형 AI 챗봇의 교수학습 효율성"
+    "title_ko": "나이지리아 북서부 차별화된 교실 수업을 위한 가상 언어 튜터로서 생성형 AI 챗봇의 교수학습 효율성"
    },
    {
     "n": 3,
@@ -243,7 +241,7 @@
     "dup_of": "2026-12-01",
     "topic_rule": "assessment",
     "topic_src": "ai",
-    "title_ko": "AI 기반 교실 탐색: 교수법, 평가, 학생 참여의 전환"
+    "title_ko": "인공지능 기반 교실 탐색: 교수법, 평가 및 학생 참여의 전환"
    },
    {
     "n": 4,
@@ -264,7 +262,7 @@
     "pdf": "https://www.nature.com/articles/s41599-026-09737-w_reference.pdf",
     "dup_of": "2026-12-01",
     "topic_src": "ai",
-    "title_ko": "전환기의 교수: 리비아 국제 고등학교의 ICT 통합, 교사 역량, 탐구 공동체"
+    "title_ko": "전환기의 수업: 리비아 국제 고등학교의 ICT 통합, 교사 역량 및 탐구 공동체"
    },
    {
     "n": 5,
@@ -283,7 +281,7 @@
     "pdf": "https://zenodo.org/records/24461832/files/3.%20Ak%20et%20al%20ID%20506,%20431-457.pdf",
     "dup_of": "2026-12-01",
     "topic_src": "ai",
-    "title_ko": "튀르키예 영어교육에서의 연극과 즉흥 활동: 교실 상호작용에서 학습자 주체성으로"
+    "title_ko": "튀르키예 영어 교육에서의 연극과 즉흥 활동: 교실 상호작용에서 학습자 주체성까지"
    }
   ],
   "tech": [
@@ -449,7 +447,7 @@
     "source": "AI넷",
     "published": "2026-12-01",
     "keyword": "생성AI",
-    "topic": "industry",
+    "topic": "usecase",
     "kind": null,
     "entities": [
      "ChatGPT",
@@ -518,7 +516,7 @@
  "enrich": {
   "hash": "4a86983c4c38",
   "model": "gemini-3.5-flash-lite",
-  "topics": 15,
+  "topics": 13,
   "title_ko": 5,
   "summaries": 0
  }
