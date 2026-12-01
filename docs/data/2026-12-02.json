@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T04:56:17+09:00",
+ "generated_at": "2026-12-02T06:41:05+09:00",
  "sections": {
   "edu": [
    {
@@ -243,7 +243,7 @@
     "dup_of": "2026-12-01",
     "topic_rule": "assessment",
     "topic_src": "ai",
-    "title_ko": "인공지능 기반 교실 탐색: 교수법, 평가, 학생 참여의 변화"
+    "title_ko": "AI 중심 교실 탐색: 교수법, 평가 및 학생 참여의 변화"
    },
    {
     "n": 4,
@@ -264,7 +264,7 @@
     "pdf": "https://www.nature.com/articles/s41599-026-09737-w_reference.pdf",
     "dup_of": "2026-12-01",
     "topic_src": "ai",
-    "title_ko": "전환기의 교육: 리비아 국제 고등학교의 ICT 통합, 교사 역량 및 탐구 공동체"
+    "title_ko": "전환기의 수업: ICT 통합, 교사 역량, 그리고 리비아 국제 고등학교의 탐구 공동체"
    },
    {
     "n": 5,
@@ -283,7 +283,7 @@
     "pdf": "https://zenodo.org/records/24461832/files/3.%20Ak%20et%20al%20ID%20506,%20431-457.pdf",
     "dup_of": "2026-12-01",
     "topic_src": "ai",
-    "title_ko": "튀르키예 영어 교육에서의 연극과 즉흥 연기: 교실 상호작용에서 학습자 주체성까지"
+    "title_ko": "튀르키예 영어 교실의 연극과 즉흥 활동: 교실 상호작용에서 학습자 주체성으로"
    }
   ],
   "tech": [
