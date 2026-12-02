@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T08:20:10+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "암기식 교육 넘어 탐구·사고력 중심으로… 충남교육청, IB 전문교원 양성 박차",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrc3JJZjZSUFpmVUIzSXU1M0Q0V0szc2dqeFRJUm85di1sUnEzY1lPQzdvOHRTSkhLWUNBSUd1ZDdUMUFUN0NSMnRCVjZSU2NkQ0FZNzhuOFNNbXRNNUViYWtTMDFadnBrVkRv?oc=5",
+    "source": "현대경제",
+    "published": "2026-12-02",
+    "keyword": "교육혁신",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "충남교육청",
+     "IB"
+    ],
+    "summary": "충남교육청이 암기식 교육에서 벗어나 탐구와 사고력 중심의 IB 교육을 위해 전문교원 양성에 나섰습니다.",
+    "implication": "암기 위주 수업을 지양하고 학생이 주도적으로 질문하고 탐구하는 활동 중심 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "안민석 교육감 \"생성형 AI 활용 제한 의견 많아…국제포럼서 방향 결정\"",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WSm5DZVQ5d2w4ek95NnJnR1J5blBMQnAzeTU5ZGNVVnppNmRBTDAzaHpWTXhJN0JpU2xnWWJ5ZjNrS1I0aXpDcXFhOU5OVlJWaF9zbUNtWng2bEZYOURVdFo1UTlBa0xTZEHSAW9BVV95cUxQMktBeUFRN1Z3Z09kSUlhNDBDUkVZYXRLMXctc2pOODVsVmVISkR1RW1GVS14R2xQNEMwNk5sM3B2RUpnQ3RnNFZGY2RPcEFjUmlPeXFFVjFJV0xaOFA4OXBhRGs0aWpEdG93Tlg2VEk?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-02",
+    "keyword": "생성형AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "안민석 교육감이 생성형 AI 활용 제한 의견을 수렴해 국제포럼에서 방향을 결정한다고 밝혔습니다.",
+    "implication": "교사는 향후 가이드라인에 맞춰 교육적 효과가 높은 생성형 AI 활용 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-01",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "경남교육청, 교감·교장 현장 목소리 담아 교육정책 개선",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fM1NTa2p2VGhvb3VCSUdfMWxrYTE3aHFmUmhfNVl3M3AwbU5iZXhSWlc5eWM2UkppdVZSbnpKbmplR2pOLUM0UGFpcmhBaXh4Qk9RWDRkci1rM00teHczOUtoaTlVMnN6REYzSnZn?oc=5",
+    "source": "전국매일신문",
+    "published": "2026-12-02",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청은 교감과 교장의 현장 의견을 수렴하여 교육정책을 개선할 예정입니다.",
+    "implication": "관리자의 정책 소통 창구를 활용하여 학교 현장의 어려움을 교육행정에 건의할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "교육감협의회, 교육교부금 개편 강력 반발…\"교육현장 호소 외면\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uS3VkNmtVQmx0N214a05kZ2FjYVFEV3RfMXBSQlcwNkpuZjdUYlJiajFOTFYxWkxobDdzMkFSZ1N2S0lrMUFJWUpUMEtjQTB2U2UxdFhhTHJfMVVIUkozUdIBYEFVX3lxTE1uS3VkNmtVQmx0N214a05kZ2FjYVFEV3RfMXBSQlcwNkpuZjdUYlJiajFOTFYxWkxobDdzMkFSZ1N2S0lrMUFJWUpUMEtjQTB2U2UxdFhhTHJfMVVIUkozUQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-02",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "교육 예산"
+    ],
+    "summary": "교육감협의회가 정부의 교육교부금 개편 추진에 대해 교육현장의 목소리를 외면한다며 강력히 반발했습니다.",
+    "implication": "교육 예산과 정책 변화가 학교 현장에 미치는 영향을 주제로 학생들과 토론 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "IB 전문교원 양성으로 미래교육 혁신 기반 강화",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRU83dHpZR2xfekRQdGhIVzVjaXZiTTVPMllXVlYyTk8wLXJJa0FOMlpnYlNxcW05dy1DdUFuSk1IemxUWEZYMkJHRm8yT0k4LTV0dVlEdENkMllISTlsMzdocUF2ZmJrZXNDRGxn?oc=5",
+    "source": "금산중앙신문방송",
+    "published": "2026-12-02",
+    "keyword": "교육혁신",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "IB"
+    ],
+    "summary": "금산중앙신문방송은 IB 전문교원을 양성하여 미래교육 혁신 기반을 강화하고 있습니다.",
+    "implication": "교사들은 IB 프로그램의 탐구 중심 수업 설계와 평가 방식을 실제 교실 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "대전시교육청, 6개교 학교공간혁신사업 완료…사용자 중심 미래교육 환경 조성",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xcDJrUWR4NlMyZ1ZIbGVJaXNpY2ZyV2VWZDBLTkk5bmctQ0pvWGZQWmxmeUdEV3U1eTJRLWZZTTJnaEhZelE?oc=5",
+    "source": "뉴스충청인",
+    "published": "2026-12-02",
+    "keyword": "교육혁신",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 6개교의 학교공간혁신사업을 완료하여 사용자 중심 미래교육 환경을 조성했습니다.",
+    "implication": "새롭게 단장된 혁신 공간을 활용하여 학생 중심의 다양한 모둠 활동과 창의적인 프로젝트 수업을 진행할 수 있습니다.",
+    "ai": true
+   },
+   {
+    "n": 7,
+    "title": "2028학년도 약술형 논술 확대… 201약술형논술전문학원, 맞춤형 입시 전략 강화",
+    "url": "https://www.lecturernews.com/news/articleView.html?idxno=214849",
+    "source": "한국강사신문",
+    "published": "2026-12-02",
+    "keyword": "",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [
+     "사교육",
+     "수능·대입"
+    ],
+    "summary": "2028학년도 대입에서 약술형 논술이 확대됨에 따라, 201약술형논술전문학원은 맞춤형 전략과 교육과정을 강화하고 있습니다.",
+    "implication": "중위권 학생들의 수도권 대학 진학을 돕기 위해 교과 중심의 짧은 서술형 답안 작성 연습과 피드백 과정을 지도에 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "울산교육청 ‘생태전환 교육정책 협력망’ 출범",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HQTlxbndJaHpFSVVKM3JwdzQ2bHFySTJYUnZyZ0Q5amtkdnFjQ1J5UTI0dVRNcWFPNjYzbEFsMUVwQ19IUXVHNVk1djloQUpiZFRSU05oTllRS0FxTi1oWjlENHA3LXdyWTFQZw?oc=5",
+    "source": "경상일보",
+    "published": "2026-12-02",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "울산시교육청"
+    ],
+    "summary": "울산교육청이 생태전환 교육의 활성화를 위해 '생태전환 교육정책 협력망'을 출범했습니다.",
+    "implication": "지역 기관과 연계한 생태 체험 프로그램을 수업에 직접 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "경남교육청, '학생 사고력 지키는 AI 교육' 관리자 연수",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tdDRXMTdySWt2UGZMakh1dmJMVzI2anljQ1RxeVQ1VWRkYjgwamt2cXpWYmMwOTgxTk9TU3VBOXNBQlJsR0JJb3NqdV9rYXRpR2NFSWFZckstU2JRbl9hZ0dLU1FaQk1nRENZeTI3T2tyd9IBdkFVX3lxTE1MSDU0TDBuWDI3dmJWTnpIdEJHU2ROcDNzMmQxTl93QmN3MTJJcHpydDRoUlhOYWRPeUhGcFBYNldSYnZZNENTUWZvVzdHUVdxMXA2aE9FUkhXTjhwMXpzckxLejAxWjR6Mi1jVi11M3pFQU9uM1E?oc=5",
+    "source": "LG헬로비전",
+    "published": "2026-12-02",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청은 학생의 사고력을 보호하는 인공지능 교육을 위해 학교 관리자 연수를 개최했습니다.",
+    "implication": "교사는 AI 도구를 수업 보조 수단으로 활용하여 학생들이 비판적 사고력을 기르도록 지도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "인천시교육청, 학교로 찾아가는 AI 체험 페스티벌 운영",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rUEhYaFZEa3d3U1h6N01SWWZMdEZOWFE5UTJDbVJrYWtMM3RXYjg1RHFVNGd1X2YwZXZ1dTFOaklUaGRlalFfMUFJaENzOFlvb3NjZEpRSHpRSDlqbTM3RTVoa1Y?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-02",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "인천시교육청"
+    ],
+    "summary": "인천시교육청이 학교를 직접 방문하여 학생들을 대상으로 인공지능(AI) 체험 페스티벌을 운영합니다.",
+    "implication": "교사는 이번 행사를 학교 교육과정과 연계하여 학생들에게 실질적인 AI 체험 기회를 제공할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "The Impact of Artificial Intelligence on Personalized Learning in Higher Education: A Systematic Review",
+    "url": "https://www.semanticscholar.org/paper/4cd21ebe1d9b38864c521f5e831ac926a64c0131",
+    "source": "semantic_scholar",
+    "published": "2025-03-26",
+    "keyword": "",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "개인화 학습",
+     "교사 연수"
+    ],
+    "summary": "본 체계적 문헌고찰 연구는 PRISMA 지침에 따라 45편의 연구를 분석하여 고등교육에서 인공지능이 개인화된 학습과 학생 참여도를 향상시키고 교육 성과를 최적화함을 밝혔으며, 윤리적 문제와 교사 연수 등의 과제를 해결하여 교육 혁신을 이룰 수 있음을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Carlos Merino-Campos",
+    "pdf": "https://www.mdpi.com/2813-4346/4/2/17/pdf?version=1743008311",
+    "topic_src": "ai",
+    "title_ko": "고등교육에서 인공지능이 맞춤형 학습에 미치는 영향: 체계적 문헌고찰"
+   },
+   {
+    "n": 2,
+    "title": "Teacher Competence and Training Needs Analysis for the DigiSET Academy. DigiSET Deliverable 2.1 (submitted)",
+    "url": "https://doi.org/10.3217/7e86v-hhy36",
+    "source": "openalex",
+    "published": "2026-11-30",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [
+     "교사 연수"
+    ],
+    "summary": "이 논문은 8개 유럽국의 문헌 연구, 설문조사, 초점집단 면접을 결합하여 교사들의 디지털·AI·지속가능성 역량과 교육 수요를 분석하고, 이를 바탕으로 통합 교사 연수 프로그램의 설계 요건을 도출합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Sandra Schön, Erina Guraziu 외 1명",
+    "pdf": "https://repository.tugraz.at/records/kkf72-2p554/files/DigiSET_WP2_D21-final.pdf",
+    "topic_src": "ai",
+    "title_ko": "DigiSET 아카데미를 위한 교사 역량 및 연수 수요 분석: DigiSET 결과물 2.1"
+   },
+   {
+    "n": 3,
+    "title": "Using an adaptive learning tool to improve student performance and satisfaction in online and face-to-face education for a more personalized approach",
+    "url": "https://www.semanticscholar.org/paper/0937113c16be93e9414e9a5e8b698e06b36f293a",
+    "source": "semantic_scholar",
+    "published": "2024-02-05",
+    "keyword": "",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "대학 통계 수업에서 적응형 학습 도구의 도입 효과를 분석한 결과, 수업 방식과 무관하게 학생들의 학업 성취도를 향상시키고 개인화된 교육에 기여함을 확인했습니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "M. Contrino, Maribell Reyes-Millán 외 1명",
+    "pdf": "https://slejournal.springeropen.com/counter/pdf/10.1186/s40561-024-00292-y",
+    "topic_src": "ai",
+    "title_ko": "온·오프라인 교육에서 맞춤형 접근을 위한 적응형 학습 도구 활용과 성취도 향상"
+   },
+   {
+    "n": 4,
+    "title": "Implementing Competency-Based Education Through the Personalized Monitoring of Primary Students’ Progress and Assessment",
+    "url": "https://www.semanticscholar.org/paper/5bbd25ca7a96b8363e11003599bf7384b024a357",
+    "source": "semantic_scholar",
+    "published": "2025-02-18",
+    "keyword": "",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "초등학생을 대상으로 한 질적 내용 분석을 통해 역량 중심 교육에서 지속적인 진도 모니터링과 평가가 학생의 자기 성찰과 학습 책임감을 길러 전인적 발달에 기여함을 밝힙니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Jovita Ponomariovienė, D. Jakavonytė-Staškuvienė 외 1명",
+    "pdf": "https://www.mdpi.com/2227-7102/15/2/252/pdf?version=1739857321",
+    "topic_src": "ai",
+    "title_ko": "초등학생 학습 진도 및 평가의 개인화 모니터링을 통한 역량 중심 교육 구현"
+   },
+   {
+    "n": 5,
+    "title": "Handbook of Generative AI in Education: Integrating Research into Practice",
+    "url": "https://doi.org/10.1007/978-3-032-24819-0",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "agentic AI",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "이 논문은 교육 분야에서 생성형 인공지능의 책임 있는 활용을 위한 기초 이론, 평가 방법, 윤리적 과제를 종합하여 효과적인 교수·학습 혁신 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Michael C. Mayrath, Editor 외 4명",
+    "pdf": "https://doi.org/10.1007/978-3-032-24819-0",
+    "topic_src": "ai",
+    "title_ko": "교육 분야의 생성형 AI 핸드북: 연구와 현장의 통합"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218034",
+    "source": "AI Times",
+    "published": "2026-12-02",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "로봇·휴머노이드"
+    ],
+    "summary": "이번 엠보의 단일 모델 공개는 휴머노이드 로봇이 인지·이동·조작을 통합 처리하는 범용 로보틱스 시대를 앞당길 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai",
+    "title_ko": "엠보, 이동·조작 통합 350억 파라미터 휴머노이드 AI 공개"
+   },
+   {
+    "n": 2,
+    "title": "Anthropic, Amazon Bedrock에서 Claude Managed Agents 베타 출시",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHdWeEhrb3d4Z1FnT1diOFNuTi1qdGFEb18xNDQ5TDBSR0Z0VXBaVVE5R2tyT0l6QWNXSVFTN3U2UFY5U0VnWXVNb2JrcmtNUlFqQnBUSF8yWEd4bThKdENoTk9GTExIWGVYdnc5VHVadDNZM1Z6Q2EwejZXQmw2am90M3pwaHNzS1U3Wi0yMldlUQ?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-01",
+    "keyword": "Anthropic",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Amazon",
+     "Claude",
+     "에이전트"
+    ],
+    "summary": "Anthropic의 Claude Managed Agents 출시로 클라우드 기반 엔터프라이즈 AI 에이전트 구축 경쟁이 더욱 가속화될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai",
+    "title_ko": "앤스로픽, 아마존 베드록에서 클로드 매니지드 에이전트 베타 출시"
+   },
+   {
+    "n": 3,
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "source": "OpenAI Blog",
+    "published": "2026-11-19",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "OpenAI의 성능 최적화 시스템 구축은 향후 AI 서비스의 핵심 경쟁력이 단순 모델 규모를 넘어 효율적인 인프라 운영 능력으로 이동하고 있음을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-11-30",
+    "topic_src": "ai",
+    "title_ko": "오픈AI의 퍼포먼스 팩토리가 챗GPT의 속도를 유지하는 비결"
+   },
+   {
+    "n": 4,
+    "title": "아마존, AI 모델 공개, 자체 칩 승부…中·엔비디아 동시 겨냥",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tMFhHRW5Qb015TVFXOG4wSDUtNUlCLVN6aHFJa1JKZTlld3pKVEx0RF9uUkNjSDN3T2MyamtJVm53Vl9ES1liVXRXelRSZw?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-01",
+    "keyword": "AI모델",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Amazon",
+     "NVIDIA"
+    ],
+    "summary": "아마존의 자체 AI 모델과 칩 공개는 빅테크 기업들의 탈엔비디아 가속화와 함께 글로벌 AI 하드웨어 및 서비스 시장의 가격 경쟁을 더욱 심화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai",
+    "title_ko": "아마존, 자체 AI 모델과 칩 공개로 중국 및 엔비디아 동시 겨냥"
+   },
+   {
+    "n": 5,
+    "title": "오픈AI·AWS, GPT-6 Cyber 베드록 제공 확대",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFNjhrVVp5b09od0pBU2xmUExnZk91aEsxZm1HaHk1c0U5MlpCQ2NiTGhROU96UmItSng4Z1Z6ZFBOQnk1Q2hfVlRJbFZ2VVdxX0ZVTUx30gFWQVVfeXFMUEU2OGtVWnlvT2h3SkFTbGZQTGdmT3VoSzFmbUdoeTVzRTkyWkJDY2JMaFE5T3pSYi1KeDhnVnpkUE5CeTVDaF9WVElsVnZVV3FfRlVNTHc?oc=5",
+    "source": "토큰포스트",
+    "published": "2026-12-02",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Amazon",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI가 AWS를 통해 최신 모델 공급을 확대하는 것은 독점적 생태계에서 벗어나 멀티 클라우드 전략을 통한 기업용 AI 시장 주도권 강화로 이어질 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai",
+    "title_ko": "오픈아이·AWS, GPT-6 사이버 베드록 제공 확대"
+   },
+   {
+    "n": 6,
+    "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218021",
+    "source": "AI Times",
+    "published": "2026-12-02",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "NVIDIA",
+     "Alibaba"
+    ],
+    "summary": "미국의 강력한 대중국 제재에도 불구하고 우회 경로를 통한 중국 빅테크의 엔비디아 고성능 칩 확보가 여전히 광범위하게 이루어지고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai",
+    "title_ko": "메가스피드 내부 문건서 엔비디아칩 18조 원 계약 확인…알리바바 포함"
+   },
+   {
+    "n": 7,
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "source": "Google Blog - AI",
+    "published": "2026-11-18",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Gemini",
+     "Google",
+     "온디바이스 AI"
+    ],
+    "summary": "구글의 저사양 기기용 제미나이 지원은 온디바이스 AI의 대중화를 앞당겨 모바일 생태계의 판도를 바꿀 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-11-30",
+    "topic_src": "ai",
+    "title_ko": "제미나이 앱, 저사양 안드로이드 기기 지원 개시"
+   },
+   {
+    "n": 8,
+    "title": "현실적 기업 업무를 겨냥한 오픈클로의 AI 에이전트 벤치마크",
+    "url": "https://www.itworld.co.kr/article/4253429/현실적-기업-업무를-겨냥한-오픈클로의-ai-에이전트-벤.html",
+    "source": "ITWorld 코리아",
+    "published": "2026-11-26",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "에이전트",
+     "벤치마크"
+    ],
+    "summary": "실제 업무 환경을 반영한 AI 에이전트 벤치마크의 등장은 향후 기업용 AI의 실효성 검증과 기술 경쟁 패러다임을 작업 수행 능력 중심으로 전환시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai",
+    "title_ko": "현실적 기업 업무를 겨냥한 오픈클로의 AI 에이전트 벤치마크"
+   },
+   {
+    "n": 9,
+    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+    "source": "The Decoder",
+    "published": "2026-12-02",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Google"
+    ],
+    "summary": "구글 딥마인드의 활성 유전자 매핑 AI는 신약 개발과 세포 반응 예측의 정확도를 획기적으로 높여 바이오·헬스케어 산업의 패러다임을 바꿀 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai",
+    "title_ko": "구글 딥마인드, 활성 유전자 매핑 AI로 신약 및 세포 반응 예측 정확도 향상"
+   },
+   {
+    "n": 10,
+    "title": "[AWS 리인벤트 2026] 알리안츠GPT, 사내 챗봇서 그룹 표준 AI 업무공간으로",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3cVpLSEhpVHFBVU9EUXRZNU1IRTdIajFZdFJ1VWx3a2xYRVZkdVJZZkhQeGhJTkQ1aUFOTDVQb2tialk4c2stS0ZNd1V3STVYeDl6VWF5NnhoRTJjaGRRSzRKN3VLOTltS2R2bw?oc=5",
+    "source": "ER 이코노믹리뷰",
+    "published": "2026-12-02",
+    "keyword": "GPT",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "Amazon",
+     "생성형 AI"
+    ],
+    "summary": "알리안츠GPT의 그룹 표준 AI 업무공간 확산은 대기업의 생성형 AI 도입이 단순 챗봇을 넘어 전사적 표준 인프라로 전환되고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai",
+    "title_ko": "알리안츠GPT, 사내 챗봇에서 그룹 표준 AI 업무공간으로 전환"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI와 IB 중심의 미래 교육 혁신, 교실 적용 방안 모색",
+  "threads": [
+   {
+    "title": "AI 교육과 교사 연수",
+    "body": "충남교육청 등이 추진하는 IB 및 AI 전문교원 양성은 고등교육의 개인화 학습 연구와 맞물려 교실 내 실질적인 AI 활용 역량을 높이고 있습니다. 이를 다룬 DigiSET 연구 역시 통합 교사 연수 프로그램의 중요성을 뒷받침합니다.",
+    "refs": [
+     "edu-1",
+     "edu-5",
+     "paper-1",
+     "paper-2"
+    ]
+   },
+   {
+    "title": "에듀테크와 맞춤형 수업",
+    "body": "구글의 저사양 기기용 제미나이 지원 등 모바일 AI 대중화 기술은 적응형 학습 도구 연구가 온라인과 오프라인 수업에서 학생 성취도를 높이는 과정과 직접 연결됩니다.",
+    "refs": [
+     "tech-7",
+     "paper-3"
+    ]
+   }
+  ],
+  "classroom": "내일 수업에서 AI 도구를 학생들의 비판적 사고력을 돕는 보조 수단으로 어떻게 활용할지 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "e86362b9b8e4"
+ },
+ "enrich": {
+  "hash": "0e1b846fe6ef",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 2,
+  "title_ko": 15,
+  "summaries": 0
+ }
+}
