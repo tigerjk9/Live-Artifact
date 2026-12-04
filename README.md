@@ -116,7 +116,7 @@ Live-Artifact/
 │   ├── archive/index.html        # 전체 아카이브
 │   ├── archive/YYYY-MM-DD.html   # 날짜별 지면 (영구)
 │   ├── data/                     # YYYY-MM-DD.json · index.json · search/ · entities.json · entity/ · weekly/ · health.json
-│   ├── sw.js                     # Service Worker (cache: di-v7)
+│   ├── sw.js                     # Service Worker (cache: di-v8)
 │   └── assets/                   # style.css · app.js · archive.js · trends.js · manifest · dates.json
 ├── scripts/
 │   ├── fetch_and_generate.py     # 진입점: 페치 · 파싱 · 레코드 · 렌더 · CLI
