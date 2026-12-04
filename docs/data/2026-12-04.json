@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T11:31:44+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "[두윤경 칼럼] 내신 감독 .. 생색은 교육부, 책임은 교사가",
+    "url": "https://www.edupress.kr/news/articleView.html?idxno=30714",
+    "source": "에듀프레스",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "teacher",
+    "kind": "opinion",
+    "entities": [
+     "교육부"
+    ],
+    "summary": "교육당국이 강화된 내신 부정행위 방지 대책을 발표했으나, 현장 상황과 인력을 고려하지 않아 교사들의 부담과 갈등이 우려된다.",
+    "implication": "교사들은 강화된 시험 감독 지침으로 인한 인력 부족과 현장 혼란 속에서 업무 부담을 겪을 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "정용한 의원, 안민석표 교육정책 확대 속 교수학습활동 예산 894억원 감액… 재정운용 적정성 질타",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhVGpWbVI0Z2ZwR3RrcWx0WmJ2dUVjZTBkc0o5UFFaVmEyelBJYm5pMmxLNjUwSlJZcUcxdmxoSS0tdC1TaXBJazR6Q1FjUWM4S3ZUMnRhN1dSS1g0ZGt1UGN4aDB3OG5oaUE?oc=5",
+    "source": "경기시사투데이",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "정용한 의원은 안민석표 교육정책 확대 과정에서 교수학습활동 예산 894억원이 감액된 점을 지적하며 재정운용의 적정성을 질타했습니다.",
+    "implication": "학교 예산 감축으로 인해 교수학습활동 지원이 줄어들 수 있으므로, 수업 준비 시 대체 예산이나 무료 에듀테크 자료를 적극 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "경기도교육청, “모든 학생이 영어 듣고 말하며…개별 피드백 기회 늘려야” [꿈꾸는 경기교육]",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ySTJ6VjVuOV8yWWhudjgwTFlIMHMyeE9HVUV3ajNpQmcwSjdVZk5iel8tSFZIU253Sk1OOElaQjJtRE5vaHItMTNPYVd2SDJzaUF6NHZLOVVBWWM?oc=5",
+    "source": "경기일보",
+    "published": "2026-12-03",
+    "keyword": "AI활용수업",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청이 모든 학생의 영어 듣·말하기 능력 향상과 개별 피드백 확대 필요성을 강조했습니다.",
+    "implication": "학생별 맞춤형 말하기 피드백을 제공하여 실질적인 영어 의사소통 역량을 높일 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "인천시교육청, 미래교육위원회 4기 정기총회서 정책 방향 논의",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxcHJ2V1Vndm5JLVpxSVdtcEwtQTR2LVoxQmlpdXppazZDOUVWMUpkSGdpLWdSTlM5eGxjeDg1OExSdFM1ZWpGTjg3VVp3VnU4eWtOSlh4YWVrV1dRcnRxUURDZk8?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "국회"
+    ],
+    "summary": "인천시교육청 미래교육위원회가 4기 정기총회를 열어 향후 주요 교육 정책 방향을 논의했습니다.",
+    "implication": "위원회에서 논의된 미래교육 정책을 바탕으로 다가올 수업 변화를 미리 파악하고 준비할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "교육부, 4일 APEC 미래교육포럼…대학 공동연구·초중고 국제교류 논의",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GNHZDSlJiZ200SnlkdWdiVk1Ld184QW1CN1FPbktEanYxMzJPNUk1VGh2bWZncldsZWdIb3duTG5JMHRPaHZuS3ZXZ3J6RXRWdmNXR0ZJcWo2dw?oc=5",
+    "source": "뉴스1",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "global",
+    "kind": null,
+    "entities": [
+     "교육부"
+    ],
+    "summary": "교육부는 4일 대학 공동연구와 초중고 국제교류를 논의하는 APEC 미래교육포럼을 개최합니다.",
+    "implication": "해외 학교와의 공동 프로젝트나 온라인 국제 교류 수업을 교육과정에 직접 도입할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "인천시교육청, 미래교육위원회 하반기 정기총회",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00cjlBN3VfTmYyQ3NNWHQxUHFmMnBOUGZoZHFwRDN5aXA4LWJFNkpPUTBpNEhUM21Qekd6S2dadkFDLW9uMGVIbnJ1LUxabGE3MVJ3WDRRR19aWmhjMTRWcW9wVlgteFlaemxnQ0xn?oc=5",
+    "source": "국제뉴스",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "국회"
+    ],
+    "summary": "인천시교육청이 미래교육의 방향을 논의하기 위한 하반기 미래교육위원회 정기총회를 개최했습니다.",
+    "implication": "위원회에서 논의된 미래교육 정책을 참고하여 디지털 도구를 활용한 융합 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "김일중 경기도의원, 교육정책 연속성·책임행정 강화 촉구",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tcFBhc3pIQ1J3SzlIQ1g1ekQyMExrUExvOWVQLThrdUJodzExWDNTMGx5LWUwbTJOMFRSdVBKSFQ3LWJ0VkZNMzRYQ0hUd1Z2SV9qNXcyWlJ4SVVXdW5sRXlHWTBfMHlxdUVFM2V3?oc=5",
+    "source": "전국매일신문",
+    "published": "2026-12-03",
+    "keyword": "에듀테크",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "김일중 경기도의원은 교육정책의 연속성과 책임행정 강화를 촉구했습니다.",
+    "implication": "잦은 정책 변화 속에서 흔들리지 않고 우리 반만의 안정적인 수업 방향을 유지할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "국교위·KEDI, 2026 교육정책 국제세미나 열어",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uekZXOEVWN2VqTFZPOXZRcnpSRkJ4dEZ0cUJUOW9TTmc3NWZfaWFHb21EeXIxSW94UlhGeW9QSmRXb09UN19GZkhDQ0U2ck1HSjdIUkJCaHR4RFloWDZR?oc=5",
+    "source": "한국교육신문",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "국회"
+    ],
+    "summary": "국가교육위원회와 한국교육개발원이 2026 교육정책 국제세미나를 개최합니다.",
+    "implication": "국제 교육 동향을 파악하고 미래 수업 방향을 설계하는 계기로 삼을 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "대전시교육청, 주요 교육정책 49개 사업 담당자 실명 공개",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DbUVsdUdzR3BUUC1aQ0MwT0xXODk5RnpRRl9CRXF3TnJnWXRwZ2thMTEtQWZUY3RYVWlVTmNFREEyQ1h2d0VjVlkwOEZYSjJEUnFjUA?oc=5",
+    "source": "타임뉴스",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 투명한 행정을 위해 주요 교육정책 49개 사업의 담당자 실명을 공개했습니다.",
+    "implication": "교육정책 담당자 실명이 공개됨에 따라 현장 교사들이 정책 관련 피드백이나 소통을 더 빠르고 정확하게 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "충북교육연구정보원, '2026 충북교육정책연구 박람회' 개막",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rOXF5VE9yVmpyQ1k0ZmZrel9NdkhwTFVVQ3BETHN6Mmxia2JkellUaUM1NHptMDZPcTZjTGE4V0pPeFpMUER4S1ZLR1E3R0dtZHhWRVlSVlo0bXBDMEhBTW13c2VMT3FQWDZn?oc=5",
+    "source": "BBS불교방송",
+    "published": "2026-12-03",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "충북교육연구정보원이 '2026 충북교육정책연구 박람회'를 개막했습니다.",
+    "implication": "박람회에 소개된 우수 충북교육정책 사례를 참고하여 교실 수업과 학급 운영에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Beyond digital familiarity: Student autonomy, teacher presence, and the limits of flipped learning in higher education",
+    "url": "https://doi.org/10.5281/zenodo.23430741",
+    "source": "openalex",
+    "published": "2027-01-01",
+    "keyword": "",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [],
+    "summary": "멕시코 대학의 예비 영어 교사 16명을 대상으로 한 질적 사례연구를 통해, 성공적인 거꾸로 교실 구현에는 학습자의 자기 주도성뿐만 아니라 교사의 가시적 존재감과 체계적 지원이 필수적임을 밝혔으며, 이는 향후 고등교육의 효과적인 블렌디드 러닝 설계 방향에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Edgar Emmanuell García Ponce, Irasema Mora Pablo",
+    "pdf": "https://zenodo.org/records/23430742/files/1-Ponce-211.pdf",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "디지털 친숙성을 넘어: 고등교육 거꾸로 교실의 학습자 자율성, 교사의 존재감, 그리고 한계"
+   },
+   {
+    "n": 2,
+    "title": "Assessment of the Pedagogical Content Knowledge of the Science Teachers in Selected Public Elementary Schools in the Schools Division of Quezon City",
+    "url": "https://doi.org/10.5281/zenodo.24081692",
+    "source": "openalex",
+    "published": "2026-12-31",
+    "keyword": "",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [
+     "교사 연수"
+    ],
+    "summary": "본 연구는 양적 연구 설계를 통해 공립 초등학교 과학 교사들의 교수내용지식(PCK)을 평가하고 교사와 교장 간의 인식 차이를 분석하여, 이를 바탕으로 교사의 역량 강화를 위한 학교 현장 중심의 전문성 개발 프로그램을 제안합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Gloria A. Flores",
+    "pdf": "https://zenodo.org/records/24081693/files/o1n1-04-assessment-of-the-pedagogical-content-knowled.pdf",
+    "topic_rule": "assessment",
+    "topic_src": "ai",
+    "title_ko": "퀘손시 공립 초등학교 과학 교사들의 교수내용지식(PCK) 평가"
+   },
+   {
+    "n": 3,
+    "title": "TRANSFORMING SAFETY EDUCATION THROUGH INNOVATION AND DIGITAL TECHNOLOGIES",
+    "url": "https://doi.org/10.70995/conf2026.16",
+    "source": "openalex",
+    "published": "2026-12-01",
+    "keyword": "edtech",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "현대 안전 교육의 한계를 극복하기 위해 프로젝트 기반 학습과 360도 가상현실 등 혁신적인 디지털 기술을 통합하여 학생들의 능동적인 사고와 실무 능력을 배양하고, 이를 통해 위기 상황에 대처할 수 있는 유능한 전문가 양성에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Tamara Vukić, Vesna Nikolić",
+    "pdf": "https://doi.org/10.70995/conf2026.16",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "혁신과 디지털 기술을 통한 안전 교육의 혁신"
+   },
+   {
+    "n": 4,
+    "title": "Systematic Review of the Integration of Digital and Artificial Intelligence Technologies in South African Teacher Education",
+    "url": "https://doi.org/10.3390/mti10120129",
+    "source": "openalex",
+    "published": "2026-12-01",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 체계적 문헌 고찰을 통해 남아프리카공화국 교사 교육에서 디지털 및 인공지능 기술 통합의 기여와 한계를 분석하고, 교육 혁신을 위한 교육학적·정책적 연계 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Sibongile Simelane-Mnisi, Zelalem Zekarias Oliso",
+    "pdf": "https://www.mdpi.com/2414-4088/10/12/129/pdf",
+    "topic_src": "ai",
+    "title_ko": "남아프리카공화국 교사 교육 내 디지털 및 인공지능 기술 통합에 관한 체계적 문헌 고찰"
+   },
+   {
+    "n": 5,
+    "title": "Effectiveness of Blended Learning in Making Smart University Graduates for Bangladesh - A Study at a Bangladeshi University",
+    "url": "https://doi.org/10.36832/beltaj.2026.0801.02",
+    "source": "openalex",
+    "published": "2026-12-01",
+    "keyword": "edtech",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "방글라데시 대학교의 교수와 학생들을 대상으로 한 질적 연구를 통해, 블렌디드 러닝이 디지털 격차와 같은 장애물에도 불구하고 학생들의 기술 역량과 취업 경쟁력을 향상시켜 21세기형 인재 양성에 크게 기여함을 확인합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Md Khaled Bin Chowdhury",
+    "pdf": "https://journal.belta-bd.org/uploads/Mtgt3ujUQdVA.pdf",
+    "title_ko": "방글라데시 대학교의 사례를 통한 스마트 대학교 졸업생 양성에서 블렌디드 러닝의 효과성"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "Anthropic, Apple, Google, Microsoft, OpenAI 등, 양자 내성 암호에 관한 공동 경고 발표",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYWt5enlSckc0VmhSS1ZKb3hqMVdmYVZwQmpHN1NvamI5eVAwYXRaWF9MYUFiZ0F2Ukt6by1Yb3daSDktTGpqVmRvRmJHa2pqck11dGt5dHNNdzU3X0xuMEQ0WFNpcWdYTmhyLTVnQnJQbS1GUjBaRWtvQmZjTFVDM1ZXZnFJTHhoMmlzblJWdGdLU2dhSzNqdDZfUUJxWTFRS0J0aGJ2LVdqbTVfNHFLY2ZwWEg5aUpFR05SUVJiYU5QZHQtR2c?oc=5",
+    "source": "HackerNoon",
+    "published": "2026-12-03",
+    "keyword": "Anthropic",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Apple",
+     "Google",
+     "Microsoft",
+     "OpenAI"
+    ],
+    "summary": "주요 빅테크 기업들의 양자 내성 암호 공동 경고는 다가올 양자 컴퓨팅 시대에 대비해 AI와 클라우드 보안 패러다임의 전면적인 전환을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "아마존이 자체 테스트에서 GPT-5.5를 능가하는 Ergo AI 모델을 출시했습니다.",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbU5vQXZrVEVPOFNldnZOVlVmNHBQOU1tSHBpdkpQZjYwR3BreG5rajJjN3IxV1JZUXA2TnZOM3k0UjlSaW5Qa21UMkZVaU12a3VsOW1GRXVWMl9jaWxlMXBvMHRxOGxQOTU2bEVzT1JQWU9LQVRTR3ZWVXlzYmtLZ1dYT2tPWWw3b2FfNUFMVldubHRZM1VvOWhNbUE0XzRmc2hscl8xWQ?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-03",
+    "keyword": "GPT",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Amazon",
+     "ChatGPT"
+    ],
+    "summary": "아마존의 Ergo AI 출시와 GPT-5.5 능가 주장은 빅테크 간의 초고성능 파운데이션 모델 경쟁을 더욱 격화시키며 클라우드 생태계 내 주도권 재편을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218063",
+    "source": "AI Times",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [],
+    "summary": "테슬라의 AI4.5 폐기는 고성능 자율주행 구현에서 메모리 대역폭 한계가 하드웨어 설계의 핵심 병목임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218070",
+    "source": "AI Times",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "GPU·데이터센터",
+     "NVIDIA"
+    ],
+    "summary": "오픈AI의 자체 AI 칩 상용화는 엔비디아 중심의 독점적 하드웨어 생태계를 재편하고 빅테크 간 인프라 내재화 경쟁을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI Blog",
+    "published": "2026-12-02",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "생성형 AI"
+    ],
+    "summary": "이번 파트너십은 생성형 AI가 단순한 대화형 도구를 넘어 실제 비즈니스 업무 자동화의 핵심 인프라로 안착하는 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "\"AI 안전 명분으로 개발 경쟁 가속\"...앤트로픽에 잇따르는 비판",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218078",
+    "source": "AI Times",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "AI 안전·규제",
+     "Anthropic"
+    ],
+    "summary": "AI 안전성을 명분으로 한 기업들의 개발 경쟁 심화는 오히려 규제 선점 효과를 낳아 독과점을 심화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "전 구글 수석 과학자 제프 딘, RSI 스타트업으로 시드 투자 1.6조 유치",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218064",
+    "source": "AI Times",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Google"
+    ],
+    "summary": "제프 딘의 합류와 대규모 투자는 RSI 스타트업이 범용인공지능(AGI) 구현을 향한 새로운 AI 기술 패러다임의 핵심 주어로 급부상할 것임을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "Google, 캐시를 유지하면서 Gemini API에 대화 중 지침 추가",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlE3UFViV3dCOTJMWnNOMjFhNTRmMTAxc1RjSDVLaGFzNHZRRE9vXzNHSnBwSm5NN3Q4MkVnNHlqcEE4MVhxTzdXeTdNeDhOVjA1MjdXWVJEY3daY3cxT1VhLVBzTG5rdmVybS1QTFJrNGt1cTRVY2VCbTMycExLeW45eEszWUptNGRoR2JvVUhPd0R6QVY1eVhNQjhsUQ?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-03",
+    "keyword": "AI도구",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini"
+    ],
+    "summary": "이번 업데이트는 개발 비용을 절감하고 실시간 응답 효율성을 극대화하여, AI 대화형 서비스의 상용화를 한층 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
+    "source": "AI Times",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "NVIDIA"
+    ],
+    "summary": "미국의 강력한 대중국 제재에도 불구하고 천문학적인 프리미엄을 동반한 암시장 거래가 성행하면서, 글로벌 AI 하드웨어 생태계의 통제력 강화와 공급망 우회 차단이라는 새로운 정책적 과제가 대두될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218065",
+    "source": "AI Times",
+    "published": "2026-12-03",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Alibaba",
+     "NVIDIA",
+     "GPU·데이터센터"
+    ],
+    "summary": "중국 빅테크의 국산 AI 칩 전환은 미국의 제재 속에서 자국 반도체 생태계의 급격한 자립화와 기술 격차 축소를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "교육 현장의 제도 변화와 디지털 기술 도입이 맞물리는 하루",
+  "threads": [
+   {
+    "title": "교육 정책과 디지털 전환",
+    "body": "교육 당국의 새로운 정책 발표와 함께 학교 현장에서의 디지털 기술 및 AI 도입 방안이 다각도로 논의되고 있습니다. 남아프리카공화국 교사 교육 사례처럼 디지털 기술 통합을 위한 체계적인 교육학적 연계 방안이 중요해지고 있습니다.",
+    "refs": [
+     "edu-1",
+     "paper-4",
+     "tech-5"
+    ]
+   },
+   {
+    "title": "미래 교육과 교수학습 혁신",
+    "body": "경기도교육청의 영어 듣·말하기 개별 피드백 강조는 학생 맞춤형 교육의 중요성을 보여줍니다. 이는 고등교육에서 거꾸로 교실 구현 시 교사의 체계적 지원이 필수적이라는 연구 결과와 일맥상통합니다.",
+    "refs": [
+     "edu-3",
+     "paper-1",
+     "tech-2"
+    ]
+   }
+  ],
+  "classroom": "새로운 교육 정책과 디지털 도구를 활용할 때, 교사의 부담을 줄이면서 학생 개개인에게 실질적인 피드백을 줄 수 있는 방법을 함께 고민해 보면 좋겠습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "9c776c7dc923"
+ },
+ "enrich": {
+  "hash": "3b633f61fe1d",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 9,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
