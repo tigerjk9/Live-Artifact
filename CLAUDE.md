@@ -44,7 +44,7 @@ Live-Artifact/
 │   ├── _template.html            # 일일 페이지 템플릿
 │   ├── _weekly_template.html     # 주간 페이지 템플릿
 │   ├── _og_template.html         # OG 카드 템플릿
-│   ├── sw.js                     # Service Worker (cache: di-v7)
+│   ├── sw.js                     # Service Worker (cache: di-v8)
 │   ├── archive/index.html        # 전체 아카이브 (정적 셸 + archive.js)
 │   ├── archive/YYYY-MM-DD.html   # 날짜별 페이지 — 레코드에서 재생성 가능
 │   ├── data/                     # ★ 원천 데이터 계층
@@ -117,6 +117,7 @@ python scripts/fetch_and_generate.py                  # 오늘(폴백 허용) + 
 4. 오늘이면 `synthesize()` + `enrich_record()` (키 없으면 no-op, 해시 같으면 재호출 안 함)
 5. `build_index` · `build_search`(월별) · `build_entity_index` → `render_og.py --date`(Playwright 없으면 건너뜀) →
    대상 날짜 아카이브 렌더 → latest면 index.html → dates.json → `build_feeds` → `build_weekly`(가장 최근에 끝난 주)
+6. 빠진 지면 복구 — `missing_archive_dates()`로 레코드는 있는데 `archive/{d}.html`이 없는 날(1·2단계 보강분)을 찾아 OG·아카이브를 만든다 (`--rebuild-archives` 때는 생략)
 
 ### 요약 TXT 파싱 (`parse_ai_summary_txt` → `({norm_title: {summary, implication}}, note)`)
 - **Format A** (2026-04~ 뉴스): `N. 제목` / `   요약` / `   → 시사점`(교육만) / `   URL`
@@ -160,7 +161,7 @@ python scripts/fetch_and_generate.py                  # 오늘(폴백 허용) + 
 ## 주요 결정 사항
 
 - **데이터는 지우지 않는다.** `docs/data/*.json`이 원천, HTML은 파생물. 과거 아카이브도 `--rebuild-archives`로 현행 템플릿을 따라간다 (v2의 "백필 안 함" 원칙 폐기)
-- **SW 캐시 버전**: `di-v7` — CSS/JS 변경 시 버전 올려야 클라이언트 강제 갱신
+- **SW 캐시 버전**: `di-v8` — CSS/JS 변경 시 버전 올려야 클라이언트 강제 갱신
 - **분류는 규칙 기반이 바닥, Gemini가 보정.** 규칙 추가는 `taxonomy.TOPICS`/`ENTITIES`에 패턴 한 줄 → `--task reclassify`로 재페치 없이 과거 전체에 적용 (Gemini가 고른 `topic_src: ai`는 유지, 규칙 결과는 `topic_rule`에). 패턴의 `\b`는 컴파일 때 ASCII 경계로 바뀐다 — 한글 조사가 붙은 영문 토큰 때문. 라벨 회귀 세트는 `tests/test_taxonomy.py`
 - **중복은 지우지 않고 표시한다.** 같은 기사가 이틀 실리면 둘째 날에 `dup_of` — 지면 구조(10/5/10)와 게이트 건수는 유지, 집계만 제외
 - **OG 이미지는 파생물.** Playwright 설치 실패·렌더 실패 시 페이지는 기본 `og-image.jpg`로 폴백하고 작업은 계속된다. JPEG 품질 80, 장당 약 25KB

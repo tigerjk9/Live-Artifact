@@ -42,6 +42,9 @@
   --header-h   : 44px;
   --date-nav-h : 40px;
   --search-h   : 44px;
+  --cat-h      : 0px;   /* 모바일 카테고리 칩 줄 — 1140px 이하에서만 보인다 */
+  /* 고정 스택 전체 높이 — 점프 대상(scroll-margin-top)이 이 아래로 오게 한다 */
+  --stack-h    : calc(var(--header-h) + var(--date-nav-h) + var(--search-h) + var(--cat-h));
 
   /* Type ramp */
   --t-2xs : 0.625rem;
@@ -383,6 +386,11 @@ h1, h2, h3 { font-weight: 600; }
 .cat-chip[data-filter="tech"]::before { background: var(--c-tech); }
 .cat-chip.active { color: var(--ink); border-bottom-color: var(--ink); }
 @media (max-width: 1140px) { .cat-filter { display: block; } .search-bar-inner { padding: 9px 16px; } }
+@media (max-width: 1140px) { :root { --cat-h: 42px; } }
+
+/* 필터·단축키·#edu-3 해시로 점프할 때 고정 스택에 가리지 않도록 */
+#main-content, .col, .col-head, .col-title, .entry { scroll-margin-top: calc(var(--stack-h) + 12px); }
+.col-title[tabindex="-1"]:focus { outline: none; }
 
 /* 로딩 */
 .nav-loading { display: flex; align-items: center; gap: 6px; font: 400 var(--t-xs)/1 var(--font); color: var(--tx-mute); padding: 5px 0; }

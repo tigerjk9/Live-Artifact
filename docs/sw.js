@@ -5,7 +5,7 @@
 */
 'use strict';
 
-var CACHE = 'di-v7';
+var CACHE = 'di-v8';
 var BASE  = self.registration.scope; // "https://tigerjk9.github.io/Live-Artifact/"
 
 var PRECACHE = [

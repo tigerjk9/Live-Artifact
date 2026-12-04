@@ -57,9 +57,13 @@
     var prevEnd = addDays(latest, -rangeDays);
     var prev = windowDays(days, prevEnd, rangeDays);
     var start = cur.length ? cur[0].d : latest;
+    // 비교 구간이 현재의 절반도 안 되면(수집 시작 전이 섞인 1년 보기 등) 증감이 의미 없다
+    var shortPrev = prev.length < cur.length / 2;
 
     var period = document.getElementById('tr-period');
-    if (period) period.textContent = fmtLong(start) + ' ~ ' + fmtLong(latest) + ' · ' + cur.length + '일 (비교: ' + prev.length + '일)';
+    if (period) period.textContent = fmtLong(start) + ' ~ ' + fmtLong(latest) + ' · ' + cur.length + '일 (비교: ' + prev.length + '일' +
+      (shortPrev ? ' · 비교 기간이 짧아 증감은 생략' : '') + ')';
+    if (shortPrev) prev = [];
 
     renderStats(cur, prev);
     renderVolume(cur);
@@ -144,7 +148,8 @@
       }).sort(function (x, y) { return y.n - x.n; });
       var bar = rows.map(function (r, i) { return '<i class="seg-' + Math.min(i, 5) + '" style="flex:' + r.n + '" title="' + esc(r.label) + ' ' + r.n + '건 (' + r.p.toFixed(0) + '%)"></i>'; }).join('');
       var legend = rows.slice(0, 6).map(function (r, i) {
-        var d = r.d === null ? '' : '<span class="delta ' + (r.d > 0.5 ? 'up' : r.d < -0.5 ? 'down' : 'flat') + '">' + (r.d > 0 ? '+' : '') + r.d.toFixed(0) + 'p</span>';
+        var dr = r.d === null ? 0 : (Math.round(r.d) || 0); // || 0: -0을 0으로 ("-0p" 방지)
+        var d = r.d === null ? '' : '<span class="delta ' + (dr > 0 ? 'up' : dr < 0 ? 'down' : 'flat') + '">' + (dr > 0 ? '+' : '') + dr + 'p</span>';
         return '<span class="topic-chip seg-' + Math.min(i, 5) + '">' + esc(r.label) + '<b>' + r.p.toFixed(0) + '%</b>' + d + '</span>';
       }).join('');
       return '<div class="share-row" data-cat="' + s + '"><div class="share-head"><span>' + SEC_LABEL[s] + '</span><small>' + a.total + '건</small></div>' +
