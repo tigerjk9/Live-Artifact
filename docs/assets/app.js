@@ -565,10 +565,31 @@
     function currentIdx(entries) {
       var active = document.activeElement;
       if (!active) return -1;
-      return entries.findIndex(function (en) { return en.contains(active); });
+      var i = entries.findIndex(function (en) { return en.contains(active); });
+      if (i >= 0) return i;
+      // 숫자키로 섹션 머리에 와 있으면 j는 그 섹션 첫 기사부터
+      var col = active.closest && active.closest('.col');
+      if (col) {
+        var first = entries.findIndex(function (en) { return col.contains(en); });
+        if (first >= 0) return first - 1;
+      }
+      return -1;
+    }
+    var narrow = window.matchMedia ? window.matchMedia('(max-width: 1140px)') : null;
+    // 데스크톱은 세 섹션이 나란히 보여 필터가 없다 — 대신 섹션 머리로 옮겨 간다
+    function jumpToSection(cat) {
+      var col = document.querySelector('.col[data-cat="' + cat + '"]');
+      if (!col) return;
+      var head  = col.querySelector('.col-head') || col;
+      var title = col.querySelector('.col-title') || head;
+      if (!title.hasAttribute('tabindex')) title.setAttribute('tabindex', '-1');
+      title.focus({ preventScroll: true });
+      head.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
     document.addEventListener('keydown', function (e) {
+      // Ctrl/⌘/Alt 조합은 브라우저 단축키(Ctrl+0 확대 초기화 등)에 맡긴다
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
       var tag = (e.target.tagName || '').toLowerCase();
       var isTyping = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target.isContentEditable;
 
@@ -589,17 +610,20 @@
       }
       if (e.key === '0' || e.key === '1' || e.key === '2' || e.key === '3') {
         var filters = ['all', 'edu', 'paper', 'tech'];
-        setCategory(filters[+e.key], true);
+        var f = filters[+e.key];
+        if (f !== 'all' && narrow && !narrow.matches) { jumpToSection(f); return; }
+        setCategory(f, true);
         return;
       }
-      if (e.key === 'j' || e.key === 'ArrowDown') {
+      // 방향키는 가로채지 않는다 — 페이지 스크롤이 기본 동작
+      if (e.key === 'j') {
         e.preventDefault();
         var ents = visibleEntries();
         var ci   = currentIdx(ents);
         focusEntry(ents, ci < 0 ? 0 : ci + 1);
         return;
       }
-      if (e.key === 'k' || e.key === 'ArrowUp') {
+      if (e.key === 'k') {
         e.preventDefault();
         var ents2 = visibleEntries();
         var ci2   = currentIdx(ents2);
