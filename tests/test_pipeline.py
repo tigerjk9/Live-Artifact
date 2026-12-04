@@ -155,3 +155,15 @@ def test_issue_number():
     assert fg.issue_number("2025-11-12", days) == 1
     assert fg.issue_number("2025-11-15", days) == 3
     assert fg.issue_number("2025-11-14", days) == 3  # 레코드 없는 날은 앞까지 +1
+
+
+def test_missing_archive_dates_finds_records_without_page(tmp_path):
+    archive = tmp_path / "archive"
+    archive.mkdir()
+    for d in ("2026-11-29", "2026-11-30", "2026-12-02"):
+        (archive / f"{d}.html").write_text("x", encoding="utf-8")
+    dates = ["2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"]
+    # 대상 날짜(12-03)는 6단계가 따로 만들므로 제외, 보강된 12-01만 빠진 지면
+    assert fg.missing_archive_dates(dates, str(archive), exclude="2026-12-03") == ["2026-12-01"]
+    assert fg.missing_archive_dates(dates, str(archive)) == ["2026-12-01", "2026-12-03"]
+    assert fg.missing_archive_dates([], str(archive)) == []

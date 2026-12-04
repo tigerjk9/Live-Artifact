@@ -117,6 +117,7 @@ python scripts/fetch_and_generate.py                  # 오늘(폴백 허용) + 
 4. 오늘이면 `synthesize()` + `enrich_record()` (키 없으면 no-op, 해시 같으면 재호출 안 함)
 5. `build_index` · `build_search`(월별) · `build_entity_index` → `render_og.py --date`(Playwright 없으면 건너뜀) →
    대상 날짜 아카이브 렌더 → latest면 index.html → dates.json → `build_feeds` → `build_weekly`(가장 최근에 끝난 주)
+6. 빠진 지면 복구 — `missing_archive_dates()`로 레코드는 있는데 `archive/{d}.html`이 없는 날(1·2단계 보강분)을 찾아 OG·아카이브를 만든다 (`--rebuild-archives` 때는 생략)
 
 ### 요약 TXT 파싱 (`parse_ai_summary_txt` → `({norm_title: {summary, implication}}, note)`)
 - **Format A** (2026-04~ 뉴스): `N. 제목` / `   요약` / `   → 시사점`(교육만) / `   URL`

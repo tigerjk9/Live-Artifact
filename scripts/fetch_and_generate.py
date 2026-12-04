@@ -862,6 +862,15 @@ def write_archive_page(record: dict, template: str, index_days: list[dict], arch
     return path
 
 
+def missing_archive_dates(all_dates: list[str], archive_dir: str, exclude: str | None = None) -> list[str]:
+    """레코드는 있는데 docs/archive/{d}.html이 없는 날짜 (exclude 제외, 정렬 유지).
+
+    최근 누락 보강·전 기간 백필은 레코드만 저장하므로, 그날 지면은 이걸로 찾아 따로 만든다.
+    """
+    return [d for d in all_dates
+            if d != exclude and not os.path.isfile(os.path.join(archive_dir, f"{d}.html"))]
+
+
 def render_og_images(dates: list[str] | None = None, missing: bool = False) -> bool:
     """scripts/render_og.py를 서브프로세스로 호출한다 (Playwright 없으면 조용히 False)."""
     script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "render_og.py")
@@ -1037,6 +1046,21 @@ def main() -> None:
         with open(os.path.join(docs_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(html_out)
         print("[OK] index.html 갱신", file=sys.stderr)
+
+    # 6.5 빠진 지면 복구 — 보강·백필로 레코드만 생긴 날의 아카이브 페이지를 만든다
+    #     (2026-12-01: 레코드·index.json·dates.json엔 있는데 archive/2026-12-01.html이 없어
+    #     날짜 네비·아카이브 카드·검색이 404로 갔다). 전체 재렌더 때는 7단계가 대신한다.
+    if not args.rebuild_archives:
+        recovered = []
+        missing = missing_archive_dates(all_dates, archive_dir, exclude=target)
+        if missing:
+            render_og_images(missing)  # best-effort: 실패해도 기본 og-image로 폴백
+        for d in missing:
+            rec = load_day(data_dir, d)
+            if rec:
+                write_archive_page(rec, template, index_days, archive_dir)
+                recovered.append(d)
+        print(f"[OK] 빠진 지면 복구: {len(recovered)}개" + (f" ({', '.join(recovered)})" if recovered else ""), file=sys.stderr)
 
     # 7. 아카이브 전체 재렌더 (옵션 — 템플릿 바뀐 날)
     if args.rebuild_archives:
