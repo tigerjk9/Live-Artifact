@@ -1,0 +1,466 @@
+{
+ "key": "2026-W49",
+ "label": "2026년 11월 30일 ~ 12월 6일",
+ "dates": [
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
+ ],
+ "days_present": 7,
+ "counts": {
+  "edu": 65,
+  "paper": 35,
+  "tech": 64
+ },
+ "total": 164,
+ "prev_total": 161,
+ "top_entities": [
+  {
+   "name": "OpenAI",
+   "kind": "org",
+   "n": 23,
+   "delta": 8
+  },
+  {
+   "name": "ChatGPT",
+   "kind": "model",
+   "n": 17,
+   "delta": 4
+  },
+  {
+   "name": "Google",
+   "kind": "org",
+   "n": 13,
+   "delta": 4
+  },
+  {
+   "name": "Anthropic",
+   "kind": "org",
+   "n": 13,
+   "delta": 1
+  },
+  {
+   "name": "Amazon",
+   "kind": "org",
+   "n": 11,
+   "delta": 6
+  },
+  {
+   "name": "생성형 AI",
+   "kind": "tech",
+   "n": 11,
+   "delta": 4
+  },
+  {
+   "name": "에이전트",
+   "kind": "tech",
+   "n": 11,
+   "delta": -9
+  },
+  {
+   "name": "개인화 학습",
+   "kind": "tech",
+   "n": 8,
+   "delta": -4
+  },
+  {
+   "name": "NVIDIA",
+   "kind": "org",
+   "n": 8,
+   "delta": 0
+  },
+  {
+   "name": "대전시교육청",
+   "kind": "edu_org",
+   "n": 7,
+   "delta": 0
+  },
+  {
+   "name": "GPU·데이터센터",
+   "kind": "tech",
+   "n": 6,
+   "delta": 2
+  },
+  {
+   "name": "국회",
+   "kind": "edu_org",
+   "n": 5,
+   "delta": 4
+  }
+ ],
+ "rising": [
+  {
+   "name": "OpenAI",
+   "kind": "org",
+   "n": 23,
+   "delta": 8
+  },
+  {
+   "name": "Amazon",
+   "kind": "org",
+   "n": 11,
+   "delta": 6
+  },
+  {
+   "name": "ChatGPT",
+   "kind": "model",
+   "n": 17,
+   "delta": 4
+  },
+  {
+   "name": "Google",
+   "kind": "org",
+   "n": 13,
+   "delta": 4
+  },
+  {
+   "name": "생성형 AI",
+   "kind": "tech",
+   "n": 11,
+   "delta": 4
+  },
+  {
+   "name": "국회",
+   "kind": "edu_org",
+   "n": 5,
+   "delta": 4
+  }
+ ],
+ "topic_share": {
+  "edu": [
+   {
+    "id": "policy",
+    "label": "정책·행정",
+    "n": 32,
+    "pct": 49,
+    "delta": 16
+   },
+   {
+    "id": "ai_digital",
+    "label": "AI·디지털교육",
+    "n": 15,
+    "pct": 23,
+    "delta": -8
+   },
+   {
+    "id": "classroom",
+    "label": "수업·교육과정",
+    "n": 7,
+    "pct": 11,
+    "delta": -1
+   },
+   {
+    "id": "teacher",
+    "label": "교사·교권",
+    "n": 5,
+    "pct": 8,
+    "delta": -2
+   },
+   {
+    "id": "higher_ed",
+    "label": "대학·입시·평생",
+    "n": 4,
+    "pct": 6,
+    "delta": 0
+   },
+   {
+    "id": "global",
+    "label": "해외·연구",
+    "n": 2,
+    "pct": 3,
+    "delta": 2
+   }
+  ],
+  "paper": [
+   {
+    "id": "teacher_pd",
+    "label": "교사 전문성",
+    "n": 8,
+    "pct": 23,
+    "delta": 3
+   },
+   {
+    "id": "personalized",
+    "label": "개인화·학습분석",
+    "n": 6,
+    "pct": 17,
+    "delta": -3
+   },
+   {
+    "id": "design_curric",
+    "label": "교수설계·교육과정",
+    "n": 4,
+    "pct": 11,
+    "delta": 0
+   },
+   {
+    "id": "language",
+    "label": "언어·문해",
+    "n": 4,
+    "pct": 11,
+    "delta": 11
+   },
+   {
+    "id": "assessment",
+    "label": "평가·피드백",
+    "n": 3,
+    "pct": 9,
+    "delta": -2
+   },
+   {
+    "id": "stem_ct",
+    "label": "컴퓨팅·STEM",
+    "n": 3,
+    "pct": 9,
+    "delta": 0
+   },
+   {
+    "id": "genai_tutor",
+    "label": "생성형 AI·튜터",
+    "n": 2,
+    "pct": 6,
+    "delta": -5
+   },
+   {
+    "id": "literacy_ethics",
+    "label": "AI 리터러시·윤리",
+    "n": 2,
+    "pct": 6,
+    "delta": 3
+   },
+   {
+    "id": "inclusion_sel",
+    "label": "포용·정서·웰빙",
+    "n": 2,
+    "pct": 6,
+    "delta": -5
+   },
+   {
+    "id": "learning_sci",
+    "label": "학습과학·인지",
+    "n": 1,
+    "pct": 3,
+    "delta": 0
+   }
+  ],
+  "tech": [
+   {
+    "id": "industry",
+    "label": "산업·투자·인프라",
+    "n": 21,
+    "pct": 33,
+    "delta": 13
+   },
+   {
+    "id": "model",
+    "label": "모델·연구",
+    "n": 13,
+    "pct": 20,
+    "delta": -7
+   },
+   {
+    "id": "product",
+    "label": "제품·서비스",
+    "n": 13,
+    "pct": 20,
+    "delta": 8
+   },
+   {
+    "id": "policy_safety",
+    "label": "정책·윤리·안전",
+    "n": 8,
+    "pct": 12,
+    "delta": -7
+   },
+   {
+    "id": "agent_dev",
+    "label": "에이전트·개발도구",
+    "n": 5,
+    "pct": 8,
+    "delta": -9
+   },
+   {
+    "id": "usecase",
+    "label": "활용·사례",
+    "n": 3,
+    "pct": 5,
+    "delta": 2
+   },
+   {
+    "id": "edu_ai",
+    "label": "교육 AI",
+    "n": 1,
+    "pct": 2,
+    "delta": 0
+   }
+  ]
+ },
+ "daily": [
+  {
+   "d": "2026-11-30",
+   "n": 25,
+   "head": "지자체와 학교의 AI 교육 확대와 맞춤형 학습 시스템 연구",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-01",
+   "n": 25,
+   "head": "",
+   "src": ""
+  },
+  {
+   "d": "2026-12-02",
+   "n": 25,
+   "head": "AI 시대, 교실 속 비판적 사고와 제도적 기반 마련이 주목받고 있습니다.",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-03",
+   "n": 25,
+   "head": "AI와 IB 중심의 미래 교육 혁신, 교실 적용 방안 모색",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-04",
+   "n": 25,
+   "head": "교육 현장의 제도 변화와 디지털 기술 도입이 맞물리는 하루",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-05",
+   "n": 25,
+   "head": "교육 현장과 정책의 AI 전환 속에서 수업 활용 방안이 주목받고 있습니다",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-06",
+   "n": 25,
+   "head": "교육 현장의 AI 활용 확대와 제도 개편 논의가 가속화되고 있습니다",
+   "src": "ai"
+  }
+ ],
+ "picks": {
+  "edu": [
+   {
+    "d": "2026-12-06",
+    "n": 9,
+    "t": "디지털융합교육원 최재용 원장, 한보총 'AI 기반 안전보건 최고위 과정'서 AI 에이전트 활용 AX 전략 강의",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91Mmx0ZmYzZzI1cnAwQV90THYxVDd0c2ZuWkV1YVA5THlwdlRsVGd1RGNHRnU1TUFybk1yc2dHaWhXaGJnU243dk5EdXNZUzUxSXR1dUhrZDZ2LXl5UlZrVE5rSXgxVDJ6YkRIWQ?oc=5",
+    "src": "파이낸스투데이"
+   },
+   {
+    "d": "2026-12-02",
+    "n": 4,
+    "t": "안민석 경기도교육감 “AI 시대일수록 스스로 생각하는 힘 중요”…생성형 AI 활용 기준 검토",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xeDBzZnhjenRjVWE3Q0VEc0ZwT2dNUDBxSnVnWmg0WWlYVnN5SmNxcU5PN2xKRmRab2JFVjBJM2pMd3k5S2JHeG15cmcxZ1hqY3E1NFJ1REVqQkZVMWhLb2w2bGZGSXkt0gFsQVVfeXFMTjUtVURGZDJsNDlyVzZqd3Nzb0pxUlJWYTRHWjk5VWs1LVVFVjhCbkxkNUdQVm8yRnpEZl9YTFhCcEJhM2psTTlRSUJDM0NqQXE4U3ZHdGU0YzgtcTgtSWxrcmR1QWp5dzlIeTYx?oc=5",
+    "src": "필드뉴스"
+   },
+   {
+    "d": "2026-12-06",
+    "n": 2,
+    "t": "FPT School Vinh은 디지털 학습 자료 디자인을 위한 AI 에이전트 및 Vibe 코딩 애플리케이션 교육을 제공합니다.",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRDU4VlYzTHg1b0UtQ21VcEtuOE9KTE54Wk0xc2dhLUVUUnYxMFNCNnliMzhfWlRsTGJaYV8xQ2JBM0VOQUlYeTZvcjZJUHFxc3ZQSXplZWI2bi12ZjYzQm5pbURrZGtkUGtRcFQ4TjNacnRCcGdYTnpZcjlld0dyM2JXQ1pqajh1RFJKN1labkZiTERBczFVd2N3YnZrMUR0VmtFYjZ6cw?oc=5",
+    "src": "Vietnam.vn"
+   }
+  ],
+  "paper": [
+   {
+    "d": "2026-12-01",
+    "n": 2,
+    "t": "Pedagogical Efficiency of Generative AI Chatbots as Virtual Language Tutors for Differentiated Classroom Instruction in North West, Nigeria",
+    "url": "https://doi.org/10.54117/gfgyee71",
+    "src": "openalex"
+   },
+   {
+    "d": "2026-12-05",
+    "n": 1,
+    "t": "구글 사이트를 활용한 SDGs 지향 녹색 화학 디지털 교재 개발 및 평가",
+    "url": "https://doi.org/10.61255/jupiter.v4i5.2564",
+    "src": "openalex"
+   },
+   {
+    "d": "2026-12-03",
+    "n": 1,
+    "t": "고등교육에서 인공지능이 맞춤형 학습에 미치는 영향: 체계적 문헌고찰",
+    "url": "https://www.semanticscholar.org/paper/4cd21ebe1d9b38864c521f5e831ac926a64c0131",
+    "src": "semantic_scholar"
+   }
+  ],
+  "tech": [
+   {
+    "d": "2026-11-30",
+    "n": 2,
+    "t": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI”",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVU0NWItMERqWVk4UEdIQWhQdUlIN2syalVnSGs3dTVVYzJObHlocGlyZ2wwQnd1czN1dnUtX2pycG1aU1g3WVVwSFRhZW94U0o3VmtoQjVLUUE3djRJMU9JNEJudi0taE5iTy11Zno4VEQ3OU1lR3Z3NWlpU2E5MFpkOUd4aUNoSlpPYVpxbm5lRUVVc3RmVVQwY1MxZ1NieGhvOU5ZN3U4czlOWXRsaDJFTXZUUmtrSWRTbm90V2hJTHh4NjdDRFZHMnc?oc=5",
+    "src": "TIKR.com"
+   },
+   {
+    "d": "2026-12-05",
+    "n": 8,
+    "t": "AI 모델 종료일 캘린더 — OpenAI·Anthropic·Google·Bedrock·Az",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WaEFmcFllQmlRVXNHWDZlOHFvbTNXd1c2Mk9jLVV5OW1Sb1lNTlVKdDYwa1l0aHFlLUJoVDY2QmV6NDlrRVN2VVV6VQ?oc=5",
+    "src": "GeekNews"
+   },
+   {
+    "d": "2026-12-06",
+    "n": 7,
+    "t": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "src": "The Decoder"
+   }
+  ]
+ },
+ "generated_at": "2026-12-07T19:29:50+09:00",
+ "synthesis": {
+  "headline": "AI 에이전트와 맞춤형 학습 확산 속 학교 현장에서는 제도적 혼란과 재정 갈등이 이어졌습니다.",
+  "threads": [
+   {
+    "title": "AI 플랫폼과 교육재정 갈등",
+    "body": "경기도교육청이 AI 플랫폼 '하이러닝' 서비스를 종료하고 서·논술형 평가 시스템을 중단하기로 했습니다. 이와 함께 정부의 교육재정 개편을 두고 교육감들의 반발과 예산 감액 논란이 이어지고 있습니다.",
+    "refs": [
+     "2026-12-01:edu-7",
+     "2026-12-01:edu-10",
+     "2026-12-04:edu-2",
+     "2026-12-06:edu-6"
+    ]
+   },
+   {
+    "title": "학교 현장의 AI 교육과 에듀테크",
+    "body": "인천시교육청과 경남교육청 등이 AI 체험 페스티벌과 관리자 연수를 운영하며 미래 교육 기반을 다지고 있습니다. 한편으로는 생성형 AI 활용 기준을 검토하고 학생의 사고력 보호 방안을 모색하고 있습니다.",
+    "refs": [
+     "2026-12-02:edu-4",
+     "2026-12-03:edu-9",
+     "2026-12-03:edu-10",
+     "2026-12-05:edu-10"
+    ]
+   },
+   {
+    "title": "적응형 학습과 AI 도구의 연구",
+    "body": "고등교육 및 학교 현장에서 인공지능 기반 적응형 학습 시스템이 학생들의 학습 참여도와 학업 성과를 높인다는 연구 결과들이 발표되었습니다. 아울러 생성형 AI 챗봇을 맞춤형 수업 보조 도구로 활용하는 방안도 조명되었습니다.",
+    "refs": [
+     "2026-11-30:paper-1",
+     "2026-11-30:paper-2",
+     "2026-12-01:paper-2",
+     "2026-12-03:paper-3"
+    ]
+   },
+   {
+    "title": "글로벌 빅테크의 AI 에이전트 경쟁",
+    "body": "오픈AI와 앤트로픽, 구글 등 주요 빅테크 기업들이 AI 에이전트와 클라우드 기반 서비스를 확장하고 있습니다. 한국 사용자의 개인 AI 에이전트 활용도가 높게 나타나는 등 기술 대중화가 가속화되고 있습니다.",
+    "refs": [
+     "2026-12-01:tech-8",
+     "2026-12-02:tech-2",
+     "2026-12-02:tech-7",
+     "2026-12-05:tech-1"
+    ]
+   }
+  ],
+  "classroom": "교실에서 생성형 AI를 활용할 때 단순한 정답 확인을 넘어 학생 스스로 판단하고 사고한 과정을 어떻게 평가할지 논의해 봅시다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "c3dcf321c44d"
+ }
+}

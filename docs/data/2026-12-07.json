@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T19:29:39+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "AI 에이전트의 성능을 저하하는 숨겨진 위험 요소",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnBoVExnQ1VoNHBiWGtzM3pMRjREbWN5MUFMVUZTcXNmYno2NzF6Z0RCVThnTFY5QVVZUXVOUEROQXh5TEpWNWg0LVZmZ3VjaEhfWHF6NFdGYzZGNWhESTJQSXRyRkE5S2JfbVduVkhaR0ItQ2xOZ3ZFbWRaUW5ITTBCOVBoS1Ntc3hkQXVVSkFZdHlsQndWT2hBQ1k?oc=5",
+    "source": "IBM",
+    "published": "2026-12-07",
+    "keyword": "에이전틱AI",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "IBM이 AI 에이전트의 성능을 떨어뜨리는 숨겨진 위험 요소를 발견하여 발표했습니다.",
+    "implication": "학생들과 AI의 한계와 오류를 분석하며 비판적 사고력을 기르는 수업을 할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "제조업에서 생성형 AI 파일럿을 넘어 규모를 확장하기 위한 5단계",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYndOZVNyVFRYRFgzQnV6ZU1EQWtqc1JyYnc5X0U2NXhKNXRSajlBLURITnY5bUpZRWlJcHJTdS1qREN3U0JBZlJOejczblJIRDFzQjF6SUNIdFQ3dnRiRFlCMXlROFRZeWc2bC1sWXRKeWFiUk5EeGh1N0pUT2w1N2dkZXNVb1Vzd1EtaGtSbzRLd0RuR3lGYVZ3V2c?oc=5",
+    "source": "IBM",
+    "published": "2026-12-07",
+    "keyword": "에이전틱AI",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "IBM은 제조업에서 생성형 AI의 파일럿 단계를 넘어 규모를 확장하는 5단계를 제시했습니다.",
+    "implication": "학생들과 함께 AI 프로젝트의 초기 시도를 넘어 실제로 적용하고 확장하는 과정을 설계해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "충남교육청, 2027 참학력 특수교육 교육과정 배움 자리 운영으로 새 학기 현장 적용 준비 완료",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxOUZySmxrMTBtaWhkOWpJSVNNLXE5ZTNZLUc3emNEem0zQ1hEWjh1ckduRlFkcXdmdWFRLU5DUlBaTUdORkIxamo5NmZPT1BINVlqMV90VDMxTVNUempXUmdiUzNWeHI3dHotNw?oc=5",
+    "source": "메가충청뉴스",
+    "published": "2026-12-07",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "충남교육청",
+     "특수교육",
+     "개인화 학습"
+    ],
+    "summary": "충남교육청이 2027 참학력 특수교육 교육과정 배움 자리를 운영하여 새 학기 현장 적용을 완료했습니다.",
+    "implication": "특수교육 교사들은 배움 자리의 내용을 바탕으로 새 학기 수업에 맞춤형 교육과정을 바로 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "[울산교육청] 조용식 울산교육감, “교육 현장 의견 반영 안 된 교부금법 개편에 깊은 유감”",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01amh0d3ZlcmJfZUpuRW1jcW9CR2Fncnd4d2d2VWpvVFJ2TEllWlpJR3BkeENyaWJDLVBQcWFYVTNQWXdRckVIdnBBYjZ1WFVS?oc=5",
+    "source": "경남포스트",
+    "published": "2026-12-06",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "울산시교육청",
+     "교육 예산"
+    ],
+    "summary": "조용식 울산교육감은 현장 의견이 반영되지 않은 교부금법 개편에 대해 깊은 유감을 표명했습니다.",
+    "implication": "교육 재정 변화가 학교 예산과 교육활동에 미치는 영향을 파악하고 우리 반 수업 지원 방안을 동료 교사와 함께 고민해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "오석진 대전교육감 “지방교육재정교부금 ‘개편안’ 투명하게 알리며... 미래교육 투자도 강화”",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xSDJLd1MtbTJoaGN1ajhFaHNsQmJXYTBjRGpILTZfYllqbWZLcjNZZjhzeVA0SmRwSjJIbm5Bbjc2MFpNTHYwd1JxT0luSEdmeVRJZnZsYndMLUJhVG5zcnh0cllVdlM1WnJoLWFDM3JnSVXSAXNBVV95cUxNcUgyS3dTLW0yaGhjdWo4RWhzbEJiV2EwY0RqSC02X2JZam1mS3IzWWY4c3lQNEpkcEoySG5uQW43NjBaTUx2MHdScU9JbkhHZnlUSWZ2bGJ3TC1CYVRuc3J4dHJZVXZTNVpyaC1hQzNyZ0lV?oc=5",
+    "source": "대전투데이",
+    "published": "2026-12-06",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "대전시교육청",
+     "교육 예산"
+    ],
+    "summary": "오석진 대전교육감은 지방교육재정교부금 개편안을 투명하게 알리고 미래교육 투자를 강화하겠다고 밝혔습니다.",
+    "implication": "교육감의 정책 방향에 맞춰 디지털 도구나 미래 역량 중심의 수업을 설계하고 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "교육부 \"학생 마음건강 성과 점검\"… 전북교육청은 어제 '말자쇼'로 학부모·학생 소통 나서",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1dWdzWnFYdlA1SENtakhPWlJxeDYtYzRDXzY1aktlYjNUdlR2bDJjWEEwemxTaFBGMENpaHpsSTZsRDc4eThHUUhncmVac0tMaVo1TU5ROVY1Yll5bzRHcg?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-12-06",
+    "keyword": "현장교사",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "교육부",
+     "마음건강",
+     "전북교육청"
+    ],
+    "summary": "교육부가 학생 마음건강 성과를 점검하는 가운데, 전북교육청은 '말자쇼'를 통해 학부모와 소통에 나섰습니다.",
+    "implication": "학급 소통 프로그램이나 토크 콘서트 형식을 차용해 학생들의 숨은 고민을 자연스럽게 듣고 공감하는 학급 활동을 운영할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "경남교육청, 교직 초기 교사 고충 청취…교육정책 토론회 마무리",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HR3JmRTNYOFhURUZJeU5xTHBtQmg0VG9iTTVqN0lDNUcxYk81T3pWczgxQ19ObXlfbF9RU05Fc0xhRi1ITDc5VkZKT1BOMkNtMTFpN3prX1JEODN2T3RsYTFOTkMzUTBIREQw?oc=5",
+    "source": "내외경제TV",
+    "published": "2026-12-07",
+    "keyword": "교육정책",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청은 교직 초기 교사의 고충을 청취하는 교육정책 토론회를 성공적으로 마무리했습니다.",
+    "implication": "선배 교사들의 경험을 바탕으로 초기 교직 생활의 어려움을 슬기롭게 극복할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "대전교육청, 교육정책자문위서 대전교육의 발전 방향 모색",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KZzJsSFloOFFGMk9GOU1HdUw2c2dMbkJKeTEwbEZkNW1aUThacVFaQ1FhRXVWbXI3dkNHUjNfTUdsRkY2NFFyTjRBcUt3RE5oeXpsSW9qaUc0WVdwWVF1eTdVeDZNX2xsanc?oc=5",
+    "source": "금강일보",
+    "published": "2026-12-06",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전교육청이 교육정책자문위원회를 개최하여 대전교육의 발전 방향을 논의했습니다.",
+    "implication": "교육청의 정책 방향을 미리 파악하고 우리 반 수업에 적용할 교수학습 자료를 준비할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "“급한 불 끄기 교육정책 언제까지 .. 수능 개편, 사회 구조 개혁과 함께 가야”",
+    "url": "https://www.edupress.kr/news/articleView.html?idxno=30720",
+    "source": "에듀프레스",
+    "published": "2026-12-06",
+    "keyword": "",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [
+     "수능·대입"
+    ],
+    "summary": "AI 부정행위 사태를 계기로 수능 등 평가 체계 개편과 함께 사회 구조적 변화가 필요하다는 지적이 제기되었습니다.",
+    "implication": "수행평가에서 AI를 무조건 금지하기보다 구체적인 윤리 지침을 마련하고 학생의 이해도를 확인하는 역질문 평가를 도입할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-06",
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "충북교육청 다채움 예산 '칼바람'",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORG90UUo3UDMyRGdRY055dzJrazBMUi1BeUhSVTZVT1pOaXo0ZjNSam5iaTRrZUdpeGt4SmZhcVE4b191QmtxM3UyYTdHUEw2SnRqTDY1aHBWNC1YbVpaUDVQRUFlYTg1eEE?oc=5",
+    "source": "충청매일",
+    "published": "2026-12-06",
+    "keyword": "에듀테크",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "충북교육청",
+     "개인화 학습"
+    ],
+    "summary": "충북교육청이 맞춤형 학습 플랫폼 '다채움' 관련 예산을 대폭 삭감했습니다.",
+    "implication": "예산 축소에 대비해 에듀테크 활용 수업에서 무료 대안 도구를 미리 탐색하고 준비할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Nurturing Reason and Conscience: Indonesian Language Education in Preparing an Adaptive Generation for the AI Era",
+    "url": "https://doi.org/10.64803/cessmuds.v2.199",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "",
+    "topic": "language",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 문헌 연구와 내용 분석을 통해 AI 시대에 인도네시아어 교육이 비판적 사고력과 도덕성을 함께 기르는 통합적 프레임워크를 제공함으로써, 학생들이 지성과 인성을 겸비한 적응형 인재로 성장하도록 돕는 교육적 방향성을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Sisi Rosida, Nina Fadilah 외 1명",
+    "pdf": "https://proceeding.raskhamedia.or.id/index.php/cessmuds/article/download/199/230",
+    "topic_rule": "personalized",
+    "topic_src": "ai",
+    "title_ko": "이성과 양심 기르기: AI 시대의 적응형 세대 준비를 위한 인도네시아어 교육"
+   },
+   {
+    "n": 2,
+    "title": "Rethinking Education in the Age of Generative AI: Cognitive Offloading, Assessment Reform, and Institutional Adaptation",
+    "url": "https://www.semanticscholar.org/paper/98ddc4c278e784968f2b237bfef8f75572ff89b1",
+    "source": "semantic_scholar",
+    "published": "",
+    "keyword": "",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "생성형 인공지능 시대에 교육 시스템이 단순한 금지 대신 인지적 오프로딩과 비판적 페다고지를 바탕으로 교육과정과 평가를 개혁하여 학생의 학습과 창의성을 지원해야 함을 주장합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Nikhil Jain, Meghana Kiran",
+    "pdf": "https://osf.io/zakwe_v2/download",
+    "topic_rule": "learning_sci",
+    "topic_src": "ai",
+    "title_ko": "생성형 AI 시대의 교육 재고: 인지적 오프로딩, 평가 개혁, 제도적 적응"
+   },
+   {
+    "n": 3,
+    "title": "Designing for Learning in Open Educational Practices: Insights from Spanish University Educators",
+    "url": "https://doi.org/10.19173/irrodl.v27i4.9361",
+    "source": "openalex",
+    "published": "2026-12-04",
+    "keyword": "edtech",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 스페인 대학 교수 12명을 대상으로 반구조화된 인터뷰와 질적 분석을 활용하여 개방형 교육 관행의 교수 설계와 학습 영향에 대한 인식을 분석함으로써 학생 중심의 교육적 설계 강화 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Gemma Tur, Maria Carme Peguera Carré 외 1명",
+    "pdf": "https://www.irrodl.org/index.php/irrodl/article/download/9361/6524",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "개방형 교육 관행에서의 학습 설계: 스페인 대학 교수들의 통찰"
+   },
+   {
+    "n": 4,
+    "title": "Embedding Critical Digital Literacy in an EAP Pre-sessional Programme: A Case Study of Curriculum Redesign in Response to Generative AI",
+    "url": "https://doi.org/10.31273/baleapjrp.v2.n3.2507",
+    "source": "openalex",
+    "published": "2026-12-04",
+    "keyword": "",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [
+     "AI 리터러시",
+     "생성형 AI"
+    ],
+    "summary": "본 연구는 생성형 인공지능 시대에 대응하여 영국 대학의 학술 영어 과정에 비판적 디지털 리터러시를 통합한 교육과정 개편 사례를 설문과 인터뷰를 통해 분석함으로써, 학생들의 윤리적 인공지능 활용 능력을 기르고 교육적 방향성을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Drew Shaw, Laura Pitson",
+    "pdf": "https://journals.warwick.ac.uk/index.php/baleap/article/download/2507/1875",
+    "topic_src": "ai",
+    "title_ko": "학술 영어 과정에 비판적 디지털 리터러시 내재화: 생성형 AI 대응 교육과정 개편 사례 연구"
+   },
+   {
+    "n": 5,
+    "title": "Accessing Teachers’ Reinforcement Techniques Towards Learners’ Classroom Behavior for Instructional Effectiveness",
+    "url": "https://doi.org/10.65339/ijggsd.v1.i1.172",
+    "source": "openalex",
+    "published": "2026-12-04",
+    "keyword": "SEL education",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 양적 상관관계 분석을 통해 교사의 강화 기법이 학생의 긍정적 수업 행동과 유의미한 양(+)의 상관관계가 있음을 밝히고, 이를 바탕으로 교육 효과성 향상을 위한 맞춤형 지도 계획을 개발합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Ma. Lourdes G. Ayop",
+    "pdf": "https://graspepress.com/ijggsd/article/download/663/605",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "수업 효과성을 위한 학습자 교실 행동에 대한 교사의 강화 기법 접근"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+    "source": "AI Times",
+    "published": "2026-12-06",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Alibaba"
+    ],
+    "summary": "알리바바의 이번 성장은 미중 기술 패권 경쟁이 단순한 언어 모델을 넘어 수학적 추론이라는 고부가가치 영역으로 확전되고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218153",
+    "source": "AI Times",
+    "published": "2026-12-06",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Perplexity",
+     "에이전트"
+    ],
+    "summary": "AI 에이전트의 자율성이 고도화되는 시점에서, 퍼플렉시티의 방어 성공은 강력한 AI 보안 역량이 향후 기업 생존의 핵심 경쟁력이 될 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218155",
+    "source": "AI Times",
+    "published": "2026-12-06",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Amazon",
+     "GPU·데이터센터",
+     "NVIDIA"
+    ],
+    "summary": "아마존의 '트레이니엄'에 대한 개발자 호평은 엔비디아 중심의 AI 칩 독점 구조를 완화하고 비용 효율적인 대안으로 AI 생태계 다변화를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218175",
+    "source": "AI Times",
+    "published": "2026-12-07",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "이스트소프트의 '알비서' 출시설치형 AI 에이전트 시장은 보안성이 강조되는 B2B 및 공공 부문으로 AI 대중화를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218162",
+    "source": "AI Times",
+    "published": "2026-12-06",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [],
+    "summary": "이미지와 영상을 아우르는 통합 검색과 크리에이티브 도구의 발전은 멀티모달 AI가 실생활과 콘텐츠 제작 영역으로 깊숙이 스며들고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "中 유출 우려에 美 ‘AI 암호 연구’ 제동…구글·오픈AI·앤트로픽 일시 중단",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zOExiVkhROHQyRElKeEtoZy1rQy1Ea1JnUlRVajhCTm9Dcm4xQ3RQbDJBZmlsV3RSdV9lSVZ1d3BvdTc5TVFLNjh3MUxaY0swQWhObkF3?oc=5",
+    "source": "중앙일보",
+    "published": "2026-12-06",
+    "keyword": "구글",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Google",
+     "OpenAI",
+     "Anthropic",
+     "오픈소스"
+    ],
+    "summary": "미국의 AI 암호 연구 제동 조치는 기술 패권 경쟁 속에서 국가 안보와 오픈소스 생태계의 개방성 사이에서 빅테크 기업들의 전략적 딜레마를 심화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218178",
+    "source": "AI Times",
+    "published": "2026-12-07",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "코딩 AI"
+    ],
+    "summary": "AI 코딩 도구의 대중화는 개발 생산성을 극적으로 높이는 동시에, 코드 관리 시스템의 패러다임 전환을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218179",
+    "source": "AI Times",
+    "published": "2026-12-07",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "SK",
+     "NVIDIA",
+     "GPU·데이터센터"
+    ],
+    "summary": "SK하이닉스와 TSMC의 엔비디아 의존도 축소는 AI 반도체 생태계의 독점 구조를 완화하고 시장 경쟁을 다변화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "오픈AI, 성수동에 챗GPT 팝업 ‘닷생본부’ 연다...‘AI 에이전트 쇼핑’ 체험 극대화",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wUlVmeGtSdm1kdFdPbThxRmxvUGdMYklxU2VTR1R5cHJSRHIteXU1Mk90bHljeWNVczdMRm1nMkxEQUc1QXc?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-07",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "에이전트"
+    ],
+    "summary": "오픈AI의 이번 팝업은 단순한 마케팅을 넘어 AI 에이전트를 실생활에 안착시켜 일상적 소비의 패러다임을 바꿀 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "챗GPT로 세상 흔든 오픈AI, 성장세 멈추자 벌어진 일",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RaU45VUtraUl2ZnQwWUs1Y3N1RHhxVFVGd0RUcEY3SlVxQWRjZkJoWF9XZXBVbnktQWpHei1iWXkyLWhaUlMtUHlTeXo3R0tUQjR1MW9mT01IVHRndkNFMWxqcFNOSWRPaVJ6M09QRnV4d9IBdkFVX3lxTE14cDN2M2QxWnZXaUVvRmdnelI3SGVDWmI5SnQ3bGZzLXJRVFBpVjZyUVl6QnA4N3lheTVHejFHUDlON2R2M3hpYy1qMzFkR3dOMUJEU2dNSU5BX3BhalBMRkdBSGxueHduazlub2huT2EwVFc5MFE?oc=5",
+    "source": "포춘코리아",
+    "published": "2026-12-07",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 성장세 둔화는 단순한 기업의 정체를 넘어, 막대한 투자 대비 수익 창출이라는 AI 산업 전반의 실증적 검증과 비즈니스 모델 다변화가 필수적인 국면에 진입했음을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI 한계와 보안 우려 대두 속, 교육 현장은 비판적 리터러시 도입 모색",
+  "threads": [
+   {
+    "title": "AI의 오류와 보안 위험",
+    "body": "IBM이 AI 에이전트의 성능 저하 위험을 발견한 것과 맥을 같이하여, 퍼플렉시티는 자율 AI 해커의 공격을 차단하며 보안 역량의 중요성을 입증했습니다. 이는 기술 고도화에 따른 한계와 보안 대책이 시급함을 보여줍니다.",
+    "refs": [
+     "edu-1",
+     "tech-2"
+    ]
+   },
+   {
+    "title": "AI 시대의 평가와 교육과정 개편",
+    "body": "생성형 AI 시대에 맞춰 영국 대학의 학술 영어 과정이 비판적 디지털 리터러시를 통합하는 교육과정 개편 사례를 제시한 것처럼, 교육계에서도 AI 부정행위 사태를 계기로 수능 등 평가 체계 개편과 윤리 지침 마련의 필요성이 제기되고 있습니다.",
+    "refs": [
+     "edu-9",
+     "paper-4"
+    ]
+   }
+  ],
+  "classroom": "AI가 생성한 결과물을 무조건 수용하기보다, 그 한계와 오류를 비판적으로 검토하는 역질문 활동을 수업에 도입해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "0141a164f292"
+ },
+ "enrich": {
+  "hash": "969703acd5fd",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 9,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
