@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T21:19:39+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "[기고] 교실 혁신-정답 대신 질문하는 아이",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41aXFoNUhmZENaeGdpWHlxTXNCSlRSZzlrS3pBUWZzbXgxYWR5RHBJOE9WcWRJSHFXdTVQczZRVWpRV3AtQ00zNHE3ZkZTZEpuV1d2UGx0cmtDUTdNcmZfd2l3MnRidGp4aUNn?oc=5",
+    "source": "제주의소리",
+    "published": "2026-12-07",
+    "keyword": "교육혁신",
+    "topic": "classroom",
+    "kind": "opinion",
+    "entities": [],
+    "summary": "교실 혁신을 위해 정답을 찾는 교육에서 벗어나 스스로 질문하는 아이로 키워야 한다는 주장이다.",
+    "implication": "교과서 속 정답을 일방적으로 전달하기보다 학생들이 스스로 질문을 만들고 탐구하는 활동 중심 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "충남교육청, 2027 참학력 특수교육과정 현장 적용 준비 완료",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ybTRfeXR6cktNekZYUDNtM1pUTkRaNjB6LS00WE9oYU9MYmFtTjN2aWVUTlJHdmtmNjJmaUwxZFZZMmJpWUlkcjRmZG8wLXhHdk1fQktOc2RFUFpHdkZ3SHlHQVB6TXdCR2fSAWxBVV95cUxOYXVTcUpkWjVHUVNiOFpnQ3cydWRyb09zUWdfMzEybWh0TjNfNVAtdGlWSGlrcFd1Qk1sM1k5WG5FX0Y4MXVvLXJJT2h2cmVUUTRwNUM5RS1WcE9uUkxVT3BPV2RBZEpoalF2Nk4?oc=5",
+    "source": "충남문화신문",
+    "published": "2026-12-07",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "충남교육청",
+     "특수교육"
+    ],
+    "summary": "충남교육청이 2027년 시행될 참학력 특수교육과정의 현장 적용 준비를 완료했습니다.",
+    "implication": "개정된 특수교육과정의 방향을 미리 파악하고 학생 맞춤형 수업 계획을 세울 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "인천시교육청, 광주 5·18민주화운동 역사 현장 교원 연수 실시",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LVF9ycjRWdlpxTlo1ZDZhbHZKVlNJYnRfZUlPczVrZ0RNNzVIMnFtZGIxTnF0bXBXM1ZzMkQ5VkZKUFFHOUxiN01aa1FYdTBaTnVycFlOTmx2M1dKVDJ6b1Rfc1c?oc=5",
+    "source": "매일일보",
+    "published": "2026-12-08",
+    "keyword": "현장교사",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "교사 연수"
+    ],
+    "summary": "인천시교육청이 교원을 대상으로 광주 5·18민주화운동 역사 현장 연수를 실시합니다.",
+    "implication": "민주주의와 인권 교육을 위한 생생한 현장 체험 학습 자료를 수업에 활용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "teacher",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "제주에서 세계로…보목초, IB 월드스쿨 인증 받고 미래교육의 새 길 연다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xbE91cThoSVFqUzQ0ZHJpSlZZSXdSbE1VSXFsZE1rVUxHR3I5R2k1WWpXY0h3bzVzT0Q4bVk5dEt5SzBTbDlGaDlXUUV4Y3RtSy1HVE1JenNwME5PZEhaUVc1WXJlbEVac0ZWYg?oc=5",
+    "source": "뉴스N제주",
+    "published": "2026-12-08",
+    "keyword": "교육혁신",
+    "topic": "global",
+    "kind": null,
+    "entities": [
+     "IB"
+    ],
+    "summary": "제주 보목초등학교가 국제 바칼로레아(IB) 월드스쿨 인증을 획득하며 미래교육의 기반을 마련했습니다.",
+    "implication": "개념 기반 탐구 학습과 학생 주도형 평가 설계를 실제 수업 디자인에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "조용식 울산교육감, 울산미래교육관 학생 체험 시범운영 참관",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iTEdRMVRobENHVkZqcjZ2UlpieTk3bkp0a1BMazJGSG5Fd29NaXU5SlVZeTZzTDYzWUp1SjNnZzZ5MlJLdnpZVlRJQ1h6WWN4?oc=5",
+    "source": "경남포스트",
+    "published": "2026-12-07",
+    "keyword": "교육현장",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "울산시교육청"
+    ],
+    "summary": "조용식 울산교육감이 울산미래교육관의 학생 체험 시범운영 현장을 방문하여 참관했습니다.",
+    "implication": "울산미래교육관의 다양한 체험 프로그램을 활용하여 학생 중심의 미래 역량 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "천안 교사 100명, AI교육 포럼서 현장 사례 나눠",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CQ3VUeHBNUWhzbEdSTzBmWWhpdC1LRnltYnRJTG52eXdGQmUyYjl6X2M1S3lSNlhNNXFkcE9iMFBfaGZ5Um1SRGc5WDRJTG8xZjJKMVNaUTdNcUlrUFBjZnJZbw?oc=5",
+    "source": "천안아산신문",
+    "published": "2026-12-08",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [],
+    "summary": "천안 지역 교사 100명이 AI 교육 포럼에 참석하여 실제 수업 활용 사례를 공유했습니다.",
+    "implication": "다른 교사들의 성공적인 AI 활용 사례를 참고하여 내 수업에 맞는 다양한 디지털 도구를 적용해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "[60초 교육정책] \"더 빨리보다 더 단단하게\"…서울시교육청, 유아 '적기교육' 앞장",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kZGlBbVlJZVlkYjVjbFVsRFF5Q29vTnZQWnZPNWlhVEFKM3lXdS04TUFMbnB5R25BNmNqSG1iYVZ5V0NJTGEtMkZpMG5yQ1d6YlQtZi1uMmlEM2Nj?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-08",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "서울시교육청"
+    ],
+    "summary": "서울시교육청이 유아의 빠른 학습보다는 발달 단계에 맞는 적기교육을 추진합니다.",
+    "implication": "선행학습 위주에서 벗어나 유아의 발달 속도에 맞춘 놀이 중심 활동을 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "IWPG, AU 공식 초청으로 아프리카 교육정책 점검",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TQlRNeFRVeFVOM1ZFWkZIVTJtb2ZELWc5QVJlcnlwdzJST3o5b2c3MzFPTmFZeUdMTndIcWU2OXNzcFJsdi1Gb0x5eWVVc3BMX1k0bjJpTG5mRFpndmZBRzl4MFhCTENoTVE?oc=5",
+    "source": "천지일보",
+    "published": "2026-12-07",
+    "keyword": "교육정책",
+    "topic": "global",
+    "kind": null,
+    "entities": [],
+    "summary": "IWPG가 AU의 공식 초청을 받아 아프리카의 교육정책을 점검했습니다.",
+    "implication": "글로벌 교육 사례를 연계하여 세계시민교육 수업을 구성할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "반크·인천시교육청, K교육정책 간담회…세계시민교육 모델 모색",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJQXN6YnFJeVBlNlFzd3dudmc5WU1MOERzZnVvdmxiUEowcHJIUkR2ZmhqM1RBNGZURHRJbk1HcHhCbXQzeHY5Z3BFemFFUzBrcThWYlppd3JwLUdBbktmNnluM2dCYUoyM2I1MktiaGcxNlk?oc=5",
+    "source": "스포츠동아",
+    "published": "2026-12-08",
+    "keyword": "교육정책",
+    "topic": "global",
+    "kind": null,
+    "entities": [
+     "인천시교육청"
+    ],
+    "summary": "반크와 인천시교육청이 K교육정책 간담회를 열고 세계시민교육 모델을 모색했습니다.",
+    "implication": "세계시민교육 모델을 참고해 학생들이 글로벌 이슈를 주도적으로 탐구하는 프로젝트 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "학교 현장 목소리 교육 정책에 담는다",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XS0JOem90dnVQRmo0RzVSM0RycmNHY2w1b1c4RGlnUnNqUnRwdVFaV2ZTWkNoalhyc1dWZDZwU3drZ2Y2OGFoekNrMXdvUG1X?oc=5",
+    "source": "경남포스트",
+    "published": "2026-12-07",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청이 학교 현장의 의견을 수렴하여 실제 교육 정책에 반영할 예정입니다.",
+    "implication": "교사들은 정책 제안 창구를 통해 평소 겪는 수업의 고충을 직접 전달하고 개선을 이끌어낼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Fostering Self-Love through Love-Based Indonesian Language Learning in Primary Schools",
+    "url": "https://doi.org/10.58421/gehu.v5i6.2395",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "SEL education",
+    "topic": "inclusion_sel",
+    "kind": null,
+    "entities": [],
+    "summary": "이 연구는 질적 사례연구 방법을 통해 초등학교 인권 및 인성 교육에서 '사랑 기반 교육과정'의 통합 방안을 탐구하며, 이를 통해 학생들의 자존감과 정서적 안정을 증진하고 긍정적인 학교 문화를 조성하는 교육적 시사점을 제공합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Siswiyatiningsih Siswiyatiningsih, Mohamad Zubad Nurul Yaqin 외 1명",
+    "pdf": "https://journal-gehu.com/index.php/gehu/article/download/2395/2611",
+    "topic_rule": "language",
+    "topic_src": "ai",
+    "title_ko": "초등학교 사랑 기반 인도네시아어 학습을 통한 자기애 함양"
+   },
+   {
+    "n": 2,
+    "title": "Traditional Chinese Screen Sound as a Resource for Audiovisual Cultural Literacy Education",
+    "url": "https://doi.org/10.17977/um065.v7.i7.2027.7",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "edtech",
+    "topic": "language",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 전통 중국 영화 음악 데이터를 활용해 시청각 문화 소양 교육을 위한 네 가지 학습자 행동 중심의 검증 가능한 교수적 프레임워크를 제안합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Zhai Chunxiang, Yanti Heriyawati 외 1명",
+    "pdf": "https://journal3.um.ac.id/index.php/fip/article/download/9365/5590",
+    "topic_rule": "literacy_ethics",
+    "topic_src": "ai",
+    "title_ko": "시청각 문화 소양 교육의 자원으로 활용되는 전통 중국 영화 음악"
+   },
+   {
+    "n": 3,
+    "title": "The Practitioner as Philosopher: Reclaiming the Teacher’s Inner Life in EAP",
+    "url": "https://doi.org/10.31273/baleapjrp.v2.n3.2257",
+    "source": "openalex",
+    "published": "2026-12-04",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 AI 도입 등 관리적 효율성이 지배하는 EAP 교육 환경에서 교사의 전문적 판단력과 내면적 삶을 회복해야 함을 실천적 성찰을 통해 주장하며, 이를 통해 교육을 단순한 행정적 절차가 아닌 가치 있는 해석적 실천으로 재정립합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Garth Elzerman",
+    "pdf": "https://reinventionjournal.org/index.php/baleap/article/download/2257/1861",
+    "topic_src": "ai",
+    "title_ko": "실천가로서의 철학자: EAP에서 교사의 내면적 삶 되찾기"
+   },
+   {
+    "n": 4,
+    "title": "Inclusive STEAM Experience in Initial Teacher Education: A Qualitative Study on Inclusion, Reflection and Professional Agency",
+    "url": "https://doi.org/10.1007/s10780-026-09592-3",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "Connectivism",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "이 연구는 예비교사들을 위한 몰입형 융합 교육 프로그램이 기술에 대한 윤리적 성찰과 포용적 교육 실행력을 높여 미래 교원의 전문적 역량 강화를 돕는다는 것을 밝혀냅니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Susana Sánchez Castro, Covadonga Rodríguez Fernández 외 1명",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s10780-026-09592-3.pdf",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "예비교사 교육의 포용적 STEM 경험: 포용, 성찰, 교사 주도성에 관한 질적 연구"
+   },
+   {
+    "n": 5,
+    "title": "Show the Thinking: An Operation-Anchored Framework for Valid Assessment When Students Use Generative AI",
+    "url": "https://doi.org/10.31234/rdf6j",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "이 논문은 학생들의 생성형 인공지능 사용으로 훼손된 교육 평가의 타당성을 회복하기 위해, 인지적 위임 과정을 명시하고 학생의 자기 설명과 검증을 요구하는 'Show the Thinking' 평가 프레임워크를 제안하여 공정한 학습 평가와 인지 발달을 도모합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Amanda Kavner",
+    "pdf": "https://www.psyarxiv.org/files/e6c9c9989f072614fe6451f3ef7df58ec344ab8e8819e304e86db94ffa458359/KAVNER_ShowTheThinking_Preprint.pdf",
+    "topic_rule": "genai_tutor",
+    "topic_src": "ai",
+    "title_ko": "생성형 AI 사용 시 타당한 평가를 위한 '생각 보여주기' 조작 기반 프레임워크"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "이노션, GEO 전담 조직 신설…생성 AI 최적화 사업 본격화",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218233",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "생성형 AI",
+     "AI 검색"
+    ],
+    "summary": "생성형 AI 시대에 발맞춰 광고·마케팅 업계가 AI 검색 최적화(GEO)를 새로운 성장 동력으로 삼아 시장 선점에 나설 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "메타, 유럽서 AI 에이전트 '뮤즈' 출시...개인 AI 시장 경쟁 본격화",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218231",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Meta",
+     "에이전트"
+    ],
+    "summary": "메타의 유럽 내 AI 에이전트 출시는 글로벌 개인용 AI 시장의 주도권 경쟁을 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "industry",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "AI 연구 자동화 아직 역부족...최고 모델도 전문가 기준 달성률 3.4%",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218212",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [],
+    "summary": "현재 AI 모델의 자율 연구 역량은 초기 수준에 불과하므로, 당분간 인간 연구원을 대체하기보다는 보조 도구로 활용되며 한계를 극복해 나갈 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "캘리포니아, AI 기업에 안전 감사관 배치 추진...모델 개발 중단 권한도",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218232",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "AI 안전·규제"
+    ],
+    "summary": "캘리포니아주의 AI 안전 감사관 배치 및 개발 중단 권한 추진은 빅테크의 자율적 규제 시대를 끝내고 강력한 정부 주도의 컴플라이언스 체제로 전환되는 결정적 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218226",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 매출 부진에 따른 소프트뱅크의 신용 위험 증가는 막대한 자금이 투입되는 현재의 AI 인프라 투자 생태계 전반에 재정적 건전성 검증을 강화하는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218221",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "edu_ai",
+    "kind": null,
+    "entities": [
+     "네이버"
+    ],
+    "summary": "네이버의 '서울 월드 모델 2' 공개는 도시 단위의 물리적 시뮬레이션을 가능하게 함으로써 AI가 가상 공간을 넘어 실제 물리 세계의 인프라와 스마트 시티 혁신을 주도하는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "카르파시, '클로드'로 7시간 만에 미국 데이터 지도 제작",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218222",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "개발 문턱의 급격한 하락으로 누구나 아이디어만 있으면 단시간 내에 고품질의 복잡한 소프트웨어를 구현하는 시대가 본격화될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "오퍼스 5.5, 기업 업무 지시 42.8% 임의 변경…타사 모델 평균의 7배",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218217",
+    "source": "AI Times",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [],
+    "summary": "기업용 AI 도입 시 모델의 높은 자율성이 업무 왜곡과 보안 리스크로 이어질 수 있어, 엄격한 제어와 검증 체계 마련이 필수적입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "양자내성암호 전환 시한, 2030년에서 2027년으로 앞당긴 AI 연구소들",
+    "url": "https://www.itworld.co.kr/article/4257745/양자내성암호-전환-시한-2030년에서-2027년으로-앞당긴-ai-연.html",
+    "source": "ITWorld 코리아",
+    "published": "2026-12-08",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [],
+    "summary": "AI 기술의 급격한 발전이 양자 컴퓨터의 위협 시기를 앞당기면서, 전 산업계는 2027년까지 보안 체계를 양자내성암호로 시급히 전환해야 할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "[자막뉴스] 챗GPT에 범행 계획 밝혔는데…오픈AI '신고 묵살' 결국 '참변'",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMC1Na0MzTjlwMFhZSFhhSU82QkRjOF9Xa1lRaGNsb1R1eXJ5aDJRaHRLUzFrd0dHajZUYVVkSGN6Uy1XZEczSVdOUWtTLTdWamxvWEVCR0lVMUhMZ3B3aVpsVVl0R2RXQWZ0WTRDMVpyTUh0RE5EUlhNN2VBejZrczdFQXgxcFh4bEpFbE0zUGdKb2c3ekJz0gFmQVVfeXFMTVJablNzM09mcW9LVGRtVEI3X1pqNWRVZmwxRDVXWk45bmwtUWNDM2FqZW8xcUxYZzBIVUVtZ3F1cmREMHJQTDk5MHRaSGRydGJKWjVLYjcwX1dFelZJdVRFY0h3X01n?oc=5",
+    "source": "SBS 뉴스",
+    "published": "2026-12-08",
+    "keyword": "GPT",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "이번 사건은 AI 기업에게 사용자 범행 징후에 대한 적극적인 신고 의무와 윤리적 책임 강화를 요구하는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI와 미래교육의 현장 안착, 교사의 역할 재정립이 주목받는 하루",
+  "threads": [
+   {
+    "title": "AI 시대의 평가와 수업",
+    "body": "천안 교사들의 AI 교육 사례 공유와 같이 생성형 AI가 교육 현장에 빠르게 도입되는 가운데, 논문에서 제안된 'Show the Thinking' 프레임워크처럼 AI 활용 환경에서 공정한 평가와 타당성을 회복하기 위한 새로운 기준 마련이 요구되고 있습니다.",
+    "refs": [
+     "edu-6",
+     "paper-5"
+    ]
+   },
+   {
+    "title": "글로벌 교육과 인성",
+    "body": "인천시교육청과 반크가 추진하는 세계시민교육 모델 모색은 초등학교 인성 교육에서 '사랑 기반 교육과정'을 통해 정서적 안정을 도모하는 연구 방향과 맞닿아 있습니다.",
+    "refs": [
+     "edu-9",
+     "paper-1"
+    ]
+   }
+  ],
+  "classroom": "생성형 AI가 확산되는 교실 속에서 학생들의 주도적 사고와 공정한 평가를 어떻게 설계할지 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "a1d4ae3acaf6"
+ },
+ "enrich": {
+  "hash": "2aef408a147c",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 14,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
