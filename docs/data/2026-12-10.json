@@ -1,0 +1,536 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T00:33:15+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "[홍산로 오피니언] 서·논술형 수능, '실력을 기르는 평가'의 설계도가 필요하다",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mSHJrY2NsY3JVRE5qWUw5a2hybEhCa1I3WUVVYjlsbE93Z3ZrT0xuTzZMaDB2bzd2cnZ1cUpWdjUtOENvTmhYVUdtM2ZvM1RwRjUycnlXTENNZ1A2ZFRsUg?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-12-08",
+    "keyword": "현장교사",
+    "topic": "policy",
+    "kind": "opinion",
+    "entities": [
+     "수능·대입"
+    ],
+    "summary": "수능 서·논술형 도입을 위해 실력을 정확히 측정할 수 있는 평가 설계도가 필요합니다.",
+    "implication": "학생들의 비판적 사고력을 키우는 서·논술형 평가 문항을 수업 중 형성평가에 활용할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "세종 이어 부산·인천 등 외부인 학교 침입에 교사노조들, 우려 제기",
+    "url": "https://www.edpl.co.kr/news/articleView.html?idxno=22287",
+    "source": "교육플러스",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "교원단체"
+    ],
+    "summary": "세종시에 이어 부산과 인천 등에서도 외부인 학교 침입 사건이 발생하자, 교사노조들은 전문 보안인력 확충과 교사 업무 분리를 촉구했습니다.",
+    "implication": "학교 내 외부인 침입 및 비상 상황 발생 시 교사 개인이 대응하지 않고 교육청과 전담 인력이 개입하도록 요구할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "teacher",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "경남 교육정책협의회 출범, 현장 목소리 정책에 담는다",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Yd2VleDVyc1RJaVFvdUxINkNRTEpuazNnM3NHamRMblRudVNFSDN6SmNzOV9JdFFRWHNPMHlJZngwcWpvVF9pMVhzaEVVSU02QUx4c29XV2h4eE5HTnR3c0tFekpEMUZJbmxV?oc=5",
+    "source": "경남미디어",
+    "published": "2026-12-09",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청이 현장의 목소리를 정책에 반영하기 위해 교육정책협의회를 출범했습니다.",
+    "implication": "교사들의 현장 의견이 정책에 직접 반영되므로, 평소 수업에서 느낀 개선점을 적극 제안할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "달서구, 생성형 AI 활용 디지털 교육과정 마무리",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51SF9hTTZrWVVpVlZoV21KRkRZSl83RWlwdW95ZGV1QWpNc2ltOGIwd1Y2MUY0X2J5QlVFemEtaGNDMUgycHR1VnN3d0ZQS0E5U19QdlRuX2l4cEtMdnJRLWNJb2MzREtHS2NEQjV3?oc=5",
+    "source": "전국매일신문",
+    "published": "2026-12-09",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "달서구가 생성형 AI를 활용한 디지털 교육과정을 성공적으로 마쳤습니다.",
+    "implication": "학생들과 함께 생성형 AI를 활용하여 창의적인 디지털 학습 활동을 진행할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "충남교육청 AI교육 자문에 호서대·선문대·순천향대 교수",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY2dxYkhPdUZqdmlwV2J3bURETHgwZnlzM1JDWHZfazBLMGpLTHhyUjBITFhqaVRTX1YybTZQMTE4b19UWnFEYTUxaXNVVV9mT0RWSzRadXljaFVDRUFCelY5UQ?oc=5",
+    "source": "천안아산신문",
+    "published": "2026-12-09",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충남교육청"
+    ],
+    "summary": "충남교육청이 AI 교육 강화를 위해 호서대, 선문대, 순천향대 교수들을 자문위원으로 위촉했습니다.",
+    "implication": "대학의 전문 인력과 연계하여 검증된 AI 교육 프로그램을 우리 학급 수업에 바로 적용할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "조용식 울산교육감, 중학교 학부모와 교육 현안 소통",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JWDl0VG5iS0tXT2p2dkxMc0l5elN4eWotbEFHNVlKRl8yNmFZWDVnR2p5djQwcXBCSEtQOUtfT1VtcGV6M2JYclRkX0M2NFNN?oc=5",
+    "source": "경남포스트",
+    "published": "2026-12-08",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "울산시교육청"
+    ],
+    "summary": "조용식 울산교육감이 중학교 학부모들을 만나 다양한 교육 현안에 대해 소통했다.",
+    "implication": "학부모와의 소통 내용을 반영하여 가정과 연계한 학급 운영 프로그램을 설계할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "충남교육청 \"교육현장 최대 현안은 '작은학교 살리기'\"",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OUGFoOUIyQVNTZkViT2owY1E3RTljWW5hX0ZWRHNZMm5YOFdaYWZlbmUxRWt5TGZIWGFUdTlNUTRQQ1oxYTRYUV9wZWhHS3lpcWhtYy1FSjVwRE9t?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-09",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "충남교육청"
+    ],
+    "summary": "충남교육청이 교육 현장의 최대 현안으로 '작은학교 살리기'를 꼽았습니다.",
+    "implication": "지역 특색을 살린 소규모 학급 맞춤형 프로젝트 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "함양 학교장들 IB교육 현장서 학생중심 수업 방안 모색",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqQTRfZzdZQ1p1OFE0SlJfQURwUlpCdXc5SWl6anluakR0MXlJYm1SZFZKTnpXZlI3NnAtV09fOTUyYWJhNXZwVkdrOWU4YXAtUDgzTk9sVzZYcE5xTmdHSTFFMjBoZmxFTmc?oc=5",
+    "source": "서부경남신문",
+    "published": "2026-12-09",
+    "keyword": "교육현장",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "IB"
+    ],
+    "summary": "함양의 학교장들이 IB교육 현장을 방문하여 학생 중심의 수업 방안을 모색했습니다.",
+    "implication": "교사들은 암기식 수업에서 벗어나 학생이 주도하는 탐구형 수업 설계를 배울 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "경남교육청, 'AI 전략위원회' 출범…미래교육 대전환 시동",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzbG5QQjJDUk11VzQ3dHQxdGs0bkE5Yzk0NWtuemxKLVRCa1k2QXBxMVozb1BmeE4xNnVrUXpValFCV2ZPSlR5TWIzeV9BTjFGMlVEekhuV2hTVWPSAWBBVV95cUxNcXU2RjBneFdvMjlSU2UwdkFVVmdxX3BVR0xXR0c1ZFV1LXhyclY1NkNUeTRBYlFOcnNPX1NLSG5Id09ndzZxRktMT0N0S1RSNWFESnFrM25ITjdpRUYyVTc?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-09",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "경남교육청",
+     "개인화 학습"
+    ],
+    "summary": "경남교육청이 AI 전략위원회를 출범하며 미래교육으로의 전환을 본격적으로 시작했습니다.",
+    "implication": "교사들은 인공지능 관련 교육 정책과 도구를 실제 수업에 도입하여 맞춤형 학습을 설계할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "[현장영상] \"제도는 바뀌어도 교실은 지킨다\"… 교육감들, 교부금 개편 후 첫 대국민 약속",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5NUxieWQyNVlBeXJoZFcxSjNkejc0REsyOTZSQy1pRTAxTDJkTFJnWG9rR2xkRUlPTDhPUXN0UXZuQUlzLV9DME90OEFhZ2p6akFOVnBCSDY3V1Ywa284eA?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-12-08",
+    "keyword": "AI디지털교육",
+    "topic": "policy",
+    "kind": "feature",
+    "entities": [
+     "교육 예산"
+    ],
+    "summary": "교육감들이 교부금 개편 이후에도 교실을 지키겠다고 대국민 약속을 발표했습니다.",
+    "implication": "제도 변화 속에서도 흔들림 없이 학생들의 배움과 수업에 집중할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "The Role of Instructors in Secondary Schools on 21st Century Technology: Influence on Students Learning Outcome in the Nigerian System of Education",
+    "url": "https://doi.org/10.64388/ire1724241",
+    "source": "openalex",
+    "published": "2026-12-07",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 질적 문헌 검토를 통해 나이지리아 중등학교 교사들이 혁신적인 디지털 교육 전략을 활용하여 학생의 학습 성과와 비판적 사고를 향상시키는 역할을 분석하고, 이를 통해 전통 교육과 현대 기술의 간극을 좁혀 학생들을 미래 사회에 대비시킵니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Ugah Joseph Chukwudi, Agu Louisa Ngozi",
+    "pdf": "https://www.irejournals.com/formatedpaper/1724241.pdf",
+    "dup_of": "2026-12-09",
+    "topic_src": "ai",
+    "title_ko": "중등학교 교사의 21세기 기술 활용 역할: 나이지리아 교육 시스템에서의 학생 학습 성과 영향"
+   },
+   {
+    "n": 2,
+    "title": "Why Mars, with Mobots, Now? Probing the Work of Making a “Pedagogical Scenario” Work",
+    "url": "https://doi.org/10.1002/symb.70090",
+    "source": "openalex",
+    "published": "2026-12-06",
+    "keyword": "edtech",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [
+     "로봇·휴머노이드"
+    ],
+    "summary": "비디오 민속학을 활용하여 스위스의 초등학교 로봇 활용 디지털 교육 현장을 분석함으로써, 교사들이 화성 탐사 시나리오를 구현하는 과정에서의 실천적 과제와 대안적 교육의 방향성을 고찰합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Philippe Sormani",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/symb.70090",
+    "dup_of": "2026-12-09",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "왜 지금 모봇과 함께 화성인가? '교육적 시나리오'를 작동시키는 작업 탐구"
+   },
+   {
+    "n": 3,
+    "title": "The Role of Teacher Agency in Realising EdTech's Potential to Reduce Teacher Workload and Improve Teacher Retention",
+    "url": "http://dx.doi.org/10.1002/berj.70117",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 영국 교사들의 에듀테크 경험에 대한 혼합 연구(인터뷰 및 설문조사)를 바탕으로, 에듀테크가 교사의 업무 부담을 줄이고 이탈 위기를 해결하기 위해서는 교사의 전문적 주체성이 보장되어야 함을 분석하고 교원 교육 및 정책 개선에 시사점을 제공합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "John Gordon, Kristi Nourie 외 1명",
+    "pdf": "http://dx.doi.org/10.1002/berj.70117",
+    "dup_of": "2026-12-09",
+    "topic_src": "ai",
+    "title_ko": "에듀테크의 잠재력을 실현하여 교사 업무를 줄이고 교사 유지율을 높이는 데 있어 교사 주체성의 역할"
+   },
+   {
+    "n": 4,
+    "title": "The AI Balancing Act: Policies, Practices, and Purpose for Schools",
+    "url": "https://www.solutiontree.com/products/books/ai-balancing-act.html",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "educational AI",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 교육구 리더들이 학교 현장에서 AI를 안전하고 윤리적으로 도입할 수 있도록 정책 수립부터 실행까지 포괄적인 단계별 지침을 제공하여 교육 경험을 향상시킵니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Samantha K. Dykes, Rachel E. Morris",
+    "pdf": "https://www.solutiontree.com/products/books/ai-balancing-act.html",
+    "dup_of": "2026-12-09",
+    "topic_src": "ai",
+    "title_ko": "AI의 균형 잡기: 학교를 위한 정책, 실천, 그리고 목적"
+   },
+   {
+    "n": 5,
+    "title": "Artificial Intelligence in Mathematics Education: A Two-Dimensional Conceptual Framework and Meta-Review",
+    "url": "http://dx.doi.org/10.1007/s11858-026-01827-y",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "educational AI",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [
+     "Meta"
+    ],
+    "summary": "본 논문은 기존의 체계적인 문헌들을 메타 리뷰하여 수학교육에서 활용되는 인공지능의 기술적 유형과 교육적 역할을 두 가지 차원의 개념적 틀로 통합하여 제시함으로써 향후 연구와 책임감 있는 기술 통합의 기틀을 마련합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Maike Schindler, Mustafa Cevikbas 외 1명",
+    "pdf": "http://dx.doi.org/10.1007/s11858-026-01827-y",
+    "dup_of": "2026-12-09",
+    "topic_src": "ai",
+    "title_ko": "수학교육에서의 인공지능: 이차원적 개념 틀과 메타 리뷰"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218255",
+    "source": "AI Times",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "GPU·데이터센터"
+    ],
+    "summary": "구글 검색어 1위를 차지한 제미나이의 약상은 AI 기술이 이제 단순한 검색을 넘어 전 산업의 인프라와 일상으로 깊숙이 침투하고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "메타, AI 에이전트 '뮤즈' 애플 카플레이에 탑재...챗GPT·제미나이·클로드와 경쟁",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oWHlJejA4czJYQk1rQ3BnazJoaFJwRTg1NlZzWUFnRGZnVFA4NEJJR1dSazZaYjBLOXBDLXF5Zmw4S2FJcHItaE9OVHBlcGw5V2NYc0FNa203cmRodVFzckJ0Q3Z1NXZEOEhJc2NYME82WDQ?oc=5",
+    "source": "디지털투데이",
+    "published": "2026-12-08",
+    "keyword": "GPT",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Meta",
+     "에이전트",
+     "Apple",
+     "ChatGPT",
+     "Gemini",
+     "Claude"
+    ],
+    "summary": "메타의 '뮤즈' 애플 카플레이 탑재는 차량용 AI 어시스턴트 시장의 주도권을 잡기 위한 빅테크 간 경쟁을 더욱 격화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218269",
+    "source": "AI Times",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude"
+    ],
+    "summary": "AI가 단순한 텍스트 처리를 넘어 고차원적 수학적 추론 영역까지 해결함에 따라, 향후 과학적 발견과 학술 연구를 가속화하는 핵심 도구로 자리잡을 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "챗GPT·클로드 글에서 여전히 'AI 냄새' 나는 이유…팡그램 CEO가 밝힌 '지문'의 정체",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcUs1d196NzBLcGhCY3diSGs4cUtDYjFwdEd2QllVUzNXeUtid3dxWEFhV20tazdNYTdFUFNQRG1mLUZzaG5sMXBTb1l2Wk1pU3hxX3BVaWprWjEwV0Q4cHhsOURJb3hvQkJPVl9RSTFmTThQRzN5WDN3RXliVVhfbzdZYUw3MkE?oc=5",
+    "source": "네이버 프리미엄콘텐츠",
+    "published": "2026-12-08",
+    "keyword": "GPT",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "Claude"
+    ],
+    "summary": "AI 텍스트 감지 기술의 발전은 향후 콘텐츠 시장에서 인간 고유의 독창성을 증명하고 차별화하는 것이 기업과 크리에이터의 핵심 생존 전략이 되게 할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "챗GPT, 총기난사범에 범행 시뮬레이션 제공...유족, 오픈AI 제소",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHB3UmJKRW02eTZ5WjhVTXIxc3hzOTlkTkpoY21kbHdEa0M5Zkhfd1ZRWGdQOVU4QXo2WVlYQlhLNjN3T050dWVjeTdjcXRiR2k5Z0tQbnVBU1dpWDF4S3I1djZjRUR1cTFhVDhpYV9yaFdvSm03anRueDkzRXlOUmgwZDRHSUVmTUo0RQ?oc=5",
+    "source": "YTN 사이언스",
+    "published": "2026-12-09",
+    "keyword": "GPT",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "이번 사건은 AI 모델의 안전 장치 우회와 시뮬레이션 기능 악용에 대한 책임 소재를 물으며, 향후 고도화된 콘텐츠 필터링과 강력한 법적 규제 도입을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "product",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "한국에서 커지는 챗GPT…오픈AI의 ‘투트랙’ 사업 승부수",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTbnFRR3lVN21iZUNVVTRPdmhUSHBfTmZsb3JBOHYxQXFReVVNVlVXTkJ6YXA4RzkwUUJ4WHVXQ2w3ZlVmUHc2dzR6NFNiOEE3?oc=5",
+    "source": "세계일보",
+    "published": "2026-12-09",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 국내 투트랙 전략은 글로벌 AI 기업이 현지 맞춤형 파트너십을 통해 생태계 주도권을 선점하는 표준 모델이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "챗GPT 이름 호칭 중단, 오픈AI \"과도하게 수정했다\" 복구 중",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVkUzS0o3MDFQY29mTW93dWlqb3RCNWJYTjFzZkVHdEN0MW5EVjExMm45OWdSS2VXLS15TE41LUpKQTQwdWxSc2dpeVlGNXhkbWp6TnpPWmpic0EtbG1nLUw2eUFJaTBkTjB4UFB4dGs?oc=5",
+    "source": "디지털포커스",
+    "published": "2026-12-09",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "이번 오픈AI의 호칭 복구 조치는 AI와 인간의 감성적 상호작용에서 사용자 경험과 신뢰 유지가 기업의 핵심 경쟁력임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "네이버가 구글·오픈AI와의 AI 경쟁서 '창작자'에 주목한 이유",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CUTNCTmtyOHJLSE9MZ1JIaWphLWlIVTBxWVF5U2dnTE5TUWhmUjQ4YlZTRHRTaGRST3FHQW5jbTRNT0xXMGNHS1JMTGNrNENRemRMaXNR?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-09",
+    "keyword": "오픈AI",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "네이버",
+     "Google",
+     "OpenAI"
+    ],
+    "summary": "네이버의 창작자 중심 AI 전략은 글로벌 빅테크의 범용 기술 경쟁 속에서 독보적인 로컬 데이터와 수익 창출 모델을 확보하는 차별화된 생존 해법이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "usecase",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "아마존서 살 물건도 챗GPT에 묻는다…자체 AI보다 인기",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRHRKSVotU0JTMEpHU1pCN1J5NWRNNmVpbEVNdG4xbE03MFFmSnFXaVFjUmZZazg3OUl2Rl9MOWFQZklqcUVSNktvMk5YMzI3VzdEYnVB?oc=5",
+    "source": "지디넷코리아",
+    "published": "2026-12-09",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Amazon",
+     "ChatGPT"
+    ],
+    "summary": "아마존 쇼핑에서도 자체 AI 대신 챗GPT가 선호되는 현상은 빅테크의 폐쇄적 생태계보다 범용성 높은 초거대 AI의 플랫폼 종속력이 향후 시장을 주도할 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218262",
+    "source": "AI Times",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "edu_ai",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI의 탁월한 설득력과 인간 상호작용 능력은 향후 마케팅, 협상, 정치 등 사회 전반의 소통 방식을 근본적으로 재편할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "usecase",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {
+  "edu": "2026-12-09",
+  "paper": "2026-12-09",
+  "tech": "2026-12-09"
+ },
+ "notes": {},
+ "synthesis": {
+  "headline": "학교 현장의 AI 교육 도입과 교사 지원 방안 모색",
+  "threads": [
+   {
+    "title": "AI 교육과 정책 도입",
+    "body": "지자체와 교육청은 생성형 AI를 활용한 디지털 교육과정과 자문 체계를 구축하고 있으며, 이는 연구에서 강조하는 학교 현장의 AI 통합 흐름과 일치합니다. 이러한 기술 도입은 교육 현장의 실질적인 변화를 이끌어내고 있습니다.",
+    "refs": [
+     "edu-4",
+     "edu-5",
+     "paper-4"
+    ]
+   },
+   {
+    "title": "에듀테크와 교사 주체성",
+    "body": "영국 연구 논문에서는 에듀테크가 교사의 업무 부담을 줄이기 위해 교사의 전문적 주체성이 보장되어야 함을 분석했습니다. 한편, 교육감들은 제도 변화 속에서도 교실을 지키겠다고 약속하며 교사의 역할을 강조하고 있습니다.",
+    "refs": [
+     "edu-10",
+     "paper-3"
+    ]
+   }
+  ],
+  "classroom": "내일 수업에서는 생성형 AI 도구를 활용할 때 교사의 전문적 주체성을 어떻게 발휘할 수 있을지 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "43593431089a"
+ },
+ "enrich": {
+  "hash": "986a38e69872",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 11,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
