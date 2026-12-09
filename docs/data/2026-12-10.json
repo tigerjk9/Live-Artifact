@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T00:33:15+09:00",
+ "generated_at": "2026-12-10T02:06:29+09:00",
  "sections": {
   "edu": [
    {
@@ -207,7 +207,7 @@
     "pdf": "https://www.irejournals.com/formatedpaper/1724241.pdf",
     "dup_of": "2026-12-09",
     "topic_src": "ai",
-    "title_ko": "중등학교 교사의 21세기 기술 활용 역할: 나이지리아 교육 시스템에서의 학생 학습 성과 영향"
+    "title_ko": "나이지리아 중등 교사의 21세기 기술 활용: 학생 학습 성과에 미치는 영향"
    },
    {
     "n": 2,
@@ -229,7 +229,7 @@
     "dup_of": "2026-12-09",
     "topic_rule": "design_curric",
     "topic_src": "ai",
-    "title_ko": "왜 지금 모봇과 함께 화성인가? '교육적 시나리오'를 작동시키는 작업 탐구"
+    "title_ko": "로봇과 함께하는 화성 탐사, '교육적 시나리오' 구현의 실제 연구"
    },
    {
     "n": 3,
@@ -248,7 +248,7 @@
     "pdf": "http://dx.doi.org/10.1002/berj.70117",
     "dup_of": "2026-12-09",
     "topic_src": "ai",
-    "title_ko": "에듀테크의 잠재력을 실현하여 교사 업무를 줄이고 교사 유지율을 높이는 데 있어 교사 주체성의 역할"
+    "title_ko": "에듀테크가 교사 업무 경감 및 이탈 방지에 기여하기 위한 교사 주체성의 역할"
    },
    {
     "n": 4,
@@ -267,7 +267,7 @@
     "pdf": "https://www.solutiontree.com/products/books/ai-balancing-act.html",
     "dup_of": "2026-12-09",
     "topic_src": "ai",
-    "title_ko": "AI의 균형 잡기: 학교를 위한 정책, 실천, 그리고 목적"
+    "title_ko": "AI 균형 맞추기: 학교를 위한 정책, 실제 사례, 그리고 목적"
    },
    {
     "n": 5,
@@ -276,7 +276,7 @@
     "source": "eric",
     "published": "2026-01-01",
     "keyword": "educational AI",
-    "topic": "stem_ct",
+    "topic": "personalized",
     "kind": null,
     "entities": [
      "Meta"
@@ -287,8 +287,9 @@
     "authors": "Maike Schindler, Mustafa Cevikbas 외 1명",
     "pdf": "http://dx.doi.org/10.1007/s11858-026-01827-y",
     "dup_of": "2026-12-09",
+    "topic_rule": "stem_ct",
     "topic_src": "ai",
-    "title_ko": "수학교육에서의 인공지능: 이차원적 개념 틀과 메타 리뷰"
+    "title_ko": "수학교육에서의 인공지능: 이차원적 개념 프레임워크와 메타 리뷰"
    }
   ],
   "tech": [
@@ -319,7 +320,7 @@
     "source": "디지털투데이",
     "published": "2026-12-08",
     "keyword": "GPT",
-    "topic": "agent_dev",
+    "topic": "product",
     "kind": null,
     "entities": [
      "Meta",
@@ -481,7 +482,7 @@
     "source": "AI Times",
     "published": "2026-12-09",
     "keyword": "",
-    "topic": "edu_ai",
+    "topic": "usecase",
     "kind": null,
     "entities": [
      "생성형 AI"
@@ -490,7 +491,6 @@
     "implication": "",
     "ai": true,
     "dup_of": "2026-12-09",
-    "topic_rule": "usecase",
     "topic_src": "ai"
    }
   ]
