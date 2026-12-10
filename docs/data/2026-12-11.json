@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T00:57:06+09:00",
+ "generated_at": "2026-12-11T01:46:31+09:00",
  "sections": {
   "edu": [
    {
@@ -27,13 +27,12 @@
     "source": "에듀프레스",
     "published": "2026-12-09",
     "keyword": "",
-    "topic": "ai_digital",
+    "topic": "classroom",
     "kind": null,
     "entities": [],
     "summary": "염재호 태재대 총장은 AI 시대에 맞춰 지식 전달식 강의를 지양하고 학생 중심의 능동적 학습과 문제해결 역량을 길러야 한다고 강조했습니다.",
     "implication": "교사의 일방적인 강의 시간을 줄이고 학생들이 직접 토론하고 협업하는 참여형 수업을 설계할 수 있습니다.",
     "ai": true,
-    "topic_rule": "classroom",
     "topic_src": "ai"
    },
    {
@@ -133,7 +132,7 @@
     "source": "한국시민기자협회 뉴스포털1",
     "published": "2026-12-10",
     "keyword": "에듀테크",
-    "topic": "ai_digital",
+    "topic": "policy",
     "kind": null,
     "entities": [
      "대전시교육청"
@@ -151,12 +150,13 @@
     "source": "한국강사신문",
     "published": "2026-12-10",
     "keyword": "",
-    "topic": "teacher",
+    "topic": "higher_ed",
     "kind": null,
     "entities": [],
     "summary": "교원임용시험 전문 브랜드 패스원임용이 강사진을 확대하고 노량진으로 이전해 2028학년도 시험 대비에 나선다.",
     "implication": "최신 출제 경향과 과목별 학습 전략을 반영한 설명회 영상을 활용해 임용 준비 방향을 점검할 수 있습니다.",
     "ai": true,
+    "topic_rule": "teacher",
     "topic_src": "ai"
    },
    {
@@ -198,7 +198,7 @@
     "pdf": "https://zenodo.org/records/24917128/files/IJCRP20261622.pdf",
     "topic_rule": "learning_sci",
     "topic_src": "ai",
-    "title_ko": "알고리즘 페다고지의 인식론적 비대칭성"
+    "title_ko": "알고리즘적 교수법의 인식론적 비대칭성과 AI 매개 교육"
    },
    {
     "n": 2,
@@ -216,7 +216,7 @@
     "authors": "Marzhan Moldakassymovna Duisenova",
     "pdf": "https://ilim.okmpu.kz/index.php/bulletin/article/download/375/335",
     "topic_src": "ai",
-    "title_ko": "외국어 교육의 적응형 학습 연구 진화 (1986–2025): 서지학적 분석"
+    "title_ko": "외국어 교육의 적응형 학습 연구 진화(1986–2025): 서지학적 분석"
    },
    {
     "n": 3,
@@ -234,7 +234,7 @@
     "authors": "Bassam Mahmoud Al-Ssaftly",
     "pdf": "https://zenodo.org/records/24971144/files/TR_13_Clinical_Competency_Curriculum_Engineering_Teacher_Education_2026_Final_APA7.pdf",
     "topic_src": "ai",
-    "title_ko": "예비교원 양성을 위한 임상 역량 중심 교육과정 설계 (2026 모델)"
+    "title_ko": "예비교원 양성을 위한 임상 역량 중심 교육과정 공학 (2026 모델)"
    },
    {
     "n": 4,
@@ -243,7 +243,7 @@
     "source": "openalex",
     "published": "2026-12-05",
     "keyword": "Connectivism",
-    "topic": "teacher_pd",
+    "topic": "stem_ct",
     "kind": null,
     "entities": [
      "Meta"
@@ -253,6 +253,7 @@
     "ai": true,
     "authors": "R. Rakhymgaliyeva, Rimma Izbassarova 외 1명",
     "pdf": "https://asu.ejournal.kz/jour/article/download/2965/775",
+    "topic_rule": "teacher_pd",
     "topic_src": "ai",
     "title_ko": "스마트 학습을 통한 예비 생물 교사의 메타 교과 역량 함양 방법론"
    },
@@ -274,7 +275,7 @@
     "authors": "Fatima Khalifeh, Ra&#x00FA;l Santiago 외 1명",
     "pdf": "http://dx.doi.org/10.1186/s40561-026-00440-6",
     "topic_src": "ai",
-    "title_ko": "AI 시대의 맞춤형 학습 재정의: 2019-2025 체계적 문헌고찰"
+    "title_ko": "AI 시대 맞춤형 학습의 재정의: 2019-2025 체계적 문헌 고찰"
    }
   ],
   "tech": [
@@ -305,7 +306,7 @@
     "source": "AI Times",
     "published": "2026-12-10",
     "keyword": "",
-    "topic": "policy_safety",
+    "topic": "industry",
     "kind": null,
     "entities": [
      "OpenAI",
@@ -315,7 +316,6 @@
     "summary": "생성형 AI의 폭발적인 확산에 따른 막대한 전력 소비 문제는 향후 친환경 에너지 확보와 고효율 하드웨어 개발을 AI 산업의 생존을 가르는 핵심 과제로 부각시킬 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_rule": "industry",
     "topic_src": "ai"
    },
    {
@@ -362,7 +362,7 @@
     "source": "AI Times",
     "published": "2026-12-10",
     "keyword": "",
-    "topic": "agent_dev",
+    "topic": "policy_safety",
     "kind": null,
     "entities": [
      "Anthropic",
@@ -372,6 +372,7 @@
     "summary": "두 AI 선도 기업의 개방형 표준 공동 개발은 생태계 전반의 호환성과 보안을 높여 AI 에이전트의 상용화를 크게 앞당길 것입니다.",
     "implication": "",
     "ai": true,
+    "topic_rule": "agent_dev",
     "topic_src": "ai"
    },
    {
@@ -398,7 +399,7 @@
     "source": "AI Times",
     "published": "2026-12-10",
     "keyword": "",
-    "topic": "usecase",
+    "topic": "agent_dev",
     "kind": null,
     "entities": [
      "OpenAI",
@@ -407,7 +408,6 @@
     "summary": "오픈AI의 다중 AI 에이전트 활용은 단순 챗봇을 넘어 실제 엔지니어링 영역에서 실질적이고 혁신적인 성과를 내는 자율형 AI 시대를 가속화할 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_rule": "agent_dev",
     "topic_src": "ai"
    },
    {
