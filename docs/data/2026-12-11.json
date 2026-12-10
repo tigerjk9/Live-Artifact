@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T02:19:15+09:00",
+ "generated_at": "2026-12-11T03:39:28+09:00",
  "sections": {
   "edu": [
    {
@@ -62,7 +62,7 @@
     "source": "매일신문",
     "published": "2026-12-10",
     "keyword": "디지털교육",
-    "topic": "classroom",
+    "topic": "ai_digital",
     "kind": null,
     "entities": [
      "경북교육청"
@@ -70,7 +70,6 @@
     "summary": "대구대가 개발한 AI 및 SW 융합 교육 과목이 경북교육감 승인을 받아 초등 정규 교육과정에 도입됩니다.",
     "implication": "검증된 AI·SW 융합 교육과정을 활용하여 초등학교 정규 수업에서 체계적인 디지털 소양 수업을 진행할 수 있습니다.",
     "ai": true,
-    "topic_rule": "ai_digital",
     "topic_src": "ai"
    },
    {
@@ -217,7 +216,7 @@
     "authors": "Marzhan Moldakassymovna Duisenova",
     "pdf": "https://ilim.okmpu.kz/index.php/bulletin/article/download/375/335",
     "topic_src": "ai",
-    "title_ko": "외국어 교육 적응형 학습 연구의 진화 (1986~2025): 서지학적 분석"
+    "title_ko": "외국어 교육의 적응형 학습 연구 진화 (1986–2025)"
    },
    {
     "n": 3,
@@ -235,7 +234,7 @@
     "authors": "Bassam Mahmoud Al-Ssaftly",
     "pdf": "https://zenodo.org/records/24971144/files/TR_13_Clinical_Competency_Curriculum_Engineering_Teacher_Education_2026_Final_APA7.pdf",
     "topic_src": "ai",
-    "title_ko": "예비교원 양성을 위한 임상 역량 중심 교육과정 공학 (2026 모델)"
+    "title_ko": "예비교원 양성을 위한 임상 역량 교육과정 공학"
    },
    {
     "n": 4,
@@ -244,7 +243,7 @@
     "source": "openalex",
     "published": "2026-12-05",
     "keyword": "Connectivism",
-    "topic": "teacher_pd",
+    "topic": "stem_ct",
     "kind": null,
     "entities": [
      "Meta"
@@ -254,8 +253,9 @@
     "ai": true,
     "authors": "R. Rakhymgaliyeva, Rimma Izbassarova 외 1명",
     "pdf": "https://asu.ejournal.kz/jour/article/download/2965/775",
+    "topic_rule": "teacher_pd",
     "topic_src": "ai",
-    "title_ko": "스마트 학습을 통한 예비 생물 교사의 메타 교과 역량 함양 방법론"
+    "title_ko": "스마트 학습을 통한 예비 생물교사 메타 교과 역량 형성 방법론"
    },
    {
     "n": 5,
@@ -275,7 +275,7 @@
     "authors": "Fatima Khalifeh, Ra&#x00FA;l Santiago 외 1명",
     "pdf": "http://dx.doi.org/10.1186/s40561-026-00440-6",
     "topic_src": "ai",
-    "title_ko": "AI 시대 맞춤형 학습의 재정의: 2019-2025 체계적 문헌 고찰"
+    "title_ko": "AI 시대 맞춤형 학습 재정의: 2019-2025 체계적 문헌고찰"
    }
   ],
   "tech": [
@@ -306,7 +306,7 @@
     "source": "AI Times",
     "published": "2026-12-10",
     "keyword": "",
-    "topic": "policy_safety",
+    "topic": "industry",
     "kind": null,
     "entities": [
      "OpenAI",
@@ -316,7 +316,6 @@
     "summary": "생성형 AI의 폭발적인 확산에 따른 막대한 전력 소비 문제는 향후 친환경 에너지 확보와 고효율 하드웨어 개발을 AI 산업의 생존을 가르는 핵심 과제로 부각시킬 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_rule": "industry",
     "topic_src": "ai"
    },
    {
@@ -506,7 +505,7 @@
  "enrich": {
   "hash": "e5ace0ed5807",
   "model": "gemini-3.5-flash-lite",
-  "topics": 12,
+  "topics": 11,
   "title_ko": 5,
   "summaries": 0
  }
