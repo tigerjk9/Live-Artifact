@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T00:57:06+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "[전재학 칼럼] 대학에 선발권과 평판의 책임을 돌려주자",
+    "url": "https://www.edpl.co.kr/news/articleView.html?idxno=22285",
+    "source": "교육플러스",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "higher_ed",
+    "kind": "opinion",
+    "entities": [
+     "수능·대입"
+    ],
+    "summary": "AI 시대의 부정행위와 입시 한계를 극복하기 위해 정부는 대학에 실질적인 학생 선발권을 돌려주어야 합니다.",
+    "implication": "정답 암기 위주에서 벗어나 AI 활용을 전면 허용하고 질문의 수준과 비판적 검증을 평가하는 수업을 할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "염재호 태재대 총장 “교수가 100분 강의 중 30분 이상 말하면 옐로카드”",
+    "url": "https://www.edupress.kr/news/articleView.html?idxno=30727",
+    "source": "에듀프레스",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [],
+    "summary": "염재호 태재대 총장은 AI 시대에 맞춰 지식 전달식 강의를 지양하고 학생 중심의 능동적 학습과 문제해결 역량을 길러야 한다고 강조했습니다.",
+    "implication": "교사의 일방적인 강의 시간을 줄이고 학생들이 직접 토론하고 협업하는 참여형 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "세종 이어 부산·인천 등 외부인 학교 침입에 교사노조들, 우려 제기",
+    "url": "https://www.edpl.co.kr/news/articleView.html?idxno=22287",
+    "source": "교육플러스",
+    "published": "2026-12-09",
+    "keyword": "",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "교원단체"
+    ],
+    "summary": "세종시에 이어 부산과 인천 등에서도 외부인 학교 침입 사건이 발생하자 교사노조들이 교사의 행정·안전 업무 분리와 실효성 있는 대책을 촉구했다.",
+    "implication": "학교 내 외부인 출입 통제와 안전 관리 업무를 교사가 아닌 전문 인력이 전담하도록 요구하는 목소리를 이해할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-09",
+    "topic_rule": "teacher",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "대구대 개발 과목 경북교육감 승인… 초등 정규 교육과정서 AI·SW 융합교육",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIRDVZYVBpakpiUmJVY1JoZXpDTG5NenVpd0lma3dxUURhZ2t0Wk5vZ3NWRDV0YnRYREtfVHQzQnRHcVc0ZTcycjZvRUJWd2hrYUxPNFNNNkJybV91MXhNWkJR?oc=5",
+    "source": "매일신문",
+    "published": "2026-12-10",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "경북교육청"
+    ],
+    "summary": "대구대가 개발한 AI 및 SW 융합 교육 과목이 경북교육감 승인을 받아 초등 정규 교육과정에 도입됩니다.",
+    "implication": "검증된 AI·SW 융합 교육과정을 활용하여 초등학교 정규 수업에서 체계적인 디지털 소양 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "서울시교육청, 고3 수능 후 등교수업 원칙 교육과정 운영",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TaG9RZXBZaDdCR2gzd28yMGpOR0hfRXZHTEFQYzNtaUNPRmVwS0l2c2xVLWZmLVNSRzZDZm12ZlJlYTRyUFBaZE0zcTdXSjdSVzNPcEVDRkNiWFE5SUgzejZnMGVvZw?oc=5",
+    "source": "한국대학신문",
+    "published": "2026-12-10",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "서울시교육청",
+     "수능·대입"
+    ],
+    "summary": "서울시교육청이 고등학교 3학년 학생들을 대상으로 수능 이후에도 등교수업을 원칙으로 교육과정을 운영합니다.",
+    "implication": "수능 이후 이탈하기 쉬운 고3 학생들을 위해 진로 연계 체험활동이나 역량 강화 수업을 탄력적으로 계획하고 운영할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "조용식 울산교육감, 학교운영위원장들과 교육 현안 논의",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aMDloWWxWeW55MTMyU0VjVnVjQjZocTJ0TktBQjFJX3R1QUR3cFJpZnBFNWZPa242bC1sQXIyNW1iLTg3dlFpN2RwTm5tYjVpTjZTV1g0MlFKWXE5NzdVay1RMG8zQ2Z4d1VwbjZYMA?oc=5",
+    "source": "www.ynyonhapnews.com",
+    "published": "2026-12-10",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "울산시교육청"
+    ],
+    "summary": "조용식 울산교육감은 학교운영위원장들과 만나 주요 교육 현안을 논의했습니다.",
+    "implication": "교육감과 지역 운영위원회의 소통 구조를 활용해 학교 행정 지원을 요청할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "경기도교육청, 화성·남양주·오산 역사교육 현장 넓힌다…'경기 역사로드' 추진",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xWXM4SkdKa2d0SE9EOUZvS09NcThsek1RZnphQVR0QUozVnhJZDBWMlU1YTBDLXQ3N2Y5dnFGSG9CRnRWaWFpeXZFM24waG95RlB4NWEwdlBkNk1G?oc=5",
+    "source": "경기신문",
+    "published": "2026-12-09",
+    "keyword": "교육현장",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경기도교육청",
+     "사교육"
+    ],
+    "summary": "경기도교육청이 화성, 남양주, 오산을 중심으로 지역 역사 교육을 강화하는 '경기 역사로드'를 추진합니다.",
+    "implication": "교과서 속 지역사 학습을 넘어 생생한 현장 체험 중심의 수업을 구성할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "대전시교육청, 2026 대전미래교육박람회 개막",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbThFcUlISnFUc2hTVENWWmxEUDdNWU1QWnB4cmU0MTVMd1hJMWNzZ0JkMjFfR2RremNkcXNFYjdQX0RVa0RqV0dZZTZkWjloXzFDbE1NSmFBTVBmSFI1VXo3OHo1cFhwU24zLTVvMWphRWVn0gF3QVVfeXFMT2lFZ2JRRnZYaWM3eEx2Y2s5c3l4TUw0U0dFd2t4NDdsZ2ZGQzkxdkVtd0ZDX09VUFBydDJtUF91V18yUngzVlMtNkdMTm9hcWdIenVLZzJKM0RjbDRSamk4elZIS1VTQ1ZKby1MRG1qbWt6TVEydjQ?oc=5",
+    "source": "한국시민기자협회 뉴스포털1",
+    "published": "2026-12-10",
+    "keyword": "에듀테크",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 주관하는 2026 대전미래교육박람회가 개막했습니다.",
+    "implication": "박람회에서 공유되는 미래교육 트렌드와 우수 사례를 참고하여 새로운 수업 아이디어를 얻을 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "패스원임용, 2028학년도 교원임용시험 대비 강사진 확대… 노량진 새 출발",
+    "url": "https://www.lecturernews.com/news/articleView.html?idxno=215196",
+    "source": "한국강사신문",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [],
+    "summary": "교원임용시험 전문 브랜드 패스원임용이 강사진을 확대하고 노량진으로 이전해 2028학년도 시험 대비에 나선다.",
+    "implication": "최신 출제 경향과 과목별 학습 전략을 반영한 설명회 영상을 활용해 임용 준비 방향을 점검할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "“AI 답보다 스스로 생각하는 힘”…충북 디지털 교육정책 논의",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDY3BtZnNpQUtrd0FyV24tcFJ5LUNsUjJyaXoxYTctS3F1VG1sMkpsQ0M3d0puU2dCOVJCQmE4R1k1ek56QjFobmtOY1RTSDlxd2V4cklQU0E3VGxOcFJCLUVVbDE2T0llWWk4Uw?oc=5",
+    "source": "공뉴스",
+    "published": "2026-12-10",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "충북교육청이 AI 답변 의존을 넘어 스스로 생각하는 힘을 기르는 디지털 교육정책을 논의했습니다.",
+    "implication": "정답을 찾는 AI 활용 수업 대신 학생들이 비판적으로 사고하고 탐구하는 과정을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "The Epistemic Asymmetry of Algorithmic Pedagogy: Cognitive Offloading, Instructional Scaffolding, and Institutional Governance in AI-Mediated Education (Synthesis Horizon: 2022–2026 Empirical Evidence Base)",
+    "url": "https://doi.org/10.5281/zenodo.24917127",
+    "source": "openalex",
+    "published": "2026-12-07",
+    "keyword": "edtech",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "본 논문은 생성형 AI가 유도하는 인지적 의존의 위험성을 분석하고, 학습자 역량 유지를 위한 교수학적 마중물과 다중 거버넌스 체계를 제안하여 교육 분야의 지속 가능한 발전에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Lav Srivastava",
+    "pdf": "https://zenodo.org/records/24917128/files/IJCRP20261622.pdf",
+    "topic_rule": "learning_sci",
+    "topic_src": "ai",
+    "title_ko": "알고리즘 페다고지의 인식론적 비대칭성"
+   },
+   {
+    "n": 2,
+    "title": "YABANCI DİL ÖĞRETİMİNDE UYARLANABİLİR ÖĞRENME ARAŞTIRMALARININ EVRİMİ (1986–2025): BİBLİYOMETRİK BİR ANALİZ",
+    "url": "https://ilim.okmpu.kz/index.php/bulletin/article/view/375",
+    "source": "openalex",
+    "published": "2026-12-07",
+    "keyword": "edtech",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [],
+    "summary": "스코푸스 데이터베이스 기반의 서지학적 분석을 통해, 이 논문은 1986년부터 2025년까지 외국어 교육에서 적응형 학습의 진화 과정을 추적하고 기술 중심 연구가 교육학적 기반 연구보다 우세함을 밝혀 교육 교사 양성에 시사점을 제공합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Marzhan Moldakassymovna Duisenova",
+    "pdf": "https://ilim.okmpu.kz/index.php/bulletin/article/download/375/335",
+    "topic_src": "ai",
+    "title_ko": "외국어 교육의 적응형 학습 연구 진화 (1986–2025): 서지학적 분석"
+   },
+   {
+    "n": 3,
+    "title": "Clinical-Competency Curriculum Engineering for Pre-Service Teacher Education (2026 Model)",
+    "url": "https://doi.org/10.5281/zenodo.24971143",
+    "source": "openalex",
+    "published": "2026-12-08",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 타르투스 대학의 예비교원 양성 과정을 암기 중심에서 임상 역량 중심의 7개 통합 모듈로 전면 개편하여, 미래 교육 환경에 부합하는 실무 중심의 교사 역량을 강화합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Bassam Mahmoud Al-Ssaftly",
+    "pdf": "https://zenodo.org/records/24971144/files/TR_13_Clinical_Competency_Curriculum_Engineering_Teacher_Education_2026_Final_APA7.pdf",
+    "topic_src": "ai",
+    "title_ko": "예비교원 양성을 위한 임상 역량 중심 교육과정 설계 (2026 모델)"
+   },
+   {
+    "n": 4,
+    "title": "A METHODOLOGY FOR FORMING META-SUBJECT COMPETENCE IN PRESERVICE BIOLOGY TEACHERS THROUGH SMART LEARNING",
+    "url": "https://doi.org/10.47649/vau.26.v82.i3.20",
+    "source": "openalex",
+    "published": "2026-12-05",
+    "keyword": "Connectivism",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [
+     "Meta"
+    ],
+    "summary": "이 논문은 스마트 학습을 활용하여 예비 생물 교사의 메타 교과 역량을 함양하는 방법론적 프레임워크를 개발하고 검증함으로써 미래 교육의 질적 향상에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "R. Rakhymgaliyeva, Rimma Izbassarova 외 1명",
+    "pdf": "https://asu.ejournal.kz/jour/article/download/2965/775",
+    "topic_src": "ai",
+    "title_ko": "스마트 학습을 통한 예비 생물 교사의 메타 교과 역량 함양 방법론"
+   },
+   {
+    "n": 5,
+    "title": "Redefining Personalized Learning in the Artificial Intelligence Era: An Updated Systematic Review from 2019 to 2025",
+    "url": "http://dx.doi.org/10.1186/s40561-026-00440-6",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "본 논문은 2019년부터 2025년까지의 문헌을 체계적으로 분석하여 인공지능 시대의 맞춤형 학습 개념과 용어를 재정의하고, 향후 교육 실천과 정책 수립에 기여할 수 있는 통합된 프레임워크를 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Fatima Khalifeh, Ra&#x00FA;l Santiago 외 1명",
+    "pdf": "http://dx.doi.org/10.1186/s40561-026-00440-6",
+    "topic_src": "ai",
+    "title_ko": "AI 시대의 맞춤형 학습 재정의: 2019-2025 체계적 문헌고찰"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "챗GPT, 미국 아이폰 앱 2년 연속 1위...제미나이 10위서 2위로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218308",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "Gemini",
+     "생성형 AI"
+    ],
+    "summary": "챗GPT의 장기 집권과 제미나이의 급성장은 모바일 AI 시장이 생성형 AI 중심으로 완전히 재편되었음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "오픈AI \"챗GPT 일반 질문에 TV 15초 분량 전력...평균은 2분\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218302",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI의 폭발적인 확산에 따른 막대한 전력 소비 문제는 향후 친환경 에너지 확보와 고효율 하드웨어 개발을 AI 산업의 생존을 가르는 핵심 과제로 부각시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "industry",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218310",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "에이전트"
+    ],
+    "summary": "오픈AI의 개인 에이전트에 이메일 부여는 AI가 단순 질의응답을 넘어 독자적 통신 수단을 확보하며 본격적인 자율 업무 수행 시대를 열 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "오픈AI 이어 클로드로 밀레니엄 난제 '양-밀스 문제' 일부 해결",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218285",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Claude",
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI가 단순한 텍스트 처리를 넘어 순수 수학의 밀레니엄 난제까지 해결하며 과학 연구의 패러다임을 바꿀 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "OpenAI",
+     "에이전트"
+    ],
+    "summary": "두 AI 선도 기업의 개방형 표준 공동 개발은 생태계 전반의 호환성과 보안을 높여 AI 에이전트의 상용화를 크게 앞당길 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218299",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Meta"
+    ],
+    "summary": "메타의 '뮤즈' 가세로 촉발된 AI 비서 경쟁의 승패는 단순한 기술력을 넘어 얼마나 강력한 플랫폼 생태계와 실생활 서비스 연동성을 확보하느냐에 따라 결정될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "에이전트"
+    ],
+    "summary": "오픈AI의 다중 AI 에이전트 활용은 단순 챗봇을 넘어 실제 엔지니어링 영역에서 실질적이고 혁신적인 성과를 내는 자율형 AI 시대를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "구글, 제미나이 에이전트 글로벌 출시...오픈AI·앤트로픽 모델 사용도 허용",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTVnFOSWNnZW1Wd2xHbi1GQkZWMVJqclpnTjlTWFlRd1hBeWd1TnQ2NzJvUkJYVGJBLTdqQ3FfX2tMeFZ2ZTBsQ2RTWXFoYnBWYnREelNXTnRTbU84T2QtTHpXWHc5c3U3LVdwRG96UF9xeTQ?oc=5",
+    "source": "디지털투데이",
+    "published": "2026-12-09",
+    "keyword": "오픈AI",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "에이전트",
+     "OpenAI",
+     "Anthropic"
+    ],
+    "summary": "구글의 제미나이 에이전트 글로벌 출시는 자사 생태계를 넘어 타사 모델까지 포용함으로써 AI 플랫폼 주도권을 선점하려는 전략으로 작용할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야”",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218298",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "AI 안전·규제"
+    ],
+    "summary": "앤트로픽의 주장은 향후 AI 개발의 패러다임이 사후 안전 조치에서 사전 데이터 정제 중심으로 완전히 전환될 것임을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "edu_ai",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218316",
+    "source": "AI Times",
+    "published": "2026-12-10",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "AI 기업의 과도한 보안 통제는 학술적 암호 연구를 위축시켜 장기적으로는 오히려 AI 생태계의 건전한 안보 역량 강화를 저해할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {
+  "edu": "2026-12-10",
+  "paper": "2026-12-10",
+  "tech": "2026-12-10"
+ },
+ "notes": {},
+ "synthesis": {
+  "headline": "AI 에이전트의 급부상과 맞물려 교육계는 비판적 사고 중심의 수업 혁신을 모색하고 있습니다.",
+  "threads": [
+   {
+    "title": "AI 시대의 비판적 수업",
+    "body": "생성형 AI와 에이전트 기술이 일상화되면서 학교 교육에서도 단순한 정답 암기에서 벗어나 스스로 생각하는 힘을 기르는 디지털 교육정책과 수업 설계가 논의되고 있습니다. 이에 발맞추어 초등학교 정규 교육과정에도 AI와 SW 융합 교육이 도입되며 체계적인 디지털 소양 교육이 이뤄지고 있습니다.",
+    "refs": [
+     "edu-4",
+     "edu-10",
+     "tech-1"
+    ]
+   },
+   {
+    "title": "AI 의존 우려와 대안 모색",
+    "body": "생성형 AI가 유도하는 인지적 의존의 위험성을 분석한 연구 논문은 학습자 역량을 유지하기 위한 교수학적 마중물의 필요성을 제기합니다. 일선 현장에서도 AI의 답변에 무조건 의존하기보다 학생들이 비판적으로 탐구하는 과정을 수업에 적용해야 한다는 목소리가 커지고 있습니다.",
+    "refs": [
+     "edu-1",
+     "paper-1",
+     "tech-3"
+    ]
+   }
+  ],
+  "classroom": "내일 수업에서는 학생들이 AI의 답변을 그대로 수용하지 않고 비판적으로 검증하는 활동을 포함해 보면 좋겠습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "ebd15eddc281"
+ },
+ "enrich": {
+  "hash": "e5ace0ed5807",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 12,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
