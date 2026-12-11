@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T03:01:48+09:00",
+ "generated_at": "2026-12-12T03:42:11+09:00",
  "sections": {
   "edu": [
    {
@@ -194,7 +194,7 @@
     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19463014.2026.2763134?needAccess=true",
     "topic_rule": "design_curric",
     "topic_src": "ai",
-    "title_ko": "동기식 하이브리드 교실 담화와 상호작용: 범위 문헌 연구"
+    "title_ko": "동기식 하이브리드 교실 담화와 상호작용: 범위 문헌 고찰"
    },
    {
     "n": 2,
@@ -213,7 +213,7 @@
     "pdf": "https://ojs.veredasjournal.com/index.php/veredas/article/download/9141/30126",
     "topic_rule": "language",
     "topic_src": "ai",
-    "title_ko": "프놈펜 사립학교 영어 교사들의 교수 실제와 신념 간 상호작용 동역학"
+    "title_ko": "프놈펜 사립학교 영어 교사들의 교수법과 신념 간 상호작용 동역학"
    },
    {
     "n": 3,
@@ -231,7 +231,7 @@
     "authors": "Makeda Pag-asa R. Young",
     "pdf": "https://rsisinternational.org/journals/ijrias/uploads/vol11-iss11-pg1272-1284-202612_pdf.pdf",
     "topic_src": "ai",
-    "title_ko": "유연 학습 환경에서 PATHFIT 수업 수행 평가를 위한 복수 피트니스 앱 활용"
+    "title_ko": "유연 학습 환경에서 수행평가를 위한 다중 피트니스 앱 활용"
    },
    {
     "n": 4,
@@ -358,7 +358,7 @@
     "source": "AI Times",
     "published": "2026-12-11",
     "keyword": "",
-    "topic": "policy_safety",
+    "topic": "industry",
     "kind": null,
     "entities": [
      "Google",
@@ -367,6 +367,7 @@
     "summary": "이번 사태는 지나친 AI 개발 경쟁이 초래하는 내부 갈등을 보여주며, 향후 산업계가 속도보다는 안전성과 윤리를 우선시하는 방향으로 전환할 계기가 될 것입니다.",
     "implication": "",
     "ai": true,
+    "topic_rule": "policy_safety",
     "topic_src": "ai"
    },
    {
@@ -499,7 +500,7 @@
  "enrich": {
   "hash": "5eaf0d250418",
   "model": "gemini-3.5-flash-lite",
-  "topics": 10,
+  "topics": 11,
   "title_ko": 5,
   "summaries": 0
  }
