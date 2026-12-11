@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T03:42:11+09:00",
+ "generated_at": "2026-12-12T04:54:48+09:00",
  "sections": {
   "edu": [
    {
@@ -59,7 +59,7 @@
     "source": "뉴스핌",
     "published": "2026-12-11",
     "keyword": "교육정책",
-    "topic": "policy",
+    "topic": "classroom",
     "kind": null,
     "entities": [
      "평가원",
@@ -68,7 +68,6 @@
     "summary": "평가원, 국교위, EBS가 미래 교육과정 논의를 위한 공감 포럼을 이달 13일과 20일에 개최합니다.",
     "implication": "포럼에서 논의되는 미래 교육과정의 방향성을 파악하여 다가올 수업 변화에 미리 대비할 수 있습니다.",
     "ai": true,
-    "topic_rule": "classroom",
     "topic_src": "ai"
    },
    {
@@ -167,12 +166,13 @@
     "source": "한국일보",
     "published": "2026-12-11",
     "keyword": "교육정책",
-    "topic": "policy",
+    "topic": "teacher",
     "kind": null,
     "entities": [],
     "summary": "일본 정부에 조선학교 고교 무상화 적용을 촉구하는 항의가 13년째 이어지고 있습니다.",
     "implication": "재일동포의 역사와 차별 문제를 다루며 소수자의 인권과 교육권을 함께 토론할 수 있습니다.",
     "ai": true,
+    "topic_rule": "policy",
     "topic_src": "ai"
    }
   ],
@@ -213,7 +213,7 @@
     "pdf": "https://ojs.veredasjournal.com/index.php/veredas/article/download/9141/30126",
     "topic_rule": "language",
     "topic_src": "ai",
-    "title_ko": "프놈펜 사립학교 영어 교사들의 교수법과 신념 간 상호작용 동역학"
+    "title_ko": "프놈펜 사립학교 영어 교사들의 교수 관행과 신념 간 상호작용 역동성"
    },
    {
     "n": 3,
@@ -231,7 +231,7 @@
     "authors": "Makeda Pag-asa R. Young",
     "pdf": "https://rsisinternational.org/journals/ijrias/uploads/vol11-iss11-pg1272-1284-202612_pdf.pdf",
     "topic_src": "ai",
-    "title_ko": "유연 학습 환경에서 수행평가를 위한 다중 피트니스 앱 활용"
+    "title_ko": "유연 학습 환경에서 수행 평가를 위한 다중 피트니스 앱 활용"
    },
    {
     "n": 4,
@@ -270,7 +270,7 @@
     "authors": "St&#x00E9;phan Vincent-Lancrin, Editor",
     "pdf": "https://doi.org/10.1787/062a7394-en",
     "topic_src": "ai",
-    "title_ko": "OECD 디지털 교육 전망 2026: 교육 내 생성형 AI의 효과적 활용 탐색"
+    "title_ko": "OECD 디지털 교육 전망 2026: 교육에서 생성형 AI의 효과적 활용 탐색"
    }
   ],
   "tech": [
@@ -339,7 +339,7 @@
     "source": "AI Times",
     "published": "2026-12-11",
     "keyword": "",
-    "topic": "product",
+    "topic": "usecase",
     "kind": null,
     "entities": [
      "Google",
@@ -349,6 +349,7 @@
     "summary": "구글의 크롬 브라우저 내 제미나이 스킬 자동 적용은 AI가 단순한 챗봇을 넘어 사용자 업무를 직접 수행하는 에이전트 생태계로 진화하는 중요한 전환점이 될 것입니다.",
     "implication": "",
     "ai": true,
+    "topic_rule": "product",
     "topic_src": "ai"
    },
    {
@@ -358,7 +359,7 @@
     "source": "AI Times",
     "published": "2026-12-11",
     "keyword": "",
-    "topic": "industry",
+    "topic": "policy_safety",
     "kind": null,
     "entities": [
      "Google",
@@ -367,7 +368,6 @@
     "summary": "이번 사태는 지나친 AI 개발 경쟁이 초래하는 내부 갈등을 보여주며, 향후 산업계가 속도보다는 안전성과 윤리를 우선시하는 방향으로 전환할 계기가 될 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_rule": "policy_safety",
     "topic_src": "ai"
    },
    {
