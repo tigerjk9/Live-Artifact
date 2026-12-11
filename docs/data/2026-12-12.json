@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T02:05:44+09:00",
+ "generated_at": "2026-12-12T03:01:48+09:00",
  "sections": {
   "edu": [
    {
@@ -167,13 +167,12 @@
     "source": "한국일보",
     "published": "2026-12-11",
     "keyword": "교육정책",
-    "topic": "teacher",
+    "topic": "policy",
     "kind": null,
     "entities": [],
     "summary": "일본 정부에 조선학교 고교 무상화 적용을 촉구하는 항의가 13년째 이어지고 있습니다.",
     "implication": "재일동포의 역사와 차별 문제를 다루며 소수자의 인권과 교육권을 함께 토론할 수 있습니다.",
     "ai": true,
-    "topic_rule": "policy",
     "topic_src": "ai"
    }
   ],
@@ -195,7 +194,7 @@
     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19463014.2026.2763134?needAccess=true",
     "topic_rule": "design_curric",
     "topic_src": "ai",
-    "title_ko": "동기식 하이브리드 교실의 담화와 상호작용: 범위 문헌 고찰"
+    "title_ko": "동기식 하이브리드 교실 담화와 상호작용: 범위 문헌 연구"
    },
    {
     "n": 2,
@@ -214,7 +213,7 @@
     "pdf": "https://ojs.veredasjournal.com/index.php/veredas/article/download/9141/30126",
     "topic_rule": "language",
     "topic_src": "ai",
-    "title_ko": "프놈펜 사립학교 영어 교사들의 교수 실제와 신념 간 상호작용 동향"
+    "title_ko": "프놈펜 사립학교 영어 교사들의 교수 실제와 신념 간 상호작용 동역학"
    },
    {
     "n": 3,
@@ -232,7 +231,7 @@
     "authors": "Makeda Pag-asa R. Young",
     "pdf": "https://rsisinternational.org/journals/ijrias/uploads/vol11-iss11-pg1272-1284-202612_pdf.pdf",
     "topic_src": "ai",
-    "title_ko": "유연 학습 환경에서 수행평가를 위한 다중 피트니스 앱 활용"
+    "title_ko": "유연 학습 환경에서 PATHFIT 수업 수행 평가를 위한 복수 피트니스 앱 활용"
    },
    {
     "n": 4,
@@ -271,7 +270,7 @@
     "authors": "St&#x00E9;phan Vincent-Lancrin, Editor",
     "pdf": "https://doi.org/10.1787/062a7394-en",
     "topic_src": "ai",
-    "title_ko": "OECD 디지털 교육 전망 2026: 교육에서의 생성형 AI 활용 탐색"
+    "title_ko": "OECD 디지털 교육 전망 2026: 교육 내 생성형 AI의 효과적 활용 탐색"
    }
   ],
   "tech": [
@@ -500,7 +499,7 @@
  "enrich": {
   "hash": "5eaf0d250418",
   "model": "gemini-3.5-flash-lite",
-  "topics": 11,
+  "topics": 10,
   "title_ko": 5,
   "summaries": 0
  }
