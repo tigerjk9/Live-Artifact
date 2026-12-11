@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T02:05:44+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "인천시교육청, 교육정책 연구성과 학교 현장과 접목… 미래교육 9개 분과 토론",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qWk5vTTdBZjNtazduR2dMbXhVLVVsX3ZmckhuVFpUT19jMzlGeXpnM0JwUzlSeTVJZFV0QUJ0TGpQb2o5aWtCbS0zNU5yNUlLTC1PZkdhcXo5ejFLSkZZVHota0F6YzdzTXhJaklHZkR1cWRMMjIyZnJn?oc=5",
+    "source": "로이슈",
+    "published": "2026-12-11",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "인천시교육청"
+    ],
+    "summary": "인천시교육청이 교육정책 연구성과를 학교 현장에 접목하고자 9개 분과의 미래교육 토론회를 개최했습니다.",
+    "implication": "연구된 미래교육 정책과 분과별 토론 결과를 참고하여 실제 수업과 학급 운영에 바로 적용해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "대구시교육청, 지방시대 엑스포서 군위거점학교 교육혁신 성과 소개",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hTTJKSkJUN1RvSnF1Zko2YU9pMWt5TGpzQ18zVHZBYml5VUpFNUltZjhnN3ZsaXR5YXdqYW9TZ3VkSndNa1FGd0ZxVC1oWFNzUTBR?oc=5",
+    "source": "유스연합",
+    "published": "2026-12-11",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "대구시교육청"
+    ],
+    "summary": "대구시교육청이 지방시대 엑스포에 참가해 군위거점학교의 교육혁신 성과를 소개했습니다.",
+    "implication": "군위거점학교의 우수 교육혁신 사례를 참고하여 우리 학교 특성에 맞는 수업 모델을 구상할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "교육감협의회, 지역소멸 위기 교육혁신으로 돌파구 모색",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xUnRmNU5uNzJkMnBnUjR5T3QycW1mZl9nM0VnTG5adW9VeW1IbUFNWWd3cXdDdUdGN01fY1FsVkhXbzJyRjZ2ckFFbDREZTlDNUxISGJoVDhZS0RFTWZRdldwWnZOTkV6M1NYVA?oc=5",
+    "source": "호남교육신문",
+    "published": "2026-12-10",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "교육감협의회가 지역소멸 위기를 극복하기 위해 교육혁신 방안을 모색하고 있습니다.",
+    "implication": "지역 사회와 연계한 프로젝트 수업을 통해 학생들이 지역의 가치를 배우고 문제해결력을 기를 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "평가원·국교위·EBS, 미래 교육과정 논의…이달 13·20일 공감 포럼",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EcXpKQmRxNkt2Vll6WUxWUGF3c3dJTHR3RTRnQjlNQk5ncVVWOEQyXzljMnZacE5jMWRYTE1aQ08tNTdTeG9LM2hrNnAwSmxCUlhCQWxOTjllRHhR?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-11",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "평가원",
+     "EBS"
+    ],
+    "summary": "평가원, 국교위, EBS가 미래 교육과정 논의를 위한 공감 포럼을 이달 13일과 20일에 개최합니다.",
+    "implication": "포럼에서 논의되는 미래 교육과정의 방향성을 파악하여 다가올 수업 변화에 미리 대비할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "인천시교육청, 역사·생태자원 연계한 민주평화교육 현장 확대",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVGpmRnBROTNDa2dHNlFkOWRvWEQ2OTdFWFgtak5aUlRQaVJZeUtyRGhfT2F5VjNhdUZwN1c4aFJ1QmE3WDRvLWFJeWZRajBONEY3Z2FlWTlLSWkyTmItSWxScnFseVZ1UHRrUFJHaTBTTEFZSXN0Tl9FajhNQ09vY3l5NkZMVmplMUV3OW5pZGpXRmxUWUJkVG04TFpsUkZpQ1JEamJsVDRZeVE2bjFUSksxamxCa0Nsb1ZlLU5xLWRCdEd5U29JVEtUVlpVRjEtenBqZklUM29rQXFUZlktb2ZnUm15bjNTUnVudkNVd1NHMTVCOW1VV3RWNzRrU09oallJVC1mSXlLZVZfZHc3VndTRUhqaWN1VXlOUE5rbVItZ1hUcHZUSU1jcU03QQ?oc=5",
+    "source": "데일리안",
+    "published": "2026-12-11",
+    "keyword": "교육현장",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "인천시교육청"
+    ],
+    "summary": "인천시교육청이 지역의 역사와 생태자원을 연계한 민주평화교육 현장 체험학습을 확대합니다.",
+    "implication": "교과서 속 이론에서 벗어나 지역의 역사와 생태 현장을 직접 탐방하며 실천 중심의 민주평화 수업을 구성할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "울산교육청, 11∼12일 'AI· 디지털 수업혁신 나눔축제'",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IV2RWU25oYVh3UDlRbmlJQXJMalQ3bzhNamtWTzg2cFZkeG1jVHd2NmR2X0ZQRnd6bXNBYTFsNkxoMFo1NGs1YTFpcHdxcnJMOTY3aE02MERzTEXSAWBBVV95cUxQUVZIeTdQaVJEb2gxTTI5RllMb1pFU1oyRTlFN0hSUktTZktPN1EtZEVKVHdzRDFvU2hKdW5iUmszdm1KejNyRWN1bUhwTzRodUdZTklONXZvLW93Ynd6LWY?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-11",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "울산시교육청"
+    ],
+    "summary": "울산교육청이 11일부터 12일까지 인공지능과 디지털 기반의 수업 혁신을 위한 나눔 축제를 개최합니다.",
+    "implication": "교사들은 이번 축제에서 공유되는 우수 사례를 통해 AI와 디지털 도구를 실제 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "경기교육 디저털 기반 교실수업 혁신 전국 최고 입증",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGN1aXE0emVoUmtHdkk0eVljazN3UV9xYjBHSWJlOTRCbnFscjUyOUtzck1GX3pZWHNPQW5BbmxGMDVDdW1vZUlibE1ZY2lNQ2syXzVBZUkxakpudTRCSHp4Y3B6bjBjdHphNU5ZVkpka3lfejA1dWVaMDBIeV9fSA?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-11",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청이 디지털 기반 교실수업 혁신 분야에서 전국 최고 수준의 성과를 입증했습니다.",
+    "implication": "다양한 에듀테크 도구를 활용해 학생 맞춤형 디지털 수업을 교실 현장에 적극 도입할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "AI교육, 초등 교실로…경북도교육청 승인한 대구대 교육과정 신설",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fYkdvMFlhM1F1bnR4dWdoSi1IWlRxNDZsS0oxUzJiRmlFVmFFUjNnSGQtaUNobHhJbHQ5ckVkTEJmSTVxRS05THFaS0Rxd2F2cjdqQzJPVWdhR18tZ0Z6cGg4NTJBeF80dmfSAW9BVV95cUxNdHZOUE9oaHNUM2N2RExFVHFySlQyZGVTbm43VDQ3emktbHRxZmxYSllVUHptVFVNSEhLY09nNEx0UVF1WXV5ck1Ha09ScTNYV0FuWG5nUmxSSDE2dWdiVy02OUZ0eHZPWUpMb0RuM1k?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-11",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "경북교육청"
+    ],
+    "summary": "경북도교육청이 승인한 대구대의 교육과정 신설로 AI 교육이 초등 교실에 도입됩니다.",
+    "implication": "교사는 신설된 교육과정을 바탕으로 초등학생의 눈높이에 맞는 인공지능 기초 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "도성훈, 교육정책 콘퍼런스서 '읽걷쓰AI로 완성하는 인천교육' 강연",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lOFlKUmhkSFVoLTVqRVMyV2d4THAxcWhRNHExOVkwTDkzc1pxNWhXYUV4OHJmT3d4OHp3NzdMRkpEd0hWdmZ3VWF4N2lCT3BBenYzRk1fV28zeGxpYXp4YzllNGVPM0pid2tj?oc=5",
+    "source": "미디어인천신문",
+    "published": "2026-12-11",
+    "keyword": "AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "생성형 AI"
+    ],
+    "summary": "도성훈 교육감이 교육정책 콘퍼런스에서 '읽걷쓰AI로 완성하는 인천교육'을 주제로 강연했습니다.",
+    "implication": "독서와 걷기, 쓰기 활동에 생성형 AI를 결합한 융합 수업을 교실에서 시도해 볼 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "“조선학교에도 무상화 교육정책 적용하라” 일본 정부에 13년째 항의 [사진잇슈]",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqaWlPZkw0b1lwZm80RS1TdHN5eER6VTVkbWtRREtQNHo3c1Yzejd6OXlFQnlrMXJxOVNmR0FpX3dRSDY2Nl9RcTY0SzQwSldtMWpCd2t5UUo3OFVfS2xKN3Vja3otLW5CYXp2eHJ6RFFEalHSAXNBVV95cUxQamlpT2ZMNG9ZcGZvNEUtU3RzeXhEelU1ZG1rUURLUDR6N3NWM3o3ejl5RUJ5azFycTlTZkdBaV93UUg2NjZfUXE2NEs0MEpXbTFqQndreVFKNzhVX0tsSjd1Y2t6LS1uQmF6dnhyekRRRGpR?oc=5",
+    "source": "한국일보",
+    "published": "2026-12-11",
+    "keyword": "교육정책",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [],
+    "summary": "일본 정부에 조선학교 고교 무상화 적용을 촉구하는 항의가 13년째 이어지고 있습니다.",
+    "implication": "재일동포의 역사와 차별 문제를 다루며 소수자의 인권과 교육권을 함께 토론할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Synchronous hybrid classroom discourse and interaction: a scoping review",
+    "url": "https://doi.org/10.1080/19463014.2026.2763134",
+    "source": "openalex",
+    "published": "2026-12-09",
+    "keyword": "edtech",
+    "topic": "learning_sci",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 64편의 문헌을 체계적으로 검토하는 범위를 설정하여 동기식 하이브리드 교실의 상호작용 양상을 분석하고, 교육적 공정성과 성공을 위한 사회적 상호작용의 중요성을 밝힙니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Teppo Jakonen, Minttu Vänttinen",
+    "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/19463014.2026.2763134?needAccess=true",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "동기식 하이브리드 교실의 담화와 상호작용: 범위 문헌 고찰"
+   },
+   {
+    "n": 2,
+    "title": "THE DYNAMICS OF INTERACTION BETWEEN PEDAGOGICAL PRACTICES AND BELIEFS AMONG CAMBODIAN EFL PRIVATE SCHOOL TEACHERS IN PHNOM PENH",
+    "url": "https://doi.org/10.18623/rvd.v23.20.057",
+    "source": "openalex",
+    "published": "2026-12-08",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 프놈펜의 사립학교 영어 교사들을 대상으로 다면적 조사 방법을 활용하여 신념과 교수법 간의 상호작용을 분석함으로써 향후 이중언어 교육의 질을 향상시키는 데 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Sarom Mok, Sothea Lim 외 1명",
+    "pdf": "https://ojs.veredasjournal.com/index.php/veredas/article/download/9141/30126",
+    "topic_rule": "language",
+    "topic_src": "ai",
+    "title_ko": "프놈펜 사립학교 영어 교사들의 교수 실제와 신념 간 상호작용 동향"
+   },
+   {
+    "n": 3,
+    "title": "Utilization of Multiple Fitness Apps for Performance-Based Assessment in Teaching PATHFIT during Flexible Learning",
+    "url": "https://doi.org/10.51584/ijrias.2026.11110087",
+    "source": "openalex",
+    "published": "2026-12-10",
+    "keyword": "Connectivism",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 유연 학습 환경에서 여러 모바일 피트니스 애플리케이션을 수행 평가 도구로 활용하여 학생들의 운동 성취도와 참여도를 향상시키고, 기술적 한계를 보완하기 위한 개선 방안을 제안합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Makeda Pag-asa R. Young",
+    "pdf": "https://rsisinternational.org/journals/ijrias/uploads/vol11-iss11-pg1272-1284-202612_pdf.pdf",
+    "topic_src": "ai",
+    "title_ko": "유연 학습 환경에서 수행평가를 위한 다중 피트니스 앱 활용"
+   },
+   {
+    "n": 4,
+    "title": "THE IMPACT OF MOBILE-ASSISTED LANGUAGE LEARNING ON ENGLISH COMMUNICATION SKILLS AMONG UNIVERSITY STUDENTS",
+    "url": "https://doi.org/10.5281/zenodo.24991222",
+    "source": "openalex",
+    "published": "2026-12-09",
+    "keyword": "Connectivism",
+    "topic": "language",
+    "kind": null,
+    "entities": [],
+    "summary": "혼합 연구 방법을 통해 대학생의 영어 의사소통 능력 향상에 미치는 모바일 기반 언어 학습의 효과를 분석한 본 논문은, 적절한 교수법과 결합된 모바일 기술이 학습 동기와 참여도를 높여 효과적인 어학교육을 지원함을 밝힙니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Naomi S. Baron, PhD Professor Emerita 외 5명",
+    "pdf": "https://zenodo.org/records/24991223/files/51-60.pdf",
+    "topic_src": "ai",
+    "title_ko": "모바일 기반 언어 학습이 대학생의 영어 의사소통 능력에 미치는 영향"
+   },
+   {
+    "n": 5,
+    "title": "OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education",
+    "url": "https://doi.org/10.1787/062a7394-en",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "OECD",
+     "생성형 AI"
+    ],
+    "summary": "이 보고서는 교육 분야에서 생성형 AI의 다양한 활용 사례와 잠재적 이점을 탐구하고, 기관 효율성 향상과 함께 직면한 과제들을 분석하여 향후 교육 정책과 방향성을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "St&#x00E9;phan Vincent-Lancrin, Editor",
+    "pdf": "https://doi.org/10.1787/062a7394-en",
+    "topic_src": "ai",
+    "title_ko": "OECD 디지털 교육 전망 2026: 교육에서의 생성형 AI 활용 탐색"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "앤트로픽, 업무용 에이전트 '클로드 듀엣' 정식 출시...한국 포함 153개국",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218345",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "에이전트",
+     "Claude",
+     "생성형 AI"
+    ],
+    "summary": "앤트로픽의 업무용 에이전트 '클로드 듀엣'의 글로벌 출시로 생성형 AI 시장은 단순 질의응답을 넘어 실제 업무 수행 중심의 실질적 생산성 경쟁으로 완전히 전환될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "usecase",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "구글, 93개 언어 지원 음성 인식 AI '제미나이 트랜스크라이브 1' 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218344",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini"
+    ],
+    "summary": "구글의 다국어 음성 인식 AI 공개는 전 세계 음성 데이터 시장의 진입 장벽을 낮추며 글로벌 AI 서비스의 언어적 한계를 극복하는 핵심 촉매제가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218355",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "에이전트"
+    ],
+    "summary": "오픈AI의 지속 추론 기능 탑재는 단순 답변 생성을 넘어 스스로 생각하고 진화하는 에이전트 중심의 차세대 AI 패러다임을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218346",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "에이전트"
+    ],
+    "summary": "구글의 크롬 브라우저 내 제미나이 스킬 자동 적용은 AI가 단순한 챗봇을 넘어 사용자 업무를 직접 수행하는 에이전트 생태계로 진화하는 중요한 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임...\"무모한 경쟁\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218356",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Google",
+     "AI 안전·규제"
+    ],
+    "summary": "이번 사태는 지나친 AI 개발 경쟁이 초래하는 내부 갈등을 보여주며, 향후 산업계가 속도보다는 안전성과 윤리를 우선시하는 방향으로 전환할 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218341",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Meta"
+    ],
+    "summary": "메타의 대규모 뇌 활동 학습 AI 모델 공개는 뇌-컴퓨터 인터페이스(BCI)와 차세대 인간-컴퓨터 상호작용(HCI) 기술 혁신을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "edu_ai",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "앤트로픽 \"개별 AI가 합리적이어도 집단은 실패\"...협업 관리 체계 필요",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218354",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic"
+    ],
+    "summary": "개별 AI 모델의 성능이 뛰어나더라도 이들의 협업 과정에서 발생하는 오류를 통제할 수 있는 거버넌스 체계 구축이 향후 AI 생태계 성패의 핵심 과제가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic"
+    ],
+    "summary": "앤트로픽의 이번 위험도 상향 조정은 AI 스스로 연구를 가속화하는 특이점 도래가 예상보다 빨라질 수 있음을 시사하며, 이에 걸맞은 강력한 안전 통제 장치 마련이 필수적임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "\"GPU 장애, AI한테 맡겨도 될까\"...베슬AI, 장애대응 벤치마크 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218334",
+    "source": "AI Times",
+    "published": "2026-12-11",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "GPU·데이터센터",
+     "벤치마크"
+    ],
+    "summary": "이번 벤치마크 공개는 GPU 인프라 관리의 자동화를 가속화하여 AI 운영 효율성을 극적으로 높이는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "앤트로픽 AI 클로드, 올해 베트남 구글트렌드 4위…챗GPT 앞질러",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tQ2pJd0JFQVJkVVBmYjlTMFItT1FKa3VXQ0lRTFJKM2ZLSVVQUlRUaktxUHBfQTNDdjNrN0tOYzN2ZGNHSnpJb0VtMVc1dTNSYUlzVmJQRWVSaThIVUhpLXBBMzNvSjhiTTJlYg?oc=5",
+    "source": "인사이드비나",
+    "published": "2026-12-11",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude",
+     "Google",
+     "ChatGPT",
+     "생성형 AI"
+    ],
+    "summary": "챗GPT가 주도하던 동남아 생성형 AI 시장에서 클로드의 부상은 기술 차별화와 현지화 전략이 글로벌 판도를 바꿀 수 있음을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {
+  "edu": "2026-12-11",
+  "paper": "2026-12-11",
+  "tech": "2026-12-11"
+ },
+ "notes": {},
+ "synthesis": {
+  "headline": "AI와 디지털 도구의 교실 도입이 가속화되는 가운데, 교육 현장의 맞춤형 수업 혁신 논의가 활발합니다.",
+  "threads": [
+   {
+    "title": "AI 기반 수업과 에듀테크",
+    "body": "울산과 경기 등 교육청에서 AI와 디지털 기반의 수업 혁신 행사를 개최하는 흐름에 맞춰, 교육 분야에서 생성형 AI의 활용 사례를 다룬 OECD 보고서와 클로드 듀엣 같은 최신 AI 에이전트 기술이 교실 현장의 디지털 수업 적용을 뒷받침하고 있습니다. 교사들은 이러한 기술을 활용해 학생 맞춤형 디지털 수업을 시도할 수 있습니다.",
+    "refs": [
+     "edu-6",
+     "edu-7",
+     "paper-5",
+     "tech-1"
+    ]
+   },
+   {
+    "title": "미래 교육과정 논의와 정책",
+    "body": "평가원, 국교위, EBS 등이 참여하는 미래 교육과정 공감 포럼이 개최되는 등 교육계 전반에서 변화하는 교육 환경에 대응하고 있습니다. 이와 함께 생성형 AI 등 신기술이 교육에 미치는 영향과 과제를 분석한 연구들이 발표되면서 향후 교육 정책과 수업 방향성에 대한 시사점을 제공합니다.",
+    "refs": [
+     "edu-4",
+     "paper-5"
+    ]
+   }
+  ],
+  "classroom": "내일 수업에서 에듀테크 도구나 생성형 AI를 학생들의 학습 활동에 어떻게 안전하고 효과적으로 접목할지 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "7d78219e8d3b"
+ },
+ "enrich": {
+  "hash": "5eaf0d250418",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 11,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
