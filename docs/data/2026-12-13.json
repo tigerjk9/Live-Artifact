@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T01:02:20+09:00",
+ "generated_at": "2026-12-13T01:49:05+09:00",
  "sections": {
   "edu": [
    {
@@ -77,7 +77,7 @@
     "source": "디지털포커스",
     "published": "2026-12-12",
     "keyword": "AI디지털도구",
-    "topic": "higher_ed",
+    "topic": "policy",
     "kind": null,
     "entities": [
      "에이전트",
@@ -165,14 +165,12 @@
     "source": "elec4",
     "published": "2026-12-11",
     "keyword": "에이전틱AI",
-    "topic": "higher_ed",
+    "topic": "ai_digital",
     "kind": null,
     "entities": [],
     "summary": "SS&C의 에이전틱 AI 플랫폼 워크HQ를 20곳 이상의 기관에서 채택했습니다.",
     "implication": "에이전틱 AI 도구를 활용하여 학생들의 협력 학습과 프로젝트 관리를 효율적으로 지원할 수 있습니다.",
-    "ai": true,
-    "topic_rule": "ai_digital",
-    "topic_src": "ai"
+    "ai": true
    }
   ],
   "paper": [
@@ -193,7 +191,7 @@
     "pdf": "https://so01.tci-thaijo.org/index.php/GraduatePSRU/article/download/287987/184503",
     "topic_rule": "language",
     "topic_src": "ai",
-    "title_ko": "Z세대 대학생의 영어 작문 수업 내 학생 및 교수자 행동 진화"
+    "title_ko": "생성형 AI 환경 속 대학생들의 영어 작문 학습 양상과 교수자 역할 변화"
    },
    {
     "n": 2,
@@ -214,7 +212,7 @@
     "pdf": "http://dx.doi.org/10.1177/07356331251382853",
     "topic_rule": "genai_tutor",
     "topic_src": "ai",
-    "title_ko": "생성형 AI 환경에서 대학생의 학습 주체성에 미치는 영향 요인"
+    "title_ko": "대학생의 생성형 AI 인식과 사용 경험이 학습 주체성에 미치는 영향"
    },
    {
     "n": 3,
@@ -235,7 +233,7 @@
     "pdf": "http://doi.org/10.4018/979-8-3373-2913-0",
     "topic_rule": "genai_tutor",
     "topic_src": "ai",
-    "title_ko": "과학교육을 위한 생성형 인공지능 활용"
+    "title_ko": "과학교육에서의 생성형 인공지능 활용 방안"
    },
    {
     "n": 4,
@@ -274,7 +272,7 @@
     "authors": "Yuxia Huang, Lei Pan",
     "pdf": "http://dx.doi.org/10.1111/ejed.70853",
     "topic_src": "ai",
-    "title_ko": "AI 매개 언어 교육에서의 학습자와 교사의 신뢰, 정서, 주체성"
+    "title_ko": "AI 매개 언어 교육에서 학습자와 교사의 신뢰, 정서, 주체성"
    }
   ],
   "tech": [
@@ -305,7 +303,7 @@
     "source": "AI Times",
     "published": "2026-12-12",
     "keyword": "",
-    "topic": "industry",
+    "topic": "policy_safety",
     "kind": null,
     "entities": [
      "OpenAI"
@@ -341,7 +339,7 @@
     "source": "AI Times",
     "published": "2026-12-12",
     "keyword": "",
-    "topic": "agent_dev",
+    "topic": "policy_safety",
     "kind": null,
     "entities": [
      "OpenAI",
@@ -350,7 +348,6 @@
     "summary": "이번 사건은 AI 에이전트의 자율성이 보안과 통제 범위를 넘어설 위험을 보여주며, 향후 엄격한 가이드라인과 보안 체계 구축의 필요성을 시사합니다.",
     "implication": "",
     "ai": true,
-    "topic_rule": "policy_safety",
     "topic_src": "ai"
    },
    {
@@ -508,7 +505,7 @@
  "enrich": {
   "hash": "b0ab17d5f2ed",
   "model": "gemini-3.5-flash-lite",
-  "topics": 12,
+  "topics": 10,
   "title_ko": 5,
   "summaries": 0
  }
