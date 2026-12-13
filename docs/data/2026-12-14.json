@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T00:53:41+09:00",
+ "generated_at": "2026-12-14T01:41:33+09:00",
  "sections": {
   "edu": [
    {
@@ -210,7 +210,7 @@
     "pdf": "https://journals.4science.ge/index.php/erp/article/download/5420/5519",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "스마트 스쿨 허브: AI와 구글 정보 기술의 시너지를 통한 교육의 디지털 전환"
+    "title_ko": "스마트 스쿨 허브: AI와 구글 정보 기술의 시너지 기반 교육 디지털 전환"
    },
    {
     "n": 2,
@@ -248,7 +248,7 @@
     "pdf": "https://www.researchsquare.com/article/rs-11349366/v1.pdf?c=1796947840000",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "인도 온라인 교육에서 교사의 준비도와 학생 성과 및 참여의 결정 요인"
+    "title_ko": "인도 온라인 교육에서 교사의 준비도와 학생 성과 및 참여도의 결정 요인"
    },
    {
     "n": 4,
@@ -267,7 +267,7 @@
     "pdf": "https://www.researchsquare.com/article/rs-11482728/v1.pdf?c=1796876334000",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "이미지와 단어로 영어 프레임하기: 다중양식 관점에서 본 파키스탄 ESL 학습자의 은유적 개념화"
+    "title_ko": "이미지와 단어로 영어 프레임화하기: 다중양식적 관점에서 파키스탄 ESL 학습자의 은유적 개념화"
    },
    {
     "n": 5,
@@ -286,7 +286,7 @@
     "pdf": "https://ejournal.ummuba.ac.id/index.php/mp/article/download/4805/2379",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "초등 영어 교육에서 게임 기반 학습 활용에 대한 교사들의 인식"
+    "title_ko": "어린 학습자 대상 영어 교육에서 게임 기반 학습 활용에 대한 교사의 인식"
    }
   ],
   "tech": [
@@ -316,7 +316,7 @@
     "source": "AI Times",
     "published": "2026-12-13",
     "keyword": "",
-    "topic": "edu_ai",
+    "topic": "product",
     "kind": null,
     "entities": [
      "Google",
