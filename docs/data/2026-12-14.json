@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T01:41:33+09:00",
+ "generated_at": "2026-12-14T03:07:34+09:00",
  "sections": {
   "edu": [
    {
@@ -210,7 +210,7 @@
     "pdf": "https://journals.4science.ge/index.php/erp/article/download/5420/5519",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "스마트 스쿨 허브: AI와 구글 정보 기술의 시너지 기반 교육 디지털 전환"
+    "title_ko": "스마트 스쿨 허브: AI와 구글 기술의 시너지 교육 디지털 전환"
    },
    {
     "n": 2,
@@ -229,7 +229,7 @@
     "pdf": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss11-pg8663-8668-202612_pdf.pdf",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "게임화 대 전통적 영어 문법 교육: 말레이시아 ESL 학습자의 동기 및 기초 숙련도 향상"
+    "title_ko": "게임 기반 대 전통식 영어 문법 교육 비교"
    },
    {
     "n": 3,
@@ -248,7 +248,7 @@
     "pdf": "https://www.researchsquare.com/article/rs-11349366/v1.pdf?c=1796947840000",
     "dup_of": "2026-12-13",
     "topic_src": "ai",
-    "title_ko": "인도 온라인 교육에서 교사의 준비도와 학생 성과 및 참여도의 결정 요인"
+    "title_ko": "인도 온라인 교육에서 교사 준비도와 학생 성취 요인"
    },
    {
     "n": 4,
@@ -257,7 +257,7 @@
     "source": "openalex",
     "published": "2026-12-09",
     "keyword": "Connectivism",
-    "topic": "language",
+    "topic": "design_curric",
     "kind": null,
     "entities": [],
     "summary": "본 연구는 파키스탄 대학생들이 그림과 글을 활용해 영어 학습 경험을 은유적으로 표현한 다중양식적 분석을 통해, 학습자의 사회문화적 인식과 디지털 자원의 중요성을 밝혀내어 향후 교육과정 설계와 학습자 중심 교수법에 시사점을 제공합니다.",
@@ -266,8 +266,9 @@
     "authors": "Amna Fatima, James Chang Hui 외 1명",
     "pdf": "https://www.researchsquare.com/article/rs-11482728/v1.pdf?c=1796876334000",
     "dup_of": "2026-12-13",
+    "topic_rule": "language",
     "topic_src": "ai",
-    "title_ko": "이미지와 단어로 영어 프레임화하기: 다중양식적 관점에서 파키스탄 ESL 학습자의 은유적 개념화"
+    "title_ko": "이미지와 단어로 구성한 파키스탄 ESL 학습자의 은유적 개념"
    },
    {
     "n": 5,
@@ -276,7 +277,7 @@
     "source": "openalex",
     "published": "2026-12-08",
     "keyword": "Connectivism",
-    "topic": "teacher_pd",
+    "topic": "learning_sci",
     "kind": null,
     "entities": [],
     "summary": "질적 사례연구 방법을 통해 초등 영어 교사들의 게임 기반 학습에 대한 인식을 분석한 이 논문은, 교사들이 게임을 학생들의 참여와 학습을 돕는 유용한 도구로 인식하고 있음을 밝혀 향후 효과적인 영어 교육 프로그램 개발에 기여합니다.",
@@ -285,8 +286,9 @@
     "authors": "Al Holis Puaddi Lupi, Diana Oktavia 외 1명",
     "pdf": "https://ejournal.ummuba.ac.id/index.php/mp/article/download/4805/2379",
     "dup_of": "2026-12-13",
+    "topic_rule": "teacher_pd",
     "topic_src": "ai",
-    "title_ko": "어린 학습자 대상 영어 교육에서 게임 기반 학습 활용에 대한 교사의 인식"
+    "title_ko": "초등 영어 게임 기반 학습에 대한 교사들의 인식"
    }
   ],
   "tech": [
@@ -519,7 +521,7 @@
  "enrich": {
   "hash": "fd5b5b994087",
   "model": "gemini-3.5-flash-lite",
-  "topics": 12,
+  "topics": 14,
   "title_ko": 5,
   "summaries": 0
  }
