@@ -5,13 +5,13 @@
     <link>https://tigerjk9.github.io/Live-Artifact/</link>
     <description>교육 뉴스 · AI 논문 · AI 기술 뉴스 일일 브리핑 — 닷커넥터 김진관</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:19:02 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:15:39 +0900</lastBuildDate>
     <atom:link href="https://tigerjk9.github.io/Live-Artifact/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>제 399호 · 2026-12-15 · 전국 교육청의 AI 수업 혁신과 현장 적용 방안 모색</title>
       <link>https://tigerjk9.github.io/Live-Artifact/archive/2026-12-15.html</link>
       <guid isPermaLink="true">https://tigerjk9.github.io/Live-Artifact/archive/2026-12-15.html</guid>
-      <pubDate>Tue, 15 Dec 2026 01:18:50 +0900</pubDate>
+      <pubDate>Tue, 15 Dec 2026 02:15:30 +0900</pubDate>
       <description><![CDATA[<p><strong>전국 교육청의 AI 수업 혁신과 현장 적용 방안 모색</strong></p>
 <p><b>AI 교육과 수업 혁신</b> — 경기도교육청 등 각지에서 AI 교육특구 지정과 미래교육 모델을 공개하며 수업 혁신을 추진하고 있으며, 이는 교육용 인공지능 평가틀 연구 논문과 맞물려 현장 적용의 기준을 제시합니다. 교사들은 에듀테크 시연회와 최신 AI 도구를 통해 학생 맞춤형 디지털 학습을 설계할 수 있습니다.</p>
 <p><b>질문 중심 수업과 AI 활용</b> — 충북교육감과 인천시교육청이 AI 시대에 인간의 주도적인 질문 능력을 강조하는 미래교육을 제시한 가운데, 생성형 AI 환경에서 체계적인 연속 질문 프롬프팅이 학습자의 자기조절 학습과 메타인지를 높인다는 연구 결과가 나왔습니다. 이를 통해 정답 찾기보다 학생들이 직접 질문을 만드는 발문 중심 수업을 구성할 수 있습니다.</p>
@@ -29,11 +29,11 @@
 <li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE81b2YwSWV5TC1jWXBJSXFSOXRteWp6eTZQNS1TRGNGQkJMU2E4MFJraHRoOUs1UUM1dHZrcG82RDZYUVhqV3lnTG0ySjdyX3RSUWkta0pqR1AyZUxNNGt6RFpwWEVOZGpaQkc5aURWNnrSAXBBVV95cUxPNW9mMElleUwtY1lwSUlxUjl0bXlqenk2UDUtU0RjRkJCTFNhODBSa2h0aDlLNVFDNXR2a3BvNkQ2WFFYald5Z0xtMko3cl90UlFpLWtKakdQMmVMTTRrekRacFhFTmRqWkJHOWlEVjZ6?oc=5">부산시교육청, AI시대 맞아 미래교육 이끌 교육행정 역량 강화 나서</a></li>
 </ol>
 <h3>연구 논문 (5)</h3><ol>
-<li><a href="https://doi.org/10.1080/10494820.2026.2774926">교실 내 교육용 인공지능 도입을 위한 교육용 AI 타당성 평가 프레임워크(EduAIF) 개발</a></li>
-<li><a href="http://dx.doi.org/10.1007/s44217-026-01896-x">대학 경제학 교육에서 블룸의 수준에 따른 인간과 생성형 AI의 상호작용</a></li>
-<li><a href="http://dx.doi.org/10.1186/s41239-026-00632-7">생성형 AI 환경에서 연쇄 질문 프롬프팅이 자기조절 학습, 메타인지, 학업 성취에 미치는 영향</a></li>
-<li><a href="http://dx.doi.org/10.1007/s42330-026-00469-2">AI 지원 학습 환경에서 부모의 양육 방식과 학업 성취 간의 관계에 미치는 회복탄력성의 조절 효과</a></li>
-<li><a href="http://doi.org/10.4018/979-8-3373-3561-2">AI 강화 영어 교육 및 학습을 위한 인간 중심적 접근법</a></li>
+<li><a href="https://doi.org/10.1080/10494820.2026.2774926">교실 도입을 위한 교육용 AI 타당성 평가틀(EduAIF) 개발</a></li>
+<li><a href="http://dx.doi.org/10.1007/s44217-026-01896-x">대학 경제학 교육에서 블룸 수준별 인간과 생성형 AI의 상호작용</a></li>
+<li><a href="http://dx.doi.org/10.1186/s41239-026-00632-7">생성형 AI 환경에서 연속 질문 프롬프팅이 자기조절 학습과 메타인지에 미치는 영향</a></li>
+<li><a href="http://dx.doi.org/10.1007/s42330-026-00469-2">AI 학습 환경에서 부모 양육 방식과 학업 성취의 관계에 대한 회복탄력성의 조절 효과</a></li>
+<li><a href="http://doi.org/10.4018/979-8-3373-3561-2">AI 활용 영어 교육 및 교수법에 대한 인간 중심적 접근</a></li>
 </ol>
 <h3>기술 뉴스 (10)</h3><ol>
 <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218442">아모데이 &quot;출시하기에 너무 위험한 AI 모델은 아직 없어&quot;</a></li>
