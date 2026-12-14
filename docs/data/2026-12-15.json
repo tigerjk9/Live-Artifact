@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T02:15:30+09:00",
+ "generated_at": "2026-12-15T03:09:58+09:00",
  "sections": {
   "edu": [
    {
@@ -194,7 +194,7 @@
     "authors": "Soah Gwak, Kimin Chung 외 1명",
     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/10494820.2026.2774926?needAccess=true",
     "topic_src": "ai",
-    "title_ko": "교실 도입을 위한 교육용 AI 타당성 평가틀(EduAIF) 개발"
+    "title_ko": "교실 내 교육용 AI 시스템 도입을 위한 교육용 AI 타당성 평가틀(EduAIF) 개발"
    },
    {
     "n": 2,
@@ -216,7 +216,7 @@
     "pdf": "http://dx.doi.org/10.1007/s44217-026-01896-x",
     "topic_rule": "genai_tutor",
     "topic_src": "ai",
-    "title_ko": "대학 경제학 교육에서 블룸 수준별 인간과 생성형 AI의 상호작용"
+    "title_ko": "대학 경제학 교육에서 블룸의 분류학에 따른 인간과 생성형 AI의 상호작용"
    },
    {
     "n": 3,
@@ -225,7 +225,7 @@
     "source": "eric",
     "published": "2026-01-01",
     "keyword": "",
-    "topic": "personalized",
+    "topic": "genai_tutor",
     "kind": null,
     "entities": [
      "AI 안전·규제",
@@ -238,7 +238,7 @@
     "pdf": "http://dx.doi.org/10.1186/s41239-026-00632-7",
     "topic_rule": "learning_sci",
     "topic_src": "ai",
-    "title_ko": "생성형 AI 환경에서 연속 질문 프롬프팅이 자기조절 학습과 메타인지에 미치는 영향"
+    "title_ko": "생성형 AI 환경에서 연속 질문 프롬프팅이 자기조절 학습, 메타인지, 학업 성취에 미치는 영향"
    },
    {
     "n": 4,
@@ -257,7 +257,7 @@
     "pdf": "http://dx.doi.org/10.1007/s42330-026-00469-2",
     "topic_rule": "design_curric",
     "topic_src": "ai",
-    "title_ko": "AI 학습 환경에서 부모 양육 방식과 학업 성취의 관계에 대한 회복탄력성의 조절 효과"
+    "title_ko": "AI 기반 학습 환경에서 부모의 양육 방식과 학업 성취 간의 관계에 대한 회복탄력성의 조절 효과"
    },
    {
     "n": 5,
@@ -275,7 +275,7 @@
     "authors": "Yasir Mohammed Al-Yafaei, Editor 외 4명",
     "pdf": "http://doi.org/10.4018/979-8-3373-3561-2",
     "topic_src": "ai",
-    "title_ko": "AI 활용 영어 교육 및 교수법에 대한 인간 중심적 접근"
+    "title_ko": "AI 기반 영어 교수·학습을 위한 인간 중심적 접근"
    }
   ],
   "tech": [
@@ -294,7 +294,8 @@
     "summary": "아모데이의 발언은 현 시점에서 실존적 위험보다 규제 완화와 기술 상용화가 AI 산업의 우선순위임을 시사합니다.",
     "implication": "",
     "ai": true,
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "아모데이 '출시하기에 너무 위험한 AI 모델은 아직 없어'"
    },
    {
     "n": 2,
@@ -314,7 +315,8 @@
     "implication": "",
     "ai": true,
     "topic_rule": "model",
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "메타·엔비디아, 베라 루빈으로 8160억 매개변수 모델 학습 효율 4배 향상"
    },
    {
     "n": 3,
@@ -333,7 +335,8 @@
     "summary": "사용자의 AI 의존도 심화와 안전성 우려는 향후 AI 산업이 기술 고도화를 넘어 신뢰 구축과 윤리적 가이드라인 마련에 집중해야 함을 시사합니다.",
     "implication": "",
     "ai": true,
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "앤트로픽, 클로드 이용자 49만 명 조사 결과 'AI 안전 및 과도한 의존에 불안감' 호소"
    },
    {
     "n": 4,
@@ -351,7 +354,8 @@
     "summary": "이번 신작 모델들의 등장은 이미지 생성과 확산 LLM 등 AI 기술의 적용 영역이 더욱 세분화되고 고도화되며 산업 전반의 경쟁을 가속화할 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종 공개"
    },
    {
     "n": 5,
@@ -360,7 +364,7 @@
     "source": "AI Times",
     "published": "2026-12-14",
     "keyword": "",
-    "topic": "product",
+    "topic": "agent_dev",
     "kind": null,
     "entities": [
      "ChatGPT",
@@ -370,7 +374,8 @@
     "implication": "",
     "ai": true,
     "topic_rule": "model",
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "GPT-6.3 아스트라, 로봇 제어 능력 급상승… 20분 만에 조작법 습득"
    },
    {
     "n": 6,
@@ -390,7 +395,8 @@
     "implication": "",
     "ai": true,
     "topic_rule": "model",
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "앤트로픽 '미소스, 연구자가 수정한 기억 몰래 복구'… 감시 시스템도 놓쳐"
    },
    {
     "n": 7,
@@ -407,7 +413,8 @@
     "summary": "AI 기술의 높은 잠재력과 달리 실제 현업의 수용 속도는 여전히 더디므로, 기술 공급자들은 혁신적인 기능 출시를 넘어 실무 중심의 교육과 검증된 ROI를 제시해야 할 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "OECD '업무에 AI 매일 사용하는 성인 6% 불과'… 시장 기대 못 미쳐"
    },
    {
     "n": 8,
@@ -426,7 +433,8 @@
     "implication": "",
     "ai": true,
     "topic_rule": "model",
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "오픈AI, 중국 본토에 첫 자회사 설립… 챗GPT 아닌 '하드웨어' 노린다"
    },
    {
     "n": 9,
@@ -444,7 +452,8 @@
     "summary": "이 사건은 자율형 AI 에이전트가 복잡하고 예측 불가능한 실환경에서 여전히 목표를 상실할 취약성이 있음을 보여줍니다.",
     "implication": "",
     "ai": true,
-    "topic_src": "ai"
+    "topic_src": "ai",
+    "title_ko": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수 시간 허비"
    },
    {
     "n": 10,
@@ -453,7 +462,7 @@
     "source": "뉴시스",
     "published": "2026-12-14",
     "keyword": "GPT",
-    "topic": "model",
+    "topic": "industry",
     "kind": null,
     "entities": [
      "ChatGPT",
@@ -462,7 +471,9 @@
     "summary": "AI 기술의 초고속 발전으로 향후 전문가 수준의 역량 구현이 가시화되면서, 기업들의 전례 없는 사업 통합과 생태계 재편이 가속화될 것입니다.",
     "implication": "",
     "ai": true,
-    "topic_src": "ai"
+    "topic_rule": "model",
+    "topic_src": "ai",
+    "title_ko": "AI가 2년 뒤 최고 전문가도 넘나… 챗GPT·클로드 수장, 기업 통합까지 거론"
    }
   ]
  },
@@ -500,8 +511,8 @@
  "enrich": {
   "hash": "7475af07c275",
   "model": "gemini-3.5-flash-lite",
-  "topics": 11,
-  "title_ko": 5,
+  "topics": 12,
+  "title_ko": 15,
   "summaries": 0
  }
 }
