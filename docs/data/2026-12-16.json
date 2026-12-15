@@ -1,0 +1,511 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T05:52:02+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "경기도교육청, 스마트 안전장비로 학교신축 건설현장 안전관리 혁신",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0zdG8xNlpsSTF0MnZCeW14UE5IaW1KMnBJeVM3ME1vdVo4bHdlbFRqNHB5aW5BTWkyN0xnLUlIN1FHcWc?oc=5",
+    "source": "IBS뉴스",
+    "published": "2026-12-15",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청이 학교 신축 건설현장의 안전 관리를 위해 스마트 안전장비를 도입하여 혁신을 추진합니다.",
+    "implication": "건설 현장의 스마트 기술 도입 과정을 주제로 공학 기술과 안전의 중요성을 다루는 융합 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "HPE, 엔비디아와 에이전틱 AI 인프라 강화...기업 AI 에이전트·데이터·토큰 비용 통합 관리",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOTlSQV9GUDRrMkJCbTFfWnhFNlJvbFY1dVBYdm9HTkNZUnBUaklWV3I3MnFKSlF4dkJMM0RUQkFxczVUS05VQXUzZGcyb2NhTkhCTzRkdi1sNHdFYXZScnQtX3Z1dkk?oc=5",
+    "source": "인공지능신문",
+    "published": "2026-12-15",
+    "keyword": "에이전틱AI",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "NVIDIA",
+     "에이전트"
+    ],
+    "summary": "HPE가 엔비디아와 협력하여 기업의 에이전틱 AI 인프라와 비용을 통합 관리하는 시스템을 구축합니다.",
+    "implication": "학생들이 AI 에이전트를 활용해 학습 자료를 스스로 정리하고 비용 효율적으로 관리하는 프로젝트 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "서울여대, 노원 4개 대학과 교육혁신 맞손… ‘AX 교수법·사회혁신’ 사례 공개",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pYm43MFNVU2dFYmJ5ZndZMEVfT1BtQWVxczdXeFpwWVJvbm5xTURZNGRic25LTERJRHZjQnJYUG1IWmU2M01weko0TmhFVGtSV1RPcVJfYnhLSjhLMTByOVY4WUIybE10?oc=5",
+    "source": "한국NGO신문",
+    "published": "2026-12-15",
+    "keyword": "교육혁신",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [],
+    "summary": "서울여대는 노원구 4개 대학과 손잡고 AX 교수법 및 사회혁신 교육 사례를 공동 공개했습니다.",
+    "implication": "인공지능 전환(AX) 기술과 사회혁신 사례를 융합하여 미래 지향적인 수업 모델을 구성해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "학생이 만들어가는 학교…김대중 교육감, 광주동산초 혁신교육 현장 방문",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43UWc1eGlzX0RsNXliWEVCVGRiUkVSd0VTSTFCMEFaUURCUVRDVGFyMk9sbWk5YTA5c1kwWUh0WXJRQkpTSDVhbE1GcDZJTERzV3BQR2lfblB3MWM?oc=5",
+    "source": "선데이뉴스신문",
+    "published": "2026-12-15",
+    "keyword": "교육현장",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "광주시교육청"
+    ],
+    "summary": "김대중 광주교육감이 광주동산초등학교의 학생 주도 혁신교육 현장을 방문했습니다.",
+    "implication": "학생 중심의 프로젝트 수업을 통해 자율성과 창의성을 키우는 활동을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "상명대, 에듀테크 '유비온'과 AI 기반 교육혁신 추진",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtWlY0VzJVMGpIOVVhRzlFazhGVVJ3REJITEc3czJiLVJPX244OU5BTDJUazVoUEtMRG1KSkhuaEF1eTBJeFdselNmd1pfYzhaYUZ5bWZueE1hcnZ2RE55TA?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-15",
+    "keyword": "에듀테크",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [],
+    "summary": "상명대가 에듀테크 기업 유비온과 손잡고 인공지능 기반의 교육 혁신을 추진합니다.",
+    "implication": "교사들은 에듀테크 기업과의 협력 사례를 참고하여 인공지능 도구를 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "강릉 작은학교 공동교육과정 논의...2027년 교육혁신선도지역 준비",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZW5IOW9uMV9aYmI0MGQ5Rmk5bW1IaXJ0TG9ubkNjME5lM05sNzBnd3V1SDNUZlAzLUlFSGpXSDkya0gxTkRST0lzbzJwVGFGY3lJWHhYWkd3S2lSd042RzIyY3c2dEJSYnc?oc=5",
+    "source": "강릉넷TV",
+    "published": "2026-12-15",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "강릉 지역의 작은학교들이 공동교육과정을 논의하며 2027년 교육혁신선도지역 준비에 나섰습니다.",
+    "implication": "인근 학교와 온·오프라인으로 연계하여 다양한 공동 수업 프로젝트를 시도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "2026 학교와 지역 상생을 위한 교육정책 포럼",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1lXdjlwd1J5dFFjOFdERFRGd2FyY0Zka1B5UzNtOWtDZWJ1d1VKcEFnRFY0VjRRVnRFMGY5UG1XM1NQRHI0LUtFdzEzSGt0UnlHdkg1MEo4amQ2T0JFRVZIb2EtNTFnQkg2WDZRTVR5enQ0QW04aEZ4UlRfOXpOc3RwR2FnQ3M?oc=5",
+    "source": "전북도민일보",
+    "published": "2026-12-15",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "2026년 학교와 지역 사회의 상생 발전을 도모하기 위한 교육정책 포럼이 개최될 예정입니다.",
+    "implication": "지역 사회의 자원을 활용한 연계 수업을 계획하고 교과 과정을 재구성할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "[60초 교육정책] 교권침해 땐 어디에?…서울교육청 'SEM119' 이용법",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2Y1QwVXBfNFhOZmFGbE5PM2piT3lFUVRGWXRyaDhqMEtLbXZDODRsTnR6YmNLcHNLMU1pSm4yYW9kbURYZXFNYUdDVUNOWVBUeV9laXE0clAxQzUy?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-15",
+    "keyword": "교육정책",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "교권",
+     "서울시교육청"
+    ],
+    "summary": "서울시교육청은 교권 침해 발생 시 도움을 받을 수 있는 'SEM119' 이용법을 안내하고 있습니다.",
+    "implication": "교권 침해 상황이 발생했을 때 서울교육청의 'SEM119'를 통해 신속하게 지원을 요청할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "경기도의회 김영희 의원, 교육정책 연구의 적시성·지역 간 교육격차 해소 강조",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBaVExxMlAzZXg1M2NEczJ3LUYwdkMtLVFxMW96b01WQjBzXzZvblptaVU4OTJ3X0d3emk3WGZHVFhna3M?oc=5",
+    "source": "성남포커스",
+    "published": "2026-12-15",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "경기도의회 김영희 의원이 교육정책 연구의 적시성과 지역 간 교육격차 해소를 강조했습니다.",
+    "implication": "다양한 지역 여건을 고려한 맞춤형 수업 자료를 재구성하여 교육격차를 줄이는 데 기여할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "서울교육청, 교육정책연구와 현장을 잇다",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGZEw5aWVGWkM4MG43M2xmMmpXdHVKQUxRQkhMUXJMai1zSUVTbG82dGVyUmJ4WmpBZjRyZkRlamlTTVo4YlhzanF4MWdPaWNyNkl4M2o1NElXQ2trR1FFNms3bVY5S1ZuLUdZ0gFvQVVfeXFMUDF5Y1dYUThKM19ZOFphdHVhbGRLZTRSU09DOE12X1ZzTGF2TnBVZDVaWjhqS1B0NWFIVDZzZFNKZUVUWGwyVjlITWY1cVV6eEpheGdnZDl6YjBNdVRnZDhXelV5NlgzWXI5ajZ0Ui0w?oc=5",
+    "source": "서울일보",
+    "published": "2026-12-15",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "서울시교육청"
+    ],
+    "summary": "서울교육청이 교육정책연구와 학교 현장의 연계를 강화하는 정책을 추진합니다.",
+    "implication": "교육청의 연구 자료를 참고하여 실제 수업 설계에 필요한 교수법을 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Integrating Social-Emotional Learning into Academic Instruction: A Systematic Review of Emotional Regulation, Resilience, Collaboration, and Students’ Academic Development",
+    "url": "https://doi.org/10.37284/eajes.9.4.6590",
+    "source": "openalex",
+    "published": "2026-12-14",
+    "keyword": "SEL education",
+    "topic": "inclusion_sel",
+    "kind": null,
+    "entities": [
+     "AI 안전·규제"
+    ],
+    "summary": "체계적 문헌고찰을 통해 정서 조절과 협업 등 사회정서학습을 교과 수업에 통합하는 통합적 사회정서학습 모형을 제안하여 교육의 질적 향상에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Masereka Hannington Kule, Muhindo Mercy Priscilla 외 1명",
+    "pdf": "https://journals.eanso.org/index.php/eajes/article/download/6590/6858",
+    "topic_src": "ai",
+    "title_ko": "학업 지도에 사회정서학습 통합하기: 정서 조절, 회복탄력성, 협업 및 학업 발달에 관한 체계적 문헌고찰"
+   },
+   {
+    "n": 2,
+    "title": "Beyond AI misconduct: a systematic mapping review of role, agency, and educational integrity in higher education",
+    "url": "https://doi.org/10.1007/s40979-026-00243-9",
+    "source": "openalex",
+    "published": "2026-12-14",
+    "keyword": "edtech",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 고등교육에서의 인공지능 활용에 관한 62편의 문헌을 체계적으로 분석하여, 학업 진정성 문제를 해결하기 위한 역할-행위자성-책임 프레임워크를 제안함으로써 교육 분야의 건전한 AI 활용 방향을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Wanqi Cai, Jianrong Sun 외 1명",
+    "pdf": "https://link.springer.com/content/pdf/10.1007/s40979-026-00243-9.pdf",
+    "topic_rule": "learning_sci",
+    "topic_src": "ai",
+    "title_ko": "AI 부정행위를 넘어: 고등교육에서의 역할, 행위자성, 교육적 진정성에 대한 체계적 매핑 연구"
+   },
+   {
+    "n": 3,
+    "title": "Urban Elementary School Educators’ Views on the Relationship Between Cognitive Neuroscience and Classroom Practice: A Pilot Study",
+    "url": "https://doi.org/10.59041/eyor.2054240",
+    "source": "openalex",
+    "published": "2026-12-14",
+    "keyword": "SEL education",
+    "topic": "learning_sci",
+    "kind": null,
+    "entities": [
+     "특수교육",
+     "교사 연수"
+    ],
+    "summary": "본 연구는 미국 도시 지역의 초등학교 교사들을 대상으로 설문조사를 실시하여 인지신경과학이 수업 계획, 특수교육, 차별화된 학습 등 교육 실천에 유용한 전문 지식임을 확인하고, 이를 통해 향후 교사 교육 및 전문성 개발 과정에 신경과학적 소양을 통합할 필요성을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Ken Hoyte",
+    "pdf": "https://dergipark.org.tr/en/download/article-file/6513862",
+    "topic_src": "ai",
+    "title_ko": "도시 초등학교 교사들의 인지신경과학과 교실 실천의 관계에 대한 인식: 파일럿 연구"
+   },
+   {
+    "n": 4,
+    "title": "THE ESSENCE AND SCIENTIFIC-THEORETICAL INTERPRETATION OF THE CONCEPT OF “AI-BASED LANGUAGE DIDACTICS”",
+    "url": "https://doi.org/10.67547/fanistiqbollari.2026.1715",
+    "source": "openalex",
+    "published": "2026-12-09",
+    "keyword": "Connectivism",
+    "topic": "language",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "본 논문은 현대 디지털 교육 환경에서 인공지능을 단순한 도구가 아닌 혁신적인 교수학적 자원으로 규정하고, AI 기반 언어 교육학의 과학적·이론적 토대와 외국어 학습 및 맞춤형 교육에 미치는 영향을 분석합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Azimova Makhfuza Hasanovna",
+    "pdf": "https://fanistiqbollari.uz/storage/article1715.pdf",
+    "topic_rule": "genai_tutor",
+    "topic_src": "ai",
+    "title_ko": "‘AI 기반 언어 교수법’ 개념의 본질과 과학적·이론적 해석"
+   },
+   {
+    "n": 5,
+    "title": "From Cognitive Offloading to Algorithmic Discernment: A Grounded Theory Inquiry into Generative AI's Shifting Impact on University Students' Critical Thinking",
+    "url": "http://dx.doi.org/10.1108/ITSE-05-2026-0199",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "본 연구는 55명의 대학생을 대상으로 한 심층 면접 기반의 근거이론 접근을 통해 생성형 인공지능이 비판적 사고에 미치는 영향을 분석하여, 교육 현장이 무조건적인 금지 대신 체계적인 프롬프트 역량 교육과 과정 중심의 평가로 전환해야 함을 밝힙니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Wenqin Ming, Qian Li",
+    "pdf": "http://dx.doi.org/10.1108/ITSE-05-2026-0199",
+    "topic_rule": "learning_sci",
+    "topic_src": "ai",
+    "title_ko": "인지적 오프로딩에서 알고리즘적 식별력까지: 대학생의 비판적 사고에 미치는 생성형 AI의 영향에 대한 근거이론 연구"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "에이전트"
+    ],
+    "summary": "오픈AI의 챗GPT '워크' 통합은 AI가 단순 대화를 넘어 실무를 직접 수행하는 에이전트 중심의 플랫폼 경제로 전환되는 결정적 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218473",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "Microsoft",
+     "AI 안전·규제"
+    ],
+    "summary": "이번 조치는 오픈 모델의 안전성 통제 한계를 드러내며, 향후 AI 생태계에서 기업별 자체 방어 체계 구축이 필수가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "솔트룩스, 오픈AI(OpenAI)·마이크로소프트(Microsoft)·엔비디아(NVIDIA)·노션(Notion) 주도 글로벌 AI 표준화 협력체 합류",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXJPS25GY2NMWTQtbzFhT2VRUVVYR3VpZk04YmVxRXM5UU1jcXRkbm51UE9xUmxYOXJRZzdweVlNTlp6aW52eENwVVc1bjlxY2dhZGZ1eGJmS1BpZ1pmdVNUMjdGOG1TZ0JiUFVyajY3dHF4eUdTUTNReU83UFlpNklhU24wWFnSAYwBQVVfeXFMTjEtZUNzVkZWVjItb0hMTTIzRHpZeWFpSkZmQ0FNX2FfVF9DNkpGTFhCaS1VdExRd19zelR5R3J1cDYwTDM0dlNESWU5aTBxMjljYkgyMllIZ3VRWlhVNXA0SWNhemNaUEViYjU0eU5kby1sTGc1T1J3cjB3OWlOdmU1c2RBQjEwMUZ5LTY?oc=5",
+    "source": "테크수다",
+    "published": "2026-12-15",
+    "keyword": "오픈AI",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Microsoft",
+     "NVIDIA"
+    ],
+    "summary": "국내 기업 솔트룩스의 글로벌 AI 표준화 협력체 합류는 한국 AI 기술의 국제적 경쟁력 강화와 글로벌 생태계 편입을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218484",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Perplexity",
+     "NVIDIA"
+    ],
+    "summary": "퍼플렉시티의 대규모 투자 유치는 검색 시장의 패러다임이 전통적 키워드 중심에서 AI 대화형 탐색으로 완전히 전환되고 있음을 증명합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218474",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Meta",
+     "에이전트"
+    ],
+    "summary": "이번 영국의 임시 명령은 빅테크의 폐쇄적 생태계 구축을 제어하고 AI 에이전트 시장의 공정 경쟁을 촉진하는 중요한 선례가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude"
+    ],
+    "summary": "앤트로픽의 모델 라우터 도입은 기업들이 비용 효율성과 성능을 동시에 달성하며 AI 도입을 가속화하는 중요한 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "구글, 무료 '제미나이 에이전트' 한국 등 4개국 출시…10억 이용자 앞세워 메타·오픈AI에 도전장",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmtRTzJwRk5tZFY2YnVISnctSHd4YnVieTdNUWI2N1FXZ1pXdl9rU2I3amVhZ0otVWpfb2p5dzV5M0ZBclk4NlVkdFktbjRBdzFhUVJuVHJjMHlQdUx2eUFVM0oyM19paTl4QTk0UHdPVGRYZXBOdVJqRmhfMlBTRtIBhgFBVV95cUxNTkxmc1RybkE1eF9hdlpBVWNHNThsRmMxWk82Q2p1c0Zha1FmN2NCa1dldnFXLWNYdTZJUWlEdlg5bWJfcUplRGtOckJpNDVkSEZyUXl1R01HVzlib2NfTVVDQ2hUU1B5QXBUZUJVQUZqVkNDUXl0MEp1WEUwYkFQMHRweXkyQQ?oc=5",
+    "source": "테크수다",
+    "published": "2026-12-15",
+    "keyword": "오픈AI",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "에이전트",
+     "Meta",
+     "OpenAI"
+    ],
+    "summary": "구글의 막강한 사용자 기반을 무기로 한 무료 에이전트 출시는 향후 AI 서비스 대중화와 주도권 경쟁을 한층 더 격화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218485",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Meta",
+     "저작권·소송"
+    ],
+    "summary": "메타의 대규모 도서 스캔 추진은 AI 학습 데이터 저작권 문제를 심화시키며 향후 빅테크와 콘텐츠 업계 간의 법적 공방을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "edu_ai",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "삼성전자, AI 통신망 활용 로봇 실증…인천선 위험 감지·영암선 정밀 용접",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218446",
+    "source": "AI Times",
+    "published": "2026-12-15",
+    "keyword": "",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "삼성",
+     "로봇·휴머노이드"
+    ],
+    "summary": "삼성전자의 AI 통신망 기반 로봇 실증은 산업 현장의 안전과 생산성을 극대화하며 제조·물류 생태계의 지능형 자동화를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "[AI 활용팁] 메타 뮤즈, 클로드, 챗GPT 단톡방 만들기",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4VVRvYkNTeWhDNjYwV1JMc1VqUlR1ckxaQnNSa1B3Tmo4bXBBWTVHTDdBSVBNRm0xWFUwVnlKRF9BbjJZenU3bWlYMEdmaEE?oc=5",
+    "source": "AI 매터스",
+    "published": "2026-12-15",
+    "keyword": "GPT",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "Meta",
+     "Claude",
+     "ChatGPT"
+    ],
+    "summary": "다양한 AI 모델의 협업과 활용이 대중화되면서, 향후 AI 생태계는 단일 모델의 경쟁을 넘어 플랫폼 간 유기적 결합을 중심으로 재편될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "교육 현장의 AX 전환과 에듀테크 협업 가속화",
+  "threads": [
+   {
+    "title": "에듀테크와 AI 에이전트",
+    "body": "상명대가 에듀테크 기업 유비온과 협력하여 인공지능 기반 교육 혁신을 추진하는 가운데, 오픈AI의 챗GPT '워크' 통합 등 최신 기술 트렌드가 교육 현장의 에듀테크 활용 가능성을 넓히고 있습니다. 이러한 기술 변화는 교사들이 수업에 AI 도구를 적용하고 비용 효율적인 프로젝트를 설계하는 데 도움을 줍니다.",
+    "refs": [
+     "edu-5",
+     "tech-1"
+    ]
+   },
+   {
+    "title": "AI 역량 교육과 윤리",
+    "body": "고등교육 문헌을 분석한 연구에서는 생성형 AI 활용에 따른 학업 진정성 문제를 다루며 체계적인 프롬프트 역량 교육의 필요성을 제안했습니다. 이와 함께 구글의 무료 제미나이 에이전트 출시 등 AI 대중화 흐름 속에서 학교 현장은 무조건적인 금지 대신 비판적 사고를 기르는 교육으로 전환해야 합니다.",
+    "refs": [
+     "paper-5",
+     "tech-7"
+    ]
+   },
+   {
+    "title": "지역 중심 교육혁신",
+    "body": "서울여대가 노원구 대학들과 AX 교수법 및 사회혁신 사례를 공개하고 강릉 지역 작은학교들이 공동교육과정을 논의하는 등 지역 연계 교육혁신이 활발해지고 있습니다. 이는 지역 간 교육격차를 해소하고 맞춤형 수업 자료를 구성하는 데 기여할 수 있습니다.",
+    "refs": [
+     "edu-3",
+     "edu-6",
+     "edu-9"
+    ]
+   }
+  ],
+  "classroom": "교실에서 생성형 AI를 활용할 때 학생들이 비판적 사고를 기를 수 있도록 프롬프트 역량 중심의 활동을 설계해 보면 어떨까요?",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "60933312c5c2"
+ },
+ "enrich": {
+  "hash": "44e8fcc0c15b",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 9,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
