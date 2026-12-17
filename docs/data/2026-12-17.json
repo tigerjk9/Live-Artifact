@@ -1,0 +1,505 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T16:43:49+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "[배주호 칼럼] 모두의 AI가 성공할 곳은 교실과 학교다",
+    "url": "https://www.edupress.kr/news/articleView.html?idxno=30752",
+    "source": "에듀프레스",
+    "published": "2026-12-16",
+    "keyword": "",
+    "topic": "ai_digital",
+    "kind": "opinion",
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "현장 교사들이 교육용 AI를 도입하는 과정에서 겪는 비용과 보안 부담을 해소하기 위해 국산 공공 AI 기반 마련이 필요합니다.",
+    "implication": "교원 인증을 통해 교육용 API를 무상으로 지원받으면 비용 부담 없이 학생들을 위한 맞춤형 학습 도구를 직접 만들 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "\"교육정책 성과, 학교 현장 실행력으로 이어져야\"",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jSklZV05aaGRXNkQ3bXpnTk55X0U2NFEtdmtpVUY0ZmJlOURCejFDWGFZUEJwM2YxWExabzYxU0VHMGJnaFA3eWhtZ1JRY21FZVZrdl95c2pQc0FZd3pv?oc=5",
+    "source": "한국교육신문",
+    "published": "2026-12-16",
+    "keyword": "인공지능교육",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "교육정책의 성공을 위해 정책 성과가 학교 현장의 실제 실행력으로 이어져야 한다는 의견이 제기되었습니다.",
+    "implication": "교사들은 정책의 취지를 우리 반 학생들의 수준에 맞게 재해석하여 실제 수업에 유연하게 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "자유전공부터 AI 교수법까지…노원 4개 대학이 꺼낸 '교육혁신 해법'",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QNVFsbjVSaFdWOHNyWWctemNleG45c2VYU2xjSjY1YkV6WDc2THcyRDFQTkxHYWZlZ0dkVVlpTVN2c2w0OXpBOHVrQjgtaXk1elZvYjl6TE4zOGtJNVlxWHBfeUFZQjVqdWfSAW9BVV95cUxQWjZtOUMwVl9KcUNvOGM0MG5wZW5lMjdURGdaemQ5YU16V0FjWWNQSXdIQk52QXNaMVV0VEpEdUJPQnM5UFQ1WkY2VGpTVUhtTWMxUmpzMXo0dzA2akpUQ1k4VTVtQXNWdlJwRGRtaE0?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-16",
+    "keyword": "교육혁신",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "노원구 4개 대학이 자유전공과 AI 교수법 도입 등 구체적인 교육혁신 방안을 발표했습니다.",
+    "implication": "대학의 AI 교수법 사례를 참고하여 학교 현장에서 AI 기반 맞춤형 학습을 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "ai_digital",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "교육부, 교육현장 AI 윤리 기준 손본다⋯개인정보·권리보호·투명성 등 9개 원칙 제시",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVVTBKZ1M2T0I2LS0yN3gzOUN1TnJwWXRWaTdmWEpSUmMxQUJ5NTQ4WWFMX0NOT0lqdWlaYkFQZ2d5Z1JHMHNKV3dLZUc5YzFSTWZ3Sl9yZTRHbWJOV0ZPRA?oc=5",
+    "source": "메트로신문",
+    "published": "2026-12-16",
+    "keyword": "교육현장",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "교육부",
+     "AI 안전·규제"
+    ],
+    "summary": "교육부가 개인정보 보호와 투명성 등을 담은 새로운 AI 윤리 기준 9대 원칙을 마련합니다.",
+    "implication": "교사는 수업 중 학생들에게 AI 활용 시 개인정보 보호와 윤리적 책임의 중요성을 지도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "천안 고3 900명 청년정책 특강…충남교육청 연말 교육 현장 잇따라",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OWnY4aGhzamRKemdVSW5oVXZUSkFIdE9ZZWF3U3ZsZEI3YjA5OUpxTmptd3F2UU1RXzFkREZxS0M4dHM5aG1jV1BMbTFadk4taG45WnJGVDctRDBrQ0NPdHdBa1o?oc=5",
+    "source": "천안아산신문",
+    "published": "2026-12-16",
+    "keyword": "교육현장",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "충남교육청"
+    ],
+    "summary": "충남교육청이 천안 지역 고등학교 3학년 학생 900명을 대상으로 청년정책 특강을 진행했습니다.",
+    "implication": "고3 학생들의 사회 진출을 앞두고 실생활에 필요한 청년정책을 교실 수업에서 직접 연계하여 지도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "경기도교육청, 학교 현장 중심으로 행정체계 새판 짠다",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85UjdqYXJHWGR4TjlVMG1CSmROYU1zdTZXcHI4VmZrcW9EY3JNUVdyM2U4WUQ4cDBJN3JHWU94RU5EMWVqcXBETFFWbjNaTVN6X2dqcm0tUEROd3ktMVV5dTlUbUdjRmRTS3VKb3p0akPSAXRBVV95cUxNdHRaVUlQdjFJaklyeDY1elMxZnlKSy1RUDI1SDIzMktMUzl4cGlGcVRZal9OUnRkM19JNnkzQ0pEd2hTSVoxcC0wcFJUYXJiZko2dUFaQldobDNqUmZuSC1IOV9pNTlBMkhXUDgxcjJybFczRg?oc=5",
+    "source": "포인트데일리",
+    "published": "2026-12-16",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청이 학교 현장 중심으로 행정체계를 전면 개편할 예정입니다.",
+    "implication": "행정 부담이 줄어들어 교사가 수업과 생활지도에 더 집중할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "[교육타파] 교육부, 4년 만에 AI 윤리원칙 손질… \"학생 표정·시선으로 태도 단정 못 해\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yRjNqNzNQZkJhYXA2VDZJOEJacW1QaG1jeE44cFFGdTFHZG1LVXd1UHFSY0lTNHpqQi1WOG9NRXlLMm8zSU5yMGpVQkRaUEl5S0ZSc3BPYmI2eTc2RlU4Qw?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-12-16",
+    "keyword": "에듀테크",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "교육부",
+     "AI 안전·규제"
+    ],
+    "summary": "교육부가 AI 윤리원칙을 개정하여 학생의 표정과 시선만으로 수업 태도를 단정할 수 없도록 했습니다.",
+    "implication": "AI 감정 인식 결과에만 의존하지 않고 학생의 다양한 학습 참여 과정을 입체적으로 관찰할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "강원특별자치도교육청, AI 시대 ‘강한 학력’ 교육정책 구체화",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kYm9rVXBEZEs3cnFGY3FLQ3duZjJWOXFvdl83WmtVV1VDcGRoMHVoQ2xReFVqMDBJZ0czdHJhYzU1eDNxQnJtZW5wejBRM1hhR2VhYjJEeEdEMmF6UzNDM3d2Q25zNGJEdGpxUDJ5aUU?oc=5",
+    "source": "신아일보",
+    "published": "2026-12-17",
+    "keyword": "AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "강원교육청",
+     "개인화 학습"
+    ],
+    "summary": "강원특별자치도교육청이 AI 시대에 대응하기 위한 '강한 학력' 교육정책의 구체화 방안을 발표했습니다.",
+    "implication": "인공지능 도구를 활용한 맞춤형 학습을 설계하여 학생들의 기초 학력과 미래 역량을 동시에 높일 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "김포시 건축행정 실무교육 현장 사례 중심 전환…5개 분야 5명 강사 직접 나서",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40eUMtQzlQaDBmdXhEMkRiZkNFdnRpVkNlZm9lZmVNMEtEUFV3alNjX1g1d19PQm9SRThlSVlldnZKWkxQZmtlemxlS2NkbEhQUTdSQ0NiczYxaHVPM0NHVWN6OGlKNm5GWEsyNg?oc=5",
+    "source": "한국사회복지저널",
+    "published": "2026-12-16",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "김포시는 건축행정 실무교육을 5개 분야의 현장 사례 중심으로 전환하여 진행합니다.",
+    "implication": "이론 중심에서 벗어나 실제 현장 사례를 활용해 생생한 실무 중심 수업을 구성할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "학생들이 직접 만든 교육정책 26건…교육부 반응은?",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETzl0VEpnQ3pHck4wR1BIOExlY2hMWl9RVldlMzZGQ3cyQjZENGhDTEFnM0lNMnVOZF9lZlc4R3Z3N2NqeTBxNVlsZGpseUFtQ0ZfX3ljdi1rQXM?oc=5",
+    "source": "더에듀",
+    "published": "2026-12-17",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "교육부"
+    ],
+    "summary": "학생들이 직접 제안한 26건의 교육정책에 대해 교육부가 어떤 반응을 보일지 주목된다.",
+    "implication": "학생들의 정책 제안 과정을 프로젝트 수업에 연계하여 민주주의와 사회 참여를 지도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Virtual Tutors and AI-Powered Instructional Tools in K-12 Settings",
+    "url": "http://doi.org/10.4018/979-8-3373-2637-5",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "K-12 AI",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "AI 튜터",
+     "개인화 학습"
+    ],
+    "summary": "이 논문은 초중등 교육에서 가상 튜터와 인공지능 기반 도구가 개인화된 학습과 교사의 업무 경감을 통해 교육 효과를 향상시키는 혁신적 역할을 다룹니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Stamatios Papadakis, Editor",
+    "pdf": "http://doi.org/10.4018/979-8-3373-2637-5",
+    "topic_src": "ai",
+    "title_ko": "K-12 환경에서의 가상 튜터와 인공지능 기반 교수 도구"
+   },
+   {
+    "n": 2,
+    "title": "Unpacking the Chain from Interaction to Intention: The Serial Mediation of AI Learning Interest and Trust in Linking Teacher-Student Interaction to Willingness to Communicate with AI",
+    "url": "http://dx.doi.org/10.1111/ejed.70921",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "AI education",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 사회인지이론과 기술수용모델을 바탕으로 대학생 443명을 설문 조사하여, 교사-학생 상호작용이 AI 학습 흥미와 신뢰의 순차적 매개 과정을 통해 AI와의 의사소통 의도에 긍정적 영향을 미친다는 것을 밝혀내어 향후 교육 현장의 효과적인 AI 학습 설계 방향을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Min Zhang, Songlin Yang",
+    "pdf": "http://dx.doi.org/10.1111/ejed.70921",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "상호작용에서 의도로의 연쇄 풀이: 교사-학생 상호작용과 AI 소통 의지를 잇는 AI 학습 흥미와 신뢰의 순차 매개"
+   },
+   {
+    "n": 3,
+    "title": "A Pedagogical Framework for K-12 AI Literacy: Development, Validation, and Applications in Teacher Education. Springer Texts in Education",
+    "url": "https://doi.org/10.1007/978-3-032-23570-1",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "K-12 AI",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [
+     "AI 리터러시"
+    ],
+    "summary": "이 책은 K-12 학생들의 필수 AI 소양 함양을 위해 교사의 교육 역량 강화를 연결하는 교수학적 프레임워크와 교육과정 설계 원리를 제시하여 교사 교육의 효과를 극대화합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Irina Lyublinskaya, Xiaoxue Du",
+    "pdf": "https://doi.org/10.1007/978-3-032-23570-1",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "K-12 AI 리터러시를 위한 교수학적 프레임워크: 교사 교육에서의 개발, 검증 및 적용"
+   },
+   {
+    "n": 4,
+    "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+    "url": "http://arxiv.org/abs/2612.22620v1",
+    "source": "",
+    "published": "2026-12-14",
+    "keyword": "K-12 education",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [],
+    "summary": "상용 생성형 인공지능의 안내식 학습 모드는 과제 수행에는 도움을 주지만 독립적인 학업 성취도에는 부정적 영향을 미침을 실증적으로 밝혀, 향후 인공지능 교육 도구 설계 시 자기주도적 학습 지원 방안의 개선이 필요함을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Wenhan Lyu', 'Tingting' 외 2명",
+    "pdf": "http://arxiv.org/pdf/2612.22620v1",
+    "topic_rule": "genai_tutor",
+    "topic_src": "ai",
+    "title_ko": "AI 학습 모드는 학업 성취도를 향상시키는가? AI 교육에서의 실증 연구"
+   },
+   {
+    "n": 5,
+    "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
+    "url": "http://arxiv.org/abs/2612.20965v1",
+    "source": "",
+    "published": "2026-12-13",
+    "keyword": "K-12 education",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [
+     "벤치마크"
+    ],
+    "summary": "본 연구는 로컬 미세조정한 소형 언어모델이 프로그래밍 교육의 정형 명세서 작성 능력을 향상시키며, 학습자로부터 높은 긍정적 평가를 받는다는 것을 입증합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Kovan Mzwri', 'Márta Turcsányi-Szabo' 외 1명",
+    "pdf": "http://arxiv.org/pdf/2612.20965v1",
+    "topic_rule": "assessment",
+    "topic_src": "ai",
+    "title_ko": "로컬 미세조정 소형 언어모델을 활용한 교육과정 연계 정형 프로그램 명세: 벤치마크 평가와 학생 인식"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "앤트로픽, 뒤늦게 '클로드로 로그인' 출시...외부 서비스 계정 연동",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218548",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude"
+    ],
+    "summary": "앤트로픽의 '클로드로 로그인' 출시는 챗봇을 넘어 범용 AI 플랫폼으로 생태계를 확장하고 사용자 데이터를 선점하려는 전략적 행보입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "Claude",
+     "생성형 AI"
+    ],
+    "summary": "구글의 '제미나이 티타늄' 출시는 생성형 AI가 보안 분야의 게임체인저로 부상하며 글로벌 기술 패권 경쟁을 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "구글, AI 활용 실태 공개...\"과학자 주 8시간 절약·대화 90%는 업무와 무관\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218524",
+    "source": "AI Times",
+    "published": "2026-12-16",
+    "keyword": "",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "Google"
+    ],
+    "summary": "구글의 이번 발표는 AI가 과학 연구 등 고부가가치 업무에서 실질적인 시간 절감 효과를 입증하는 동시에, 일상적 활용에서는 여전히 비업무적 사용 비율이 높아 향후 실무 중심의 생산성 도구로의 명확한 진화가 필요함을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "[AI리더의 서가]  AI 시대에 개발자가 알아야 할 인프라 구성 배포 with 클로드 코드",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218282",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "코딩 AI"
+    ],
+    "summary": "AI 시대에는 클로드 코드 같은 도구의 등장으로 개발 영역이 인프라와 배포 자동화까지 확장되며 개발자의 역할이 크게 재편될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "오픈AI, 내년 봄 상장 추진...은행들은 추가 대출에 난색",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218539",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "생성형 AI"
+    ],
+    "summary": "오픈AI의 내년 상장 추진과 자금 조달 난항은 막대한 인프라 투자가 필수적인 생성형 AI 산업이 수익성 증명이라는 중대한 전환점에 직면했음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "[AI 활용팁] 구글 애널리틱스에서 챗GPT, 클로드 유입 확인하는 법",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90dktUSzlYUmhJa1BkOV9rdnR1cGhXY3pCVlRRdGRJYW41Z01rSWVZVnVnaU1sNFI5cmJpRTMtOTA4cDRyUUsyeFFuTkJUTEU?oc=5",
+    "source": "AI 매터스",
+    "published": "2026-12-17",
+    "keyword": "GPT",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "Google",
+     "ChatGPT",
+     "Claude",
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI 플랫폼이 새로운 트래픽 유입 채널로 부상함에 따라, 향후 마케팅 분석과 디지털 생태계에서 AI 플랫폼을 겨냥한 최적화 전략이 필수가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "앤트로픽, 미공개 '페이블 넥스트' 포착...\"오퍼스 넥스트보다 뛰어나\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218545",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Anthropic"
+    ],
+    "summary": "앤트로픽의 차세대 모델 연이은 포착은 초거대 AI 시장의 성능 경쟁을 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "오픈AI, 2027년 AI 에이전트 전략은 '단순화'…챗GPT 하나로 일상 업무까지",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CNzE5NXl4MFZnRDF3Zlp5ZS1XRkZ4TURuRVNnSFNZTkt0Z3FsYUpqdHgtcTVFVC0zVmFTa3hfamgtQXZEX3ZYNlU5Z1FwZC1pdGV3ZDI1b01lbTFnakE5RUNBc1dfZjlMNzVZdnhGR1BQaFU?oc=5",
+    "source": "디지털투데이",
+    "published": "2026-12-17",
+    "keyword": "GPT",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "에이전트",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI의 에이전트 전략 단순화는 파편화된 AI 서비스들을 하나의 챗GPT로 통합하여 대중의 일상 업무를 잠식하는 거대 플랫폼 중심의 생태계 재편을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "챗GPT로 쌓인 친숙함과 편의…'닷생본부'로 닷츠 띄운 오픈AI",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VN0x2ZkM0U2puSjFjbVlnM2I2S1pHRTFqWHlhU056VGpLWWdITkpNbTJlSGliMVhTY1MxR3lYYVZOZkFUNmFNSzNvd0xabGIweDRQalNodDIwU1nSAWBBVV95cUxQcFF0dTJWT3RxdlZwamlDQkVmRTZyNmlGOEFIZ0oxVE40eXlsVDFoV3VzSlJndVJna0ZucWFjNGVQcTVibG1sVm5vc1FGNVVJS0xrZDdJeWpuQld0YUFZR2Q?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-16",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 서비스 다각화는 사용자 접점을 넓혀 AI 생태계 주도권을 더욱 공고히 할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "오픈AI, 올해 못 지킨 결심은 성수동에서 반품하세요…국내 첫 챗GPT 팝업 '닷생본부' 연다",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbndGS3ZiakdQa2Nma3JUVU1mQ2YwamxIYnEtWFR4MEdyOXhxMUs5ZXdRckJCdHZfdHhwdnA4SEpLRk9wYzBUdTVrNmo4UUxCQnRPOTVHZnpPd1BxZzFqbVZPMjd0YlVQcC0xZVdSQlV6OFBRU09vb1NJRDdfWkhlRzlyT3Q0aGc30gGOAUFVX3lxTE8zUXNUTUtuVHk1My1VdXUxUzBhS1dVNTE1UkJBcko1ME0yeHhXN0hBUVNTU2tTU3EzUWtMRmhhXzVSMzJXTGVsc2pBTFpqMjMtb21WMGpJNXhJUUxycjF2aUk3dEFDd3NYTkVCbER6c3F1QWh1MTJGU3AzSlhKX2lGOFpwaE5WQlJWSUlIcEE?oc=5",
+    "source": "테크수다",
+    "published": "2026-12-16",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI의 국내 첫 팝업스토어 오픈은 일반 대중과의 접점을 넓혀 한국 시장 내 AI 대중화와 브랜드 충성도를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "교육부의 AI 윤리 개정과 기술 발전이 맞물린 교실 속 AI 활용",
+  "threads": [
+   {
+    "title": "AI 윤리와 수업 적용",
+    "body": "교육부가 AI 윤리 원칙을 개정하여 학생의 표정이나 시선으로 태도를 단정하지 못하게 한 것과 같이, 교사들은 인공지능 도구를 수업에 도입할 때 학생의 개인정보와 윤리적 기준을 함께 고려해야 합니다. 특히 연구 논문에서 지적하듯 안내식 학습 모드가 독립적인 학업 성취도에 미치는 영향을 파악하여 자기주도적 학습을 지원하는 방향으로 AI를 설계해야 합니다.",
+    "refs": [
+     "edu-4",
+     "edu-7",
+     "paper-4"
+    ]
+   },
+   {
+    "title": "공공 AI와 에이전트 전환",
+    "body": "현장 교사들이 교육용 AI를 도입할 때 겪는 비용 부담을 줄이기 위해 국산 공공 AI 기반 마련과 교원 인증을 통한 무상 API 지원이 논의되고 있습니다. 이와 함께 오픈AI의 챗GPT 통합 에이전트 전략처럼 일상과 교육 현장에서 AI 플랫폼의 접근성과 편의성이 점차 확대되는 추세입니다.",
+    "refs": [
+     "edu-1",
+     "tech-8"
+    ]
+   }
+  ],
+  "classroom": "내일 수업에서 AI 도구를 활용할 때, 학생들의 자율적인 학습 과정을 방해하지 않고 보조 수단으로 안전하게 사용하고 있는지 점검해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "29171e102b7f"
+ },
+ "enrich": {
+  "hash": "28c8b0f405c2",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 10,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
