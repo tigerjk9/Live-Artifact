@@ -1,0 +1,502 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T16:09:28+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "온라인으로 배우고 현장에서 익히는 IB 탐구수업 설계 교원 연수",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03WW1IajlKQTZpU0NhYmJZS3JReEx2S2Z2akVwQklvOXo1aEtJMzVwLXFFLU5HT0lIXzM0cGdiOGdfRF8xcVNzOUt2UEY?oc=5",
+    "source": "시사일보",
+    "published": "2026-12-18",
+    "keyword": "AI디지털도구",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "IB",
+     "교사 연수"
+    ],
+    "summary": "시사일보는 온라인 학습과 현장 실습을 결합한 IB 탐구수업 설계 교원 연수를 보도했습니다.",
+    "implication": "교사들은 온오프라인 연수를 통해 습득한 IB 탐구수업 설계 방안을 실제 교실 수업에 바로 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "부산교육청, 체육·독서·수업혁신 한자리에…미래교육의 장 펼친다",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoTEMzd2JHNlA2a042Zlk1MkdpNm9YNGw4c2FZZ2tBdDgzQVhreUw2VWZRMDljTGFhaGNfWkFnczZsemlzLVJNSzRMSnlHRnJsendWbExGdDlFNXdHcDFDbFJqSUF4clNEcVhBUTVSVnJLZw?oc=5",
+    "source": "인더스트리뉴스",
+    "published": "2026-12-17",
+    "keyword": "교육혁신",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "부산시교육청"
+    ],
+    "summary": "부산교육청이 체육, 독서, 수업혁신을 아우르는 미래교육 한마당 행사를 개최합니다.",
+    "implication": "체육 활동과 독서를 융합한 수업 프로그램을 교과 과정에 바로 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "학생 수만으로 학교 통폐합 판단해선 안 돼…교육감협의회, 지역소멸 대응 교육혁신 논의",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoYmM5WjltbXRaRWFCU1ZPdWZlaWl5TVU5REdCTFJIWHI5VzhlQ0k4UThiM2czUU5ab0VRTDFibnZlS1RpdXlPQ25URHNKRHBXVTIwNDU0Z2N2UzMxbDVv?oc=5",
+    "source": "자치의정브리핑",
+    "published": "2026-12-17",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "교육감협의회는 학생 수만으로 학교 통폐합을 결정하는 것에 우려를 표하며 지역소멸 대응 방안을 논의했습니다.",
+    "implication": "학생 수 감소에 따른 학교 통폐합 논의 속에서도 학교의 교육적 가치와 지역 커뮤니티의 역할을 되새기는 계기로 삼을 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "경기도교육청, 인구 위기 해법 교육 현장에서 찾는다",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrSzlqWXBIUVJrZTdtbTBGUEpQcjZXYUg0dDQtdkowdmNkZ3hTbnUyMnBMT2pxZlVjTFp3N05GMUpYR09fUHc5MjFXRGxLYXZsM2owbFJ2STN6NnRydXUtZ21UOG0yVmMxekVlNVRIZl_SAXRBVV95cUxOZUYwZ0dxWktQVXZFaC1IbW1YYlVTQWVuRWFtRnJ4dFZ3TGpZRDZGbldrcWRORUV3OHZrMVJhQ2Y1U19XSGtfV3M5bXV0MnB3T1NCZWppemtYcVlnM1FfY2NPbGRmdi1FVERwTmFfeEdmR2J1SA?oc=5",
+    "source": "포인트데일리",
+    "published": "2026-12-17",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청이 저출생 등 인구 위기의 해법을 교육 현장에서 찾기 위한 정책을 추진합니다.",
+    "implication": "교사들은 인구 위기 대응과 관련된 융합 수업이나 지역 연계 프로젝트를 수업에 바로 도입할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "인구전략위, 경기도교육청과 인구구조 변화 공동 대응 나선다..교육현장과 협력 공식화는 처음",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9helNmMnJHLVNZa1pYSFBjOEx5UHRwUU1XTlRzQTlDak5QMzFVeEtfWVBGMHhhbEhPQTBWa29sY1BobkhDNXhLVWhENlI2djBo?oc=5",
+    "source": "문화일보",
+    "published": "2026-12-17",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "인구전략위와 경기도교육청이 인구구조 변화에 공동 대응하기 위해 교육현장 협력을 공식화했습니다.",
+    "implication": "학급 인원 감소 등 인구구조 변화와 관련된 통계를 활용해 사회 변화를 탐구하는 프로젝트 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "인천 '읽걷쓰AI' 일본으로...오사카부교육청과 교육정책·학생 교류 확대",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uMkphQzVwZmNEVXRZSTNFSGdYcy1oQlZ6RVdISDBFcWhpeDVFMlNwYzRsSm56YUVhS1pvWlFhdWdoX3NoV1JmUnF5aGd1YWg3Q0tOVUFyRGszMDVXV1ZkckpicmdBMHh5?oc=5",
+    "source": "경인매일",
+    "published": "2026-12-18",
+    "keyword": "인공지능교육",
+    "topic": "global",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "다문화"
+    ],
+    "summary": "인천시교육청의 '읽걷쓰AI' 정책이 일본 오사카부교육청으로 확산되며 교류가 확대됩니다.",
+    "implication": "AI를 활용한 독서·걷기 연계 수업 모델을 통해 학생들의 다문화 및 국제 교류 활동을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "교육정책자문위, 이주배경학생 '한걸음 성장교실' 논의",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DeDdqck11VjhuTnlNbWZIanZJSjNlcDhCc1o5UjM5bEs2aGw2TmROZGJLamVPaVJ0UTFQZlVWb3UtYW0wbzNEVzdWb0lpUjNIX2tSczc3X2w0WHVPaFpYamI4TlgyUWszV3c?oc=5",
+    "source": "옥천신문",
+    "published": "2026-12-18",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "다문화"
+    ],
+    "summary": "교육정책자문위가 이주배경학생을 위한 '한걸음 성장교실' 운영 방안을 논의했습니다.",
+    "implication": "한국어와 기초학력이 부족한 이주배경학생을 위한 맞춤형 보충 지도 프로그램을 수업에 활용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "전국 중·고생 대표 37명, 교육정책 26건 제안",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NV3R2NU5wR2R4ZWItTGFRazkwTi1HbzVKd2RHSjVTX2hVVHN5ZjlIcExhVWtvc3l3ejBCNl9QZjdSQS1fazlNc2NXRnl6Tzd0TDBMNW5Fb0lJbThYWGZraGxiS29BWWNR?oc=5",
+    "source": "DWBNEWS",
+    "published": "2026-12-17",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "교육부"
+    ],
+    "summary": "전국 중·고생 대표 37명이 교육부 장관에게 교육정책 26건을 제안했습니다.",
+    "implication": "학생들의 실제 정책 제안 사례를 민주시민 교육이나 사회과 토론 수업의 주제로 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "강원교육청, 주요업무 평가회…2027년 교육정책 설계 착수",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZRUFkaFllVjJOeHJGdXF6WEx1SnBqX3pSTDBjemItYzB3TXdoNjdWX1dUTVJ4dGFPMkkySGdNNWgzTXUzd2lKNkpoYXo4MENvZTktenhrV2NjSGNFbC1OYzRaQUhOeUtDNndR?oc=5",
+    "source": "프레시안",
+    "published": "2026-12-17",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "강원교육청"
+    ],
+    "summary": "강원교육청이 주요업무 평가회를 개최하고 2027년 교육정책 설계에 착수했습니다.",
+    "implication": "다가올 교육 정책 변화를 미리 살피고, 우리 반의 수업 방향을 선제적으로 고민해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "다자녀 교육비 경감·학령인구 감소 대응책 모색…인구·지역교육정책 간 연계 강화",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZzNPd2xKbVhDSDROc1g3Q0hzUnhvU3U1dDB2d2RtRG83OWR2TWF6RUJNaGNnRnZ6SjhOZERCUXVKcnlBb3ZsMlVFMTc0T09leUlJRDV3?oc=5",
+    "source": "헤럴드경제",
+    "published": "2026-12-17",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "정부는 다자녀 교육비 경감과 학령인구 감소에 대응하기 위해 인구 정책과 지역 교육정책의 연계를 강화합니다.",
+    "implication": "학령인구 감소에 따른 소규모 학급의 특성을 살려 학생 맞춤형 개별화 수업을 더욱 활발히 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "AI Applications in Preschool and Primary Education: Teaching with Artificial Intelligence. Advances in Artificial Intelligence in Education. Volume 5",
+    "url": "https://doi.org/10.1007/978-3-032-17190-0",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "educational AI",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "이 책은 유아 및 초등 교육에서 인공지능의 실제 활용 사례와 교육적 함의를 탐구하여 맞춤형 학습을 혁신하고 미래 교육 환경을 형성하는 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Stamatios Papadakis, Editor",
+    "pdf": "https://doi.org/10.1007/978-3-032-17190-0",
+    "topic_src": "ai",
+    "title_ko": "유아 및 초등 교육에서의 AI 응용: 인공지능을 활용한 교수법"
+   },
+   {
+    "n": 2,
+    "title": "Teori Pendidikan Kontemporer: Paradigma, Relevansi, Dan Tantangan Implementasi",
+    "url": "https://journal.al-afif.org/index.php/al-ilmiya/article/view/2038",
+    "source": "openalex",
+    "published": "2026-12-15",
+    "keyword": "Connectivism",
+    "topic": "learning_sci",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 문헌연구와 질적 분석을 통해 현대 교육 이론의 패러다임과 디지털 사회적 relevansi를 고찰하며, 다양한 학습 이론을 상호보완적으로 결합한 비판적-절충적 접근법을 제시함으로써 효과적인 교육 실천과 정책 수립에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Samsiyah Nuril Hidayah, Ahsan Hakim",
+    "pdf": "https://journal.al-afif.org/index.php/al-ilmiya/article/download/2038/1872",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "현대 교육 이론: 패러다임, 관련성, 그리고 구현의 과제"
+   },
+   {
+    "n": 3,
+    "title": "A Five-Lesson Locally Deployed Generative Artificial Intelligence Module for Low-Resource High School Digital Media Education: A Single-Group Pilot Study in a Mixed-Enrollment School",
+    "url": "https://doi.org/10.25082/amler.2026.02.009",
+    "source": "openalex",
+    "published": "2026-12-16",
+    "keyword": "Connectivism",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [
+     "오픈소스"
+    ],
+    "summary": "저자원 환경의 고등학교를 위해 오픈소스 기반으로 로컬 구축된 5차시 생성형 인공지능 교육 모듈이 학생들의 인공지능 소양과 윤리 인식을 효과적으로 향상시킴을 입증합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Xia Yang",
+    "pdf": "https://www.syncsci.com/journal/AMLER/article/download/AMLER.2026.02.009/1232",
+    "topic_rule": "genai_tutor",
+    "topic_src": "ai",
+    "title_ko": "저자원 고등학교를 위한 5차시 생성형 AI 모듈 파일럿 연구"
+   },
+   {
+    "n": 4,
+    "title": "LA DISRUPCIÓN DE LA INTELIGENCIA ARTIFICIAL EN LA EDUCACIÓN SUPERIOR: CÓMO ESTÁ CAMBIANDO NUESTRA FORMA DE ENSEÑAR Y APRENDER",
+    "url": "https://doi.org/10.5377/umh-s.v7i1.24167",
+    "source": "openalex",
+    "published": "2026-12-14",
+    "keyword": "Connectivism",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [],
+    "summary": "생성형 인공지능이 고등교육에 미치는 영향을 문헌 분석을 통해 고찰한 이 논문은, 교수자의 역할 변화와 비판적 사고의 중요성을 강조하며 암기 중심 교육을 복잡한 역량 평가 중심의 인지 과정 모델로 전환할 것을 제안합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Andrea Nohemí Domínguez Fú, Miguel Enrique Elvir Núñez",
+    "pdf": "https://www.camjol.info/index.php/UMH-S/article/download/24167/29999",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "고등교육에서의 AI 파괴적 혁신: 교수·학습의 방식 변화"
+   },
+   {
+    "n": 5,
+    "title": "Exploring factors hindering the inclusion of learners with disabilities in ECD schools in Matobo rural district, Zimbabwe",
+    "url": "https://doi.org/10.21083/ajote.v15i3.8560",
+    "source": "openalex",
+    "published": "2026-12-16",
+    "keyword": "edtech",
+    "topic": "inclusion_sel",
+    "kind": null,
+    "entities": [
+     "교사 연수"
+    ],
+    "summary": "이 연구는 짐바브웨 농촌 지역의 유아 교육 기관에서 장애 아동의 통합을 저해하는 요인을 질적 연구 방법으로 분석하여, 포용적 교육 환경 조성을 위한 교사 연수와 자원 재분배의 필요성을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Silindile Mnkandla, Starlin Musingarabwi",
+    "pdf": "https://journal.lib.uoguelph.ca/index.php/ajote/article/download/8560/8161",
+    "topic_src": "ai",
+    "title_ko": "짐바브웨 농촌 지역 유아교육 내 장애 아동 통합 저해 요인 탐색"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+    "source": "AI Times",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "이번 클로드의 음성 입력 기능 도입은 단순한 텍스트 변환을 넘어 AI가 OS 전반의 범용 인터페이스로 진화하는 분수령이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+    "source": "AI Times",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [],
+    "summary": "표면적 실업률과 달리 실제 노동시장은 AI로 인한 직무 재편과 스킬 미스매치가 심화되고 있어, 향후 AI 생태계는 기술 개발뿐만 아니라 대규모 재교육과 인력 구조 변화에 선제적으로 대응해야 할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "GPT-6.3 아스트라, 손가락 움직임 영상으로 스마트폰 비밀번호 추정",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218573",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT"
+    ],
+    "summary": "영상 기반 비밀번호 추정 기술의 고도화는 생체인증 및 카메라 접근 권한 등 전반적인 모바일 보안 패러다임의 시급한 전환을 요구할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "\"공격자는 AI 무기·방어자는 재래식...제2  LG엔솔 사태 막아야\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218560",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "LG"
+    ],
+    "summary": "AI 기반 공격이 고도화되는 상황에서 산업계는 이에 대응할 선제적 AI 보안 체계 구축과 강력한 제도적 방안을 시급히 마련해야 합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "초지능 개발 경쟁 법정으로…美 4개 주, 오픈AI·앤트로픽·구글·메타 등 상대 소송",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jWXpMX1k4Y0Z1Y05FZzIxZlMxc2ZIaWRZZlRGYmNLeFZhcXcyUVNKdUt0REwzZkg3SU5KUk5RR3BKZmQ5Y2xKbUQ0MVFFdDJiendReVJ4eW50UU85NWRncDAtcktVOHc?oc=5",
+    "source": "인공지능신문",
+    "published": "2026-12-17",
+    "keyword": "오픈AI",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Anthropic",
+     "Google",
+     "Meta",
+     "저작권·소송"
+    ],
+    "summary": "초지능 개발 경쟁을 둘러싼 이번 소송은 향후 AI 기업들의 자율적 연구 속도를 조절하고 강력한 규제 법제화를 촉발하는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PWDRjOXo5VHNURXQtT3lrMFVtUEc1MzFvbV9CQldLOTlCdGJjNFJoZ0VNQ2d6TDNra1JEOGZZRlBadnE2b1gxNVFPalZJSDVNQ3JlSHNFUl9BeGU2V1lyYi1ET25qQ1hkcXdKVmxsVdIBc0FVX3lxTFB6QnNLaWJrOUZRXzZ2cEljTG5zQmt1VmQ5aWpQUUZGR09qdFllaHB5UTZuTnBDUzhjQnd2UHh1ejlDZnpjcGZqZEJmQUtKRzVvTnczM2dvZF95LS1MSXV1Y1M1Y0NuWnFsbk1oZHJoRTNMRUU?oc=5",
+    "source": "대전일보",
+    "published": "2026-12-17",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "Claude",
+     "생성형 AI"
+    ],
+    "summary": "구글의 '제미나이 티타늄' 출시는 고도화된 보안성을 바탕으로 기업용 AI 시장에서 생성형 AI의 주도권을 확보하는 결정적 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "“챗GPT·제미나이·클로드 보다 모두의 AI가 좋은 이유”…17년 만에 돌아온 ‘옴니아2’의 추억",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EZXc0bUxQZVdiRmlnanIyLXQxVWlpaVBQM3hGWl8xM0huRDc0M05ER0RkWi1kNFZkTzlGMTQ0ak5VWE1sM3R2Qmc3U3RIWElCaXV4VXBJcnk1czBJZ0E?oc=5",
+    "source": "주간경향",
+    "published": "2026-12-17",
+    "keyword": "GPT",
+    "topic": "edu_ai",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "Gemini",
+     "Claude",
+     "오픈소스"
+    ],
+    "summary": "국내 오픈소스 기반의 '모두의 AI' 등장은 특정 빅테크에 대한 종속성을 낮추고, 한국형 특화 서비스 생태계를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "[2027 전망]⑥ 네이버·카카오, ‘AI 첫 성적표’ 받는다 …“오픈AI·구글 등 AI 강자와 ‘진검승부’”",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3eGtlWUFmWXNwb3gxUnFiOHNSUnVkbHBrLVU3Sjl2WlFlSllzUUJLZnlvc1JEUENZeVlYVWVpYl9MX2VkOTBSN1NURUVKZlg4cGlSeG1tTUo5Y19BNURtcHkxaWs1QVd4?oc=5",
+    "source": "CEO스코어데일리",
+    "published": "2026-12-17",
+    "keyword": "오픈AI",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "네이버",
+     "카카오",
+     "OpenAI",
+     "Google"
+    ],
+    "summary": "네이버와 카카오의 2027년 성적표는 거대 글로벌 AI 기업들과의 경쟁 속에서 토종 AI 생태계의 생존 가능성을 가늠할 중요한 분수령이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "[AI스토리] IPO 앞둔 오픈AI, 챗GPT·코덱스 한도 통합에 역풍…항의글 3300건 넘어",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FUlIxcURkeFFxWFlmN0hyQ2Q4bXlfVVF5MFptd3ppTnlKNkhRLUJEV24zWFM4TV9Hb0QweW9ZclZSVDUzOUJya2NDU1ZxWkZCc1RidERIVnFMQ2dHZ1RVTm9FM2lHdVdWRG5GSkFiLWxPclVuQXhv?oc=5",
+    "source": "이코노미트리뷴",
+    "published": "2026-12-18",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI의 서비스 한도 통합 논란은 수익화 압박 속에서 개발자 및 사용자 경험 저하가 기업 신뢰도와 생태계 확장성에 치명적인 역풍이 될 수 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "현대차그룹, 현대오토에버 수장에 SDS 출신 AI 전문가 신계영 부사장 영입",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218559",
+    "source": "AI Times",
+    "published": "2026-12-17",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [],
+    "summary": "이번 인사는 현대차그룹이 IT 인프라를 넘어 AI 중심의 소프트웨어 생태계를 전사적으로 가속화하겠다는 강력한 의지를 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "인구 구조 변화와 AI 기술 확산에 대응하는 교육 혁신 방안 논의",
+  "threads": [
+   {
+    "title": "인구 위기와 맞춤형 교육",
+    "body": "경기도교육청 등 교육계가 인구 위기와 학령인구 감소에 대응하는 정책을 추진하는 가운데, 저자원 환경에서의 생성형 AI 교육 모듈 연구는 소규모 학급의 맞춤형 학습을 지원하는 대안이 될 수 있습니다. 이는 교사들이 인구 구조 변화 속에서 개별화된 수업을 설계하는 데 시사점을 줍니다.",
+    "refs": [
+     "edu-4",
+     "paper-3",
+     "edu-10"
+    ]
+   },
+   {
+    "title": "AI 도구의 교육 현장 접목",
+    "body": "클로드의 음성 입력 기능 등 범용 AI 도구의 발전은 교실 수업과 교원 연수 방식에 직접적인 영향을 줍니다. 유아 및 초등 교육에서의 인공지능 활용 연구와 결합하여, 교사들은 온오프라인 환경에서 AI를 활용한 탐구수업을 설계할 수 있습니다.",
+    "refs": [
+     "edu-1",
+     "paper-1",
+     "tech-1"
+    ]
+   }
+  ],
+  "classroom": "학령인구 감소와 AI 기술 확산이라는 교육 환경의 변화 속에서, 우리 반 학생들의 개별 성장을 돕는 맞춤형 수업과 AI 활용 방안을 함께 고민해 보면 좋겠습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "50b67cdf2ac3"
+ },
+ "enrich": {
+  "hash": "62aa15f3b821",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 11,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
