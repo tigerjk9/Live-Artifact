@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T15:54:25+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "대전교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수 운영",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04V3oyaklvUTZ6V01XYlNac2I1VWlfU2djSXFZQmY1dEdBQ1JXSW0wRWNiaU9lVGFSeHpKOTh0R1ZVcGxOd1FJdTRLa1VDYk1mZ3A5VXJuNXE?oc=5",
+    "source": "경충일보",
+    "published": "2026-12-18",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청",
+     "IB",
+     "교사 연수"
+    ],
+    "summary": "대전교육청이 AI와 디지털 기술을 활용한 IB 탐구수업 설계 교원 연수를 운영합니다.",
+    "implication": "교사들이 AI와 디지털 도구를 접목한 탐구수업 설계 방안을 실제 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "완주 마을 강사들, 생성형 AI로 교육 역량 높인다…15명 교육과정 수료",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oeHNfMWVaMjlJNGxFdkFxQ1BoQ0lNVWZVdEs3ak9jWnhIM0Zza0UtRkk1aXNpZGdaSXNFa201V2xpUW56WkRIbjUwbG91NW5keHZjX1hDWVZhS2RDV2x6d3ROaw?oc=5",
+    "source": "더펜뉴스",
+    "published": "2026-12-18",
+    "keyword": "디지털교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI",
+     "ChatGPT",
+     "개인화 학습"
+    ],
+    "summary": "전북 완주군 마을 강사 15명이 생성형 AI 교육과정을 수료하며 교육 역량을 강화했습니다.",
+    "implication": "챗GPT 등 생성형 AI를 활용해 맞춤형 학습 자료를 제작하고 수업의 질을 높일 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "교육부, 디지털 기반 교육혁신 시범교육청과 ‘디지털 교육 전환’ 본격 추진",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Xd0ZibG1aT0RyVGo3Z0ZSWl9UcTVrVUd2QXNZcTZIVGlWRE9HOU9wbzFUSW9PTXR6aTY3NWpqOU1KdXB0SkRKWk5vSTdPMnM3T2NKZE8wNlhwSHNCZjJqYzh0VjJ1NHBjUjNZak1rWmE5cDhjOVpnTmY0OA?oc=5",
+    "source": "서울Pn",
+    "published": "2026-12-18",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "교육부"
+    ],
+    "summary": "교육부가 디지털 기반 교육혁신 시범교육청과 협력하여 디지털 교육 전환을 본격적으로 추진합니다.",
+    "implication": "시범교육청의 우수 디지털 도구와 학습 자료를 참고하여 우리 수업에도 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "저출생 해법, 교육 현장에서 찾는다…경기도교육청·인구전략위원회 맞손",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5abThlMmIxcU1XWkQ2TmxKV2V0M2FlVG9VVVJyRmwxRjljZHpFWGxZM2FhQ3lvNUl3MDhxMHdRcEJFZmFaTHgzSnZWSEFKVi1wMC1GSUlzVS1NZ1ZmWHd5OFlPU3dQTFB1?oc=5",
+    "source": "일간경기",
+    "published": "2026-12-18",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청과 인구전략위원회가 저출생 문제 해결을 위해 교육 현장에서 협력하기로 했다.",
+    "implication": "저출생과 인구 구조 변화를 주제로 한 토의·토론 수업을 통해 학생들이 사회적 문제에 관심을 갖도록 지도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "경남교육청, 수학 교사 대상 개정 교육과정 연수…현장사례 중심",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yOTZtWjZKYW11OE1HX2Q2YlgtWEFJLWRXRjllVXlzZGJ5WkkwakpTUkFqQ0NTbGxkUFB4RmNSZlptQl9zSUQwVjNSVDhKeUZUNkotQmVCVHY0VVnSAWBBVV95cUxOVWxCLUNxS3o0QVZ2aGxYM2hRdjdIbnJUMEdfeTZQVG5zU2lBVlNXMkRDU2ZORHpXWVBfZkZjV0xQUXNma25jNmR0WS1Cd04tV3Z0YzZuMmdyMTdudWRSa2w?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-19",
+    "keyword": "현장교사",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청은 수학 교사를 대상으로 현장 사례 중심의 개정 교육과정 연수를 실시합니다.",
+    "implication": "개정 교육과정에 따른 현장 적용 사례를 바탕으로 실제 수업을 효과적으로 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "teacher",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "교총 “교육부, 교권보호전담과 신설 환영” … 안민석 “폰프리도 확대되길”",
+    "url": "https://www.edupress.kr/news/articleView.html?idxno=30761",
+    "source": "에듀프레스",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "교원단체",
+     "교육부",
+     "교권"
+    ],
+    "summary": "교육부가 교권 보호 전담 부서인 교육공동체협력과를 신설하는 직제 개편을 추진하자 교총과 안민석 교육감이 환영 입장을 밝혔다.",
+    "implication": "교권 보호 전담 부서 신설을 계기로 학교 현장의 민원 대응과 교권 보호 체계가 한층 강화될 것으로 기대할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "나사렛대, 우수교육과정 인증제로 교육혁신 박차",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zV202a0hQMVJjZEhhMUVsanRCTHZ1eGgzTHRLTkFDZVhjdzlNdURXRksxcWd0REp0QjY1WVRiWldMR1cyOG81Ql9pQVRKTThhM0U5eTVwUThBYTg5aEs1QWpkWGg1NjB6ekN1ZF9YRHY?oc=5",
+    "source": "로컬투데이",
+    "published": "2026-12-18",
+    "keyword": "교육혁신",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [],
+    "summary": "나사렛대가 우수교육과정 인증제를 도입하여 교육 혁신에 박차를 가하고 있습니다.",
+    "implication": "교사는 인증받은 우수 교육과정의 운영 방향을 참고하여 학생 중심의 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "전북교육청, 임실군과 교육정책 간담회 \"지역 맞춤형 교육정책 추진\"",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yUVhzVjZkc0xzQ1RBVmpnTms4U3FIYkZFazZDUEVkZVdPNVZRalRUbFF5OC1hcnBsU01LdVBBMktLSUVYNjRMTXZMekYxbGhpOFdTOQ?oc=5",
+    "source": "뉴스1",
+    "published": "2026-12-18",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "전북교육청",
+     "개인화 학습"
+    ],
+    "summary": "전북교육청과 임실군이 교육정책 간담회를 열고 지역 맞춤형 교육정책을 추진하기로 뜻을 모았습니다.",
+    "implication": "지역의 특색 있는 교육 자원을 활용하여 학생들의 실제 삶과 연계된 체험 중심의 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "이현주 검단구의원, 검단 교육정책 연속성·접근성 강조",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50VWVDQzBENkRtQU92bmZVZi11WHE5c1lJOEl0YXU2dkgwcXFLME9EbDRzUVNaeTFzdUNDRkZGalpkVWNPQVdMQ3BtYmI4RmNIU2Jfck5qTUJfRFp0YlZYcTRCYlZua2lCQk1tWnln?oc=5",
+    "source": "뉴스타운",
+    "published": "2026-12-18",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "이현주 검단구의원이 검단 지역 교육정책의 연속성과 접근성 강화를 강조했습니다.",
+    "implication": "교육정책의 변화 속에서도 우리 반 학생들의 학습권이 안정적으로 유지되도록 수업 계획을 세울 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "[동정자료]신학기 시작에 따른 주요 교육정책 추진상황 점검",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOalFFakR0NEpjUkFJeno3SFpncEVvQnQwSEZWR25Hb3RTd242aHlISGptRjUxNHgzTWgzUHlFaDdxWXo0U0NFd21jY3d2Sm9vZjdlUFp1UUp3aWpzQ2l3NndBVnhlUmRVLUt0VFJoT3FwQlBZa2NmYzBsb1Z6WmktSEdFYw?oc=5",
+    "source": "서울Pn",
+    "published": "2026-12-18",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "서울시교육청"
+    ],
+    "summary": "서울시교육청이 신학기 시작에 맞춰 주요 교육정책들의 현장 추진 상황을 점검했습니다.",
+    "implication": "새 학기 주요 정책 변화를 미리 파악하고 우리 반 교육활동에 유연하게 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "ARTIFICIAL INTELLIGENCE IN LANGUAGE PROGRAM MANAGEMENT: REDEFINING PLANNING, DELIVERY, AND EVALUATION IN 21ST-CENTURY ELT SYSTEMS",
+    "url": "http://arlreview.com/index.php/03/article/view/376",
+    "source": "openalex",
+    "published": "2026-12-16",
+    "keyword": "edtech",
+    "topic": "language",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 문헌 통합 분석을 통해 인공지능이 영어 교육 프로그램의 기획, 운영, 평가를 혁신하는 방안과 그 명암을 고찰하며, 인간 중심의 전문적 판단을 보완하는 교육적 활용 방향을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Applied Linguistics Research Review",
+    "pdf": "https://arlreview.com/index.php/03/article/download/376/420",
+    "topic_rule": "assessment",
+    "topic_src": "ai",
+    "title_ko": "어휘 및 언어 프로그램 관리의 인공지능: 21세기 영어교육 시스템의 기획, 운영, 평가 재정의"
+   },
+   {
+    "n": 2,
+    "title": "Mathematical Education of Engineers in a Digital Environment: Psychological and Pedagogical Challenges and Ways to Overcome Them",
+    "url": "https://doi.org/10.31649/2524-1079-2026-11-2-203-213",
+    "source": "openalex",
+    "published": "2026-12-17",
+    "keyword": "Connectivism",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 공대생을 위한 디지털 환경 속 수학교육의 심리·교육적 과제를 분석하고, 공학 중심의 응용 문제와 디지털 기술을 융합한 교수법을 통해 교육 효과를 높이는 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Halyna Kashkanova, Andriy Kashkanov",
+    "pdf": "https://pedbezpeka.vntu.edu.ua/index.php/pb/article/download/250/188",
+    "topic_src": "ai",
+    "title_ko": "디지털 환경 속 공대생의 수학교육: 심리·교육적 과제와 극복 방안"
+   },
+   {
+    "n": 3,
+    "title": "Educational AI Agents and Agentic Artificial Intelligence: Signals of Reconfiguration of Digital Pedagogies in Higher Education or Just Automation?",
+    "url": "https://doi.org/10.3390/informatics13120218",
+    "source": "openalex",
+    "published": "2026-12-16",
+    "keyword": "Connectivism",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "체계적 문헌고찰을 통해 고등교육에서 에이전트형 인공지능이 디지털 교수법에 미치는 영향을 분석한 결과, 이는 아직 경험적 증거가 부족한 초기 단계의 기능적 재구성을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Rously Eedyah Atencio-González, Aracelly Fernanda Núñez-Naranjo 외 1명",
+    "pdf": "https://www.mdpi.com/2227-9709/13/12/218/pdf",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "교육용 AI 에이전트와 에이전틱 AI: 고등교육 디지털 교수법의 재구성 신호인가 단순 자동화인가?"
+   },
+   {
+    "n": 4,
+    "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
+    "url": "http://arxiv.org/abs/2612.28067v1",
+    "source": "",
+    "published": "2026-12-17",
+    "keyword": "K-12 education",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "초보자의 파이썬 학습과 자기주도적 문제해결을 돕기 위해 시각적 피드백 기반의 교육용 인공지능 에이전트인 에듀에이전트를 개발하고 평가하여, 대규모 프로그래밍 강의의 교육적 지원을 확대합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Jinyu Cai', 'Xinling Du' 외 3명",
+    "pdf": "http://arxiv.org/pdf/2612.28067v1",
+    "topic_rule": "assessment",
+    "topic_src": "ai",
+    "title_ko": "에듀에이전트: 초보자의 파이썬 학습을 돕는 시각적 피드백 에이전트"
+   },
+   {
+    "n": 5,
+    "title": "When the unexpected becomes curriculum: foresight, disruption, and the limits of pedagogy",
+    "url": "https://doi.org/10.47408/jldhe.vi42.1979",
+    "source": "openalex",
+    "published": "2026-12-17",
+    "keyword": "edtech",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "고등교육은 예상치 못한 위기를 일시적 중단이 아닌 상시적 교육 환경으로 인식하고, 유연한 교육과정과 제도적 대비를 통해 교육학적 한계를 극복해야 합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Joedel O. Peñaranda",
+    "pdf": "https://journal.aldinhe.ac.uk/index.php/jldhe/article/download/1979/1326",
+    "topic_src": "ai",
+    "title_ko": "예상치 못한 상황이 교육과정이 될 때: 미래예측, 파괴, 그리고 교육학의 한계"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini"
+    ],
+    "summary": "구글의 '제미나이 헬륨' 출시는 고성능 AI의 비용 효율화를 가속화하여, 향후 AI 서비스의 가격 경쟁과 대중화를 더욱 촉진할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "일본, 독자 AI 개발 첫 성과...오픈AI 'GPT-OSS'·알리바바 '큐원3' 앞서",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "Alibaba"
+    ],
+    "summary": "일본의 독자 AI 성과는 미국과 중국 중심의 양강 구도를 깨고, 향후 주권 AI 확보를 위한 글로벌 기술 패권 경쟁을 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+    "source": "AI Times",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "edu_ai",
+    "kind": null,
+    "entities": [
+     "Google"
+    ],
+    "summary": "이번 성과는 AI가 공중보건 영역에서 인간의 한계를 뛰어넘어 치명적 전염병의 확산을 실시간으로 예측하고 선제 대응하는 핵심 인프라로 자리 잡고 있음을 증명합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 공익법인 전환과 보고서 공개는 영리 추구와 공익 실현 사이의 균형을 증명하며 향후 AI 거버넌스 표준에 큰 영향을 미칠 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
+    "source": "AI Times",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 하드웨어 시장 진출 연기는 완성도 높은 AI 에코시스템 구축과 B2B 수익화 모델 다각화가 현재 테크 산업의 핵심 과제임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+    "source": "AI Times",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "저작권·소송"
+    ],
+    "summary": "AI가 방대한 역사적 비정형 데이터를 분석해 기존의 역사적 사실을 바로잡는 등, 인문학과 학술 연구 영역에서도 강력한 지적 파트너로 자리 잡을 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "오픈AI, 애플워치에 챗GPT 심었다…AI 에이전트 '닷츠' 손목서 호출",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDeU01SmJqU1VmVGZHQjN0QS1RRFRBQkowV0xON1B1VzFFRlFlTjVtZnFEbG5pNWVqeGFRMzdrT0o5bUJWVlNwbHRzbk5TYndPXzJjX3dueVJ1WnRHN3dWWHRMRnV0MnlPZ3VZNXhwZzMtZzg?oc=5",
+    "source": "디지털투데이",
+    "published": "2026-12-18",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Apple",
+     "ChatGPT",
+     "에이전트"
+    ],
+    "summary": "이번 오픈AI의 애플워치 챗GPT 탑재는 AI가 스마트폰을 넘어 웨어러블 에이전트 생태계로 확장되는 결정적 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+    "source": "AI Times",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Mistral",
+     "DeepSeek"
+    ],
+    "summary": "유럽의 미스트랄AI가 오픈 모델 시장에서 톱3로 도약한 것은 특정 지역을 넘어 AI 기술 생태계의 다극화와 경쟁 격화를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "메타, AI 안경 시장 점유율 94% 장악···애플·구글·오픈AI 추격 본격화",
+    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQbVVtUDNKWmZNNmRlakE2UEdMSkwwS2pZOEd4SUowaDZudjUwTzhkTjU4RHVIMWM3djhVN1QtdVQ2Sk9nWGlidWpNalMyeHFYVWx4cXJYUExRMHpmcE5od3QwZWMyQ2ctTzVmdy0tV1ExQTB2Uy04VVphVFVDZm1UX1B4NXBFNFB6TDlCM3VpTzFWaXhpNmx4emlXY3ZRbWFSNEdGWE93VjdFdlZSdXhTeFNGbmxWRkc1OTJtM0JTRFdLT1NOT3QyWjMxbDNFeFZUeFdGMmZNQkVvRHhHMzJJQ0dHc2ROcGhadlF5YTlFaUE0bkh0UE1zMVBqT2QxOXJISFpCbzlOMW4xLTc1ekhXN1Y5M2c3OE1ib3IzaTRIZVViMGJRN3RscjhfS25CNTNUMi1CcFloOA?oc=5",
+    "source": "Benzinga",
+    "published": "2026-12-18",
+    "keyword": "구글",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Meta",
+     "Apple",
+     "Google",
+     "OpenAI"
+    ],
+    "summary": "메타의 AI 안경 시장 독점은 향후 빅테크 간의 하드웨어 주도권 경쟁을 본격적으로 촉발할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "industry",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "Anthropic, 차기 Claude Opus의 LLM 사전 학습 연구 차단 기능 도입 계획",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY25vcWJuU2NRQ01ScDY0TkprX0R3ZEF5c3gzbTE4bm5pblhDam1ya1NQdFRDcWFvcU0tcTc3WHNuZ093TVVhbnpYMkVSTV9tUmtKNUxva1c5OWU3UVVCWmJNSGJlZ2tLZGRUeTVRa205cllCR2NRc0Vld3ZzakVpY2g1RDR3aFJ3ZEVZdlBmYVVQMENkLXR0Qw?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-19",
+    "keyword": "Anthropic",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude",
+     "LLM"
+    ],
+    "summary": "앤스로픽의 차기 모델 학습 차단 기능 도입은 AI 모델의 지적재산권 보호와 데이터 출처 투명성을 강화하는 중요한 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "교육 현장의 디지털 전환과 AI 기술의 다방면 확산",
+  "threads": [
+   {
+    "title": "AI 기반 교육과 수업 설계",
+    "body": "대전교육청과 완주군이 생성형 AI를 활용한 교원 및 강사 연수를 운영하는 가운데, 초보자용 파이썬 학습을 돕는 시각적 피드백 AI 에이전트 연구가 발표되며 실제 수업 적용 가능성이 넓어지고 있습니다. 교사들은 이러한 도구를 활용해 맞춤형 학습 자료를 제작할 수 있습니다.",
+    "refs": [
+     "edu-1",
+     "edu-2",
+     "paper-4"
+    ]
+   },
+   {
+    "title": "AI 에이전트 기술의 다변화",
+    "body": "오픈AI가 애플워치에 챗GPT를 탑재하며 웨어러블 생태계로 확장하는 한편, 고등교육에서는 에이전트형 인공지능이 디지털 교수법에 미치는 영향에 대한 분석이 이루어지고 있습니다. 이러한 기술의 발전은 교육 및 일상 전반의 환경을 재구성하고 있습니다.",
+    "refs": [
+     "paper-3",
+     "tech-7"
+    ]
+   }
+  ],
+  "classroom": "생성형 AI와 에이전트 기술이 교육 현장에 도입되는 흐름 속에서, 우리 수업에 가장 적합한 디지털 도구의 활용 방식을 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "69c5f080ea78"
+ },
+ "enrich": {
+  "hash": "11caf0a2a8ef",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 12,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
