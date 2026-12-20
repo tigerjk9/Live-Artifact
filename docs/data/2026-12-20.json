@@ -1,0 +1,502 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T16:02:33+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "대전시교육청, AI·디지털 기반 IB 탐구수업 설계 교원 연수",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xb05RekhSUFJNX0VmTTVVNV9jaHZ0aWxJaFk4ZXhBbkJacjRad3VDYTM2ck1kSjluTUpvVW4xSXQ2ZnNwZERYLWJzLVRJbDU1SEhPOFNYUHdENmQ3ZU54bV8zUGxVSWRUVThsMA?oc=5",
+    "source": "베이비뉴스",
+    "published": "2026-12-20",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청",
+     "IB",
+     "교사 연수"
+    ],
+    "summary": "대전시교육청이 교원들을 대상으로 AI와 디지털 기술을 활용한 IB 탐구수업 설계 연수를 개최했습니다.",
+    "implication": "에듀테크 도구를 접목한 탐구 중심 수업 모델을 실제 교실 수업 설계에 바로 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "대전시교육청, 초등 4학년으로 넓힌 ‘IB 학생 캠프 3기’ 운영",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUVJhMGpzaXFPeTlnWGVOejNrZkdXWDhRd1RjcDhfZ21HQUF5SFFOZFB2amVVdC1IRHZqb1pZZ3ZBZ18xV2RTT2VtRFluMUtiX0gwYktVODFqQ3VyVFRJX013Rk9xSDhUN0JBMQ?oc=5",
+    "source": "베이비뉴스",
+    "published": "2026-12-20",
+    "keyword": "교육정책",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "대전시교육청",
+     "IB"
+    ],
+    "summary": "대전시교육청은 초등학교 4학년까지 대상을 확대하여 IB 학생 캠프 3기를 운영합니다.",
+    "implication": "초등 저학년 단계부터 IB 교육의 탐구 중심 수업 방식을 학생 지도에 적용해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "1일 서울 여의도 국회의원회관에서 열린 'AI 대전환·에듀테크 혁신을 위한 국회 포럼'에서 참석자들이 '에듀테크 화이팅'을 외치고 있다. 앞줄 왼쪽 두번째부터 노규성 한국생성형AI연구원 원장, 정진욱 더불어민주당 의원, 박정 민주당 의원, 강병준 전자신문사 대표, 이희",
+    "url": "https://news.google.com/rss/articles/CBMi-hFBVV95cUxQb3pxTmFfczZGcDlJbXBGd0ZxYTBfb1Y5TkFWQWdtcEVWQzBPRkY5VlRxMWxaZWFlYURueFFSZnRJNEU1cXJja3FYRlVsTGlQeWM2UGp4OGdqeWlmUFMyQmpZcWVnYjhucnpiVTVEYU81Ql8yb2dQeEE5Q0t4N2I1SFh2Yy16WlBjcWRBZFlSc0ZIcVc5MDJORV81X2pxeDNmOVRnQlozUjJHUFNUczZPZ2xDaWJpeFlmOGdRd3p2UmU1YzNDa0Y3ekNPWjhEVm95S0lzYmk4ckk2Q0JORXhTUjZTRVhUNGZudEUyeF9BbUxIbWhEcDlPbWNwSk9YLXBIZVR3WXJfM3pZcTRZLW93US1OWWxpQkNnRnM0cGhsMEpLdlB3OEJIR0JRTENlOGtVdGRJekVUT01kVklxQVd1anRFNUIwRW1IbG5IcURDU1FOY0VKcDdiVUtGRWFYbDdBNlBCZXI2Zjh0NGI4YXVJdnFMZk1odUJabzZBZVM5XzZSLXFLNlYwMTY0N1pXMUVRamFKOVFfejktX2dCVWdfaUFTUG9MbG9TeE5YZ3RWT3VXSkZUWjBNMGZyTTUwei02TkFqaURyajJKRF9BQ2pmM2E2VklmWWE5N0wxNGg2RVNNZFEzazJTSDhqUEtsUE1ocEJsVm5XdUJuZlBBQXJ4RjZ5c3hNUFhHVGRtOGFybFRXc2k2bl9ySlk0TjNOOU9rNENIR2h1TGFJeTdHZHV3VXBTLTkzTHUtdzdzSUNSMjVHZGwyYUZUYWxQYnM3TUxva3hzM3J1TGEtYkpTa3lPZ3drdzZUTmdheTI1XzR1U1RGbElMemhwWkgwOVdiNk1uUklocFNJbWQ2Yk51TTIwQ1JFSWRqZVBxcXdDYVJZd0dtYjNIa0JhUWtZQmV0aFFXNWlWbnNMUDUyaHVWbzlNbHpXU1RUc2ZRY0JXSGMtZ1V5LTlxNjFMVkxxRmxzdVZOS3lkeV8xTVRRQmlyOVNZUnpDVEZMRExiajJoTG01NFFaVV9XNHFUdWVJeThHZTVtSHdUTzc4eWFBeG1Sal9KMk9qYXFNRUtvRUhQTmlrTW01M3ppTklkQzQ2QlVyQ0ZrVWVtbl92ZzJLQkJXeVpWS0E3R3ZkVHk0LUU3dm1yNFozZ0VGdHl5WFZqZFpuREpXX0lXOU10cnBpZk5Kc2ducmRJc3pqY2tmdGxEYWFnUXZnTllWQ2hSYW05aThBZWMyRktPMzlvc0RJbmh1bmhBemRrMWN5T25QR2N2dUZjTWI5LUp3M0lvZUdxczUzVmpxcU9JbnM3NHM4clNzRjloWWxHUzJ1a0tHLUJaRlpRWWdKazlvWDk5TzNhWkE4ZV9RT0FKdFJMMlJ3SjI0NzBXMFV6QzVJMVhFOE53dG5hOThYVkpwaWtnMTJZVVpDSmZRa0E2NVljTzZaY3lqVHM0NHVKbFk1dHoyQkFuR1NWOEFVY1JRX2dYb3pON2tkYUlRNUh4c0ZCSm5RVzJzTUJBVmRLVnlKc21UMF9CaVNCcm5sdWpsSklXdjhOQy1HZlhURmlpLWJtTXVIemF0Wi01WVZ6em1Zc0ZqbFF1dkVOcE15dXRRaWNBV0xHRGlGZ3lLVWUxVHpHbUNHNzJBTHVWdHZ3YXRNMExxNzZhSGh1QVpSVU5yVk1kRGFENUEtOHBpRXJHQ1NYU1A1Yy0zYkI1WVhxell3Sm5NNXJlenI3RklnZmNVeFN3TExpNHY5Z3JRT1JPa0ZJUDMwdWNpWmcwdFRWaHZHOEVIemVibjlFVU9MV2xEdi1DLWhrQnkyZmlYaERjdjlpa0pudm1La2JHck9hZHFoSDB2VXJKVUtwanZwVE1Sd1lCNXBwNHNqbnZ0Y1ZZdUN2SnJ0Yl9WVVYyTHBpZmx6Y0RFMGZiQWR6Njd5bXZSWFlnTEdEdmpQbVdlTjNPM0VVMVNWZFQtdG84MEpKLVg3SGMtRnhncUJvQzRqQ1dtVUxyMkppZkVmckxveHhzMXdrN21Mdm0yS256NlZoUFJYOF9yYi1RZURhbmw4cTJiNWNZUXAzdFYxZElmSERrS3E2dVVuNndFNDJySk93OEhfZ3Zmd1NaeUh6RnVoYzRiN2VyRm85Y1FaZi1OQ0N2SDQwQk92aGF5RW1tTTVVeXRsUnhSYmRNRFd6c25ibGdYLU15UXA3R05jZkVFTERVS1hIOEpVOXE5YXVJeDhMUUxYLTEwekloc1FNNHYxMEZCdjFXOHZDdTNDMFJsN3pYSjJKZkhPYlh3WFZ1TVpIdHV6YzFXY1RIRTdBT3ZWa01TNHN6N0NfZDRMVWxBdVBEeVZyRTlwQkg5OThTN3Ntdkl5STdEVzBBdlpuOVVrRm5URzZPM1RsUXFtUkZkbFB2ZTBKWTg0dTlCMXRDbTN1NkNVdGFEQlBpNzFQa1VJWnhmREZXc3RMak1OMDlZeV9FamhQa0UyMWQ4bEw5dmlFU3o3OENIVUNpZlZDM0RxclhtdlJjd3V0eURWcnpjcHc2RWJUR2VqUTNFUUIya0QwY3U1ZlZSazhaZU9obUxBa1J1c3BBX2owNFVBQ1JPVDhiWmxsS25DX1pNeS1tLWtKSzF5Sno4bXI0aGM2NDhMRmFZSGR2dTUyWVR4U0JKTTlQcWxvQmdTX1RVak1nQjBsTFg3b2Y2QVloWnFSektoNktTMFo5MTA2VjRpdTB3WG8yLXRvUXQ1QnNHY000YXlyRkhGTXo0UkdpazlBUUFFT0llMXFUSTcxdGJDc2pUTkREaHFIWWV1ZmxDUFJQWTBLLTV5bmh1dXZZUGk4UjFLbHJlbkt2YUE4dFZHUkdDbklGMDk3RXVRd0kxUlZBS3l6M2FrWk9FaTVCaUd2bUpwZEU2ODVVdWN4Yzlvd3I0MG9lcV9aNnlMd2dJMUtBcW9EMmVrZmxaNUxwUk5WbHczMjRJQV9Gb0ZkMDFVV0t5aV9PS2ZVbTNUR1ZMdkg3RzQ2aE5mRTNkaDdFcFcwYVVBNUtqdnhOM3d0RDFtSDJXa2RTcHJDa2pSY2REMjhyaEtZMWdBcnoxTXc?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-19",
+    "keyword": "에듀테크",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "국회",
+     "생성형 AI"
+    ],
+    "summary": "국회에서 AI 대전환과 에듀테크 혁신을 논의하는 포럼이 개최되었습니다.",
+    "implication": "교사들은 다양한 에듀테크 도구를 활용하여 맞춤형 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "ai_digital",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "인천시교육청, 일본 오사카부교육청과 '읽걷쓰AI' 기반 미래교육 협력 강화",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WUDAzTmFqajhreE5XNFJYeS1CdzRDOXJ4TjRMRE5uYkVpck85eGlzSUZUMFByS05qN1VJTUY4RExWc2ZMaWhSQUhhZk5jYkhvWHkwTGtCS2RBSTlHcVJXTVBDRDVoUjZkdGc?oc=5",
+    "source": "컨슈머타임스",
+    "published": "2026-12-19",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "인천시교육청"
+    ],
+    "summary": "인천시교육청이 일본 오사카부교육청과 '읽걷쓰AI' 기반의 미래교육 협력을 강화하기로 했다.",
+    "implication": "AI 기반 읽걷쓰 프로그램을 활용하여 학생들의 미래 역량을 기르는 융합 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "안민석“소통하며 요구에 귀 기울이는 것이 교육정책의 첫 번째”",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MOGxKZV9lN3ZMMnpxaVEyaWljaV9PN2RKZVpSTFVvekZpMmhDcExhYVNNQmR3eHg0TTBfeWU2dk0yZ2xXVUVaeG9wM1ZjdEIxQmxGdHM4eno?oc=5",
+    "source": "스포츠서울",
+    "published": "2026-12-19",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "안민석 의원은 교육정책의 첫 번째로 소통하며 요구에 귀 기울이는 것을 강조했습니다.",
+    "implication": "학생들의 의견을 적극적으로 경청하고 반영하여 수업 분위기를 개선할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "충북교육청, 충북형 직업교육의 고도화를 위한 관리자 역량 강화 연수 실시",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTVEJrSkFTWTNCVTkyZFNqd3NiN3ltU0IzVTRzYjNXQUdHWkYtQmhYT1FIZUJVSGFqcWlfUHhsMFBwM0JYVkpUOXp4RUxmdTlWZ1RvYkJrWmpRcEN0WXVxc0dxUzQ0TFFIa0pz?oc=5",
+    "source": "청주일보",
+    "published": "2026-12-20",
+    "keyword": "인공지능교육",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "충북교육청이 충북형 직업교육 고도화를 목표로 관리자 대상 역량 강화 연수를 실시했습니다.",
+    "implication": "관리자 연수 내용을 바탕으로 학교 내 직업교육 프로그램을 수업에 유연하게 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "결과로서의 연구, 과정으로서의 연구 — 생성형 AI 시대에 연구를 다시 묻다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WGxGN2JVam5hd0Z6X2tkaDF3b0JFRjlnY0sxb3FYVTVIdUNNbWdJVW9KRVlyWEp2ZnlEcFJXVElkMmdOV0lnZkRVZjVBSzNTbThIZkdjdE9fbTd1ZVNtN0xjc3Y0WXRzWXZKUw?oc=5",
+    "source": "대학지성 In&Out",
+    "published": "2026-12-19",
+    "keyword": "인공지능교육",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI 시대에 연구의 결과와 과정을 재정의하며 새로운 연구의 방향을 모색하고 있습니다.",
+    "implication": "학생들과 AI 활용 결과물뿐만 아니라 탐구 과정을 기록하고 성찰하는 활동을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "ai_digital",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "경남교육청, 학생의 사고와 탐구를 키우는 수학 수업 모색",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Nm9adkhQUkNLdFRuV2k1SHo2Z3JqaUVCSnZfTTRlcnBjMUpJNmd6QjBHMUFSS3pvdUwzenVKeC1MZmFkOXpHbGNNbTB2RlFTdVpNeHBNdzVRa2NGZjdsb1pabm1sMUw1RFZUcnIxOE4?oc=5",
+    "source": "포인트경남",
+    "published": "2026-12-19",
+    "keyword": "인공지능교육",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청이 학생들의 사고력과 탐구 중심의 수학 수업 방안을 모색하고 있습니다.",
+    "implication": "학생 주도적 탐구 활동을 설계하여 교실 수업에 바로 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "문제집 덮고 '스스로 생각하는 수학' 경남교육청 교사 뭉쳤다",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hS05veGlYUzI2YnpFTExYTVZEMlk4Y0dDUVdpeWV0d2ZCNzM3cnBVTDM5MGd6ZWtqLVJjdlpJN3JrcDJMWXpuWFFaYWJhd0NOWjNpRXVVUW1tV1pyWjFUYnMtN05FdVZCUnBBSdIBb0FVX3lxTFAyWjZlN05jSGJrVDQxSHpEeEZ0alhVeEZBdWp1eUt1Z05mN2pkYldsa0U2LUFTMThzTzBNTXZRRGktQUNhVUMwUnk2a0dJaFJmVFNILU9nc3Y1SFB1WE54NUt3b2FSWkVQanV5Y2dpWQ?oc=5",
+    "source": "한스경제",
+    "published": "2026-12-19",
+    "keyword": "AI디지털도구",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청 교사들이 문제풀이 위주에서 벗어나 스스로 생각하는 수학 수업을 위해 모였습니다.",
+    "implication": "주입식 교육을 탈피하여 학생들이 스스로 개념을 탐구하고 해결하는 자기주도적 수학 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "teacher",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "교육학 교수협의회 의장: 학습자는 언제 우리 곁을 떠나는가?",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU0hiUURzVVpxSkJQWmNvSjRLM0V1SEZNOW93TkFGWUtjQUk1U3RJekx2Znh6ckU0Zm5hSFFwZlRsdklwWFA2UkQzY3ZZVlNKNm15alNZZmRzYmt2Wmlvd0ZDbHc3WDNyTThYajB0dHBEVmpoR29LX1lMejdidm1sTW9fdktjRG5fbWR3TVdmS2FXYVU5dXJDOTB5RUo0c3RFT2c?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-19",
+    "keyword": "디지털교육",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [],
+    "summary": "베트남 교육학 교수협의회 의장이 학습자의 이탈 원인과 교육 개선 방향에 대해 화두를 던졌습니다.",
+    "implication": "학생들의 학습 동기와 흥미를 높이기 위해 실생활과 연계된 다양한 참여형 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Technology Integration in Teaching: A Qualitative Case Study of Higher Education Instructors’ Reasons, Struggles, Coping, and Advice",
+    "url": "https://doi.org/10.67903/ijroms0650",
+    "source": "openalex",
+    "published": "2026-12-18",
+    "keyword": "",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "필리핀 고등교육 교원들을 대상으로 한 질적 사례연구를 통해 기술 활용 동기와 어려움, 대처 방식을 분석하여 향후 교육 현장의 인프라 개선과 실무 교육의 방향성을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Monyfer B. Porquez, James Lacsao Paglinawan",
+    "pdf": "https://ijroms.com/index.php/home/article/download/issue_v1i11a36/430",
+    "topic_src": "ai",
+    "title_ko": "고등교육 교원의 기술 통합 동기, 어려움, 대처 및 조언에 관한 질적 사례연구"
+   },
+   {
+    "n": 2,
+    "title": "Artificial intelligence and teacher role for undergraduate learning: Implications for University Governance",
+    "url": "https://www.socialsciencesresearch.org/index.php/brjssh/article/view/83",
+    "source": "openalex",
+    "published": "2026-12-15",
+    "keyword": "Connectivism",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 문헌 검토와 심층 인터뷰를 활용한 의미망 분석을 통해, AI 도입 환경에서 대학 교육의 질적 성과를 높이기 위한 교사의 매개적 역할과 제도적 정책의 중요성을 규명합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Erico Ernesto Wulf Betancourt, Sebastián Rossel",
+    "pdf": "https://www.socialsciencesresearch.org/index.php/brjssh/article/download/83/149",
+    "title_ko": "학부 학습을 위한 인공지능과 교사의 역할: 대학 거버넌스에의 시사점"
+   },
+   {
+    "n": 3,
+    "title": "The Changing Landscape of Teacher Education: Pedagogical Shifts, Policy Reforms and Technological Integration",
+    "url": "https://doi.org/10.64388/ire1726903",
+    "source": "openalex",
+    "published": "2026-12-17",
+    "keyword": "SEL education",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 정책 개혁과 인공지능 등 기술 통합을 바탕으로 다학제적이고 역량 중심으로 변화하는 교원 양성 체계의 패러다임 전환과 그 교육적 영향력 및 과제를 분석합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Mukesh Kumar Sharma, Rukmani Sharma 외 1명",
+    "pdf": "https://www.irejournals.com/formatedpaper/1726903.pdf",
+    "topic_src": "ai",
+    "title_ko": "교원 양성 체계의 변화하는 지형: 교수학습적 전환, 정책 개혁 및 기술 통합"
+   },
+   {
+    "n": 4,
+    "title": "An Interdisciplinary Teaching Design for Quantum Tunneling from One-Dimensional to Multidimensional Systems",
+    "url": "http://arxiv.org/abs/2612.05217v1",
+    "source": "",
+    "published": "2026-12-03",
+    "keyword": "pedagogical",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 양자역학 교육을 위해 물리학, 수학적 모델링, 파이썬 시뮬레이션 및 양자 회로를 융합한 직업 지향적 학제간 수업 설계를 제안하며, 향후 학생들의 개념 이해도 향상에 기여할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Truong Tuan Vu', 'Pham Thi Bich Thao' 외 2명",
+    "pdf": "http://arxiv.org/pdf/2612.05217v1",
+    "topic_src": "ai",
+    "title_ko": "1차원에서 다차원 시스템까지의 양자 터널링을 위한 학제간 수업 설계"
+   },
+   {
+    "n": 5,
+    "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+    "url": "http://arxiv.org/abs/2612.00952v2",
+    "source": "",
+    "published": "2026-12-01",
+    "keyword": "pedagogical",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "에이전트",
+     "개인화 학습"
+    ],
+    "summary": "본 논문은 대형 언어 모델 기반 에이전트 교육에서 구조적 일관성과 교육적 무결성을 유지하며 맞춤형 학습을 제공하는 인공지능 동적 교육과정 통합 프레임워크를 제안합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Juan B. Gutiérrez']",
+    "pdf": "http://arxiv.org/pdf/2612.00952v2",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "에이전트 매개 교육을 위한 AI 강화 동적 교육과정 통합 프레임워크"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Apple"
+    ],
+    "summary": "오픈AI의 에어·윈도우 확장과 통화 기능 도입은 AI가 단순 챗봇을 넘어 모든 기기와 실시간으로 상호작용하는 범용 운영체제로 진화하고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "Anthropic",
+     "AI 안전·규제"
+    ],
+    "summary": "기업 주도의 현행 AI 안전성 검증은 실효성 없는 형식적 절차에 불과하므로, 향후 독립적인 제3자 검증 체계 도입이 필수적일 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+    "source": "AI Times",
+    "published": "2026-12-20",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "Claude",
+     "xAI",
+     "AI 안전·규제",
+     "오픈소스"
+    ],
+    "summary": "AI 기업의 지나친 안전성 통제는 개발자 생태계를 위축시키고 오픈소스 진영과의 경쟁 구도를 더욱 심화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218656",
+    "source": "AI Times",
+    "published": "2026-12-20",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "벤치마크"
+    ],
+    "summary": "AI의 능력 평가를 위한 기존 벤치마크가 한계에 봉착함에 따라, 향후 AI 생태계는 단순 암기가 아닌 실질적 가치를 검증하는 새로운 패러다임으로 전환될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "AI 안전·규제"
+    ],
+    "summary": "AI의 내부 작동 원리를 완전히 이해하지 못하는 블랙박스 문제는 기술의 통제력 상실과 안전성 우려를 심화시켜 향후 강력한 설명 가능성과 규제 도입을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "policy_safety",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT"
+    ],
+    "summary": "초고성능 AI가 복잡한 비정상 데이터의 패턴 분석과 복원 영역까지 빠르게 장악하면서, 보안과 프라이버시 보호 기준을 근본적으로 재정립해야 할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "xAI",
+     "OpenAI",
+     "생성형 AI"
+    ],
+    "summary": "일론 머스크의 xAI가 '루프 트랜스포머'를 도입함으로써 생성형 AI의 추론 및 연산 경쟁이 한 차원 더 격화될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+    "source": "AI Times",
+    "published": "2026-12-20",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI 기술의 발전은 콘텐츠 제작 효율성을 높이는 동시에 지식재산권 침해와 불법 복제 속도를 가속화하여 강력한 보안 및 대응 체계 마련을 필수로 요구할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+    "source": "AI Times",
+    "published": "2026-12-19",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "중국 AI 기업들의 모델 증류 현상은 독자적 기술력 확보의 한계를 보여주며, 향후 글로벌 AI 시장에서 지적재산권과 보안 규제가 더욱 강화되는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "구글 딥마인드 전 책임자 AI 속도 우려하며 사임… 속도 조절 촉구 (AI, Neel Nanda, Google DeepMind, 안전)",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mNzJic0JmM1NJYTFEejRKcVpZakh4dWw5d2dZRjFZLVNRZWE3bmJnaEZNVm1vVWpkOHRBeWNqVlJmX0FfRjFWNVozQWlLZDdqa0tMVjVuVHBvdmhSaVROV0NrQlhCUU9jXzdkbXhn?oc=5",
+    "source": "민심뉴스",
+    "published": "2026-12-19",
+    "keyword": "구글",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Google",
+     "AI 안전·규제"
+    ],
+    "summary": "AI 선도 기업 내부에서마저 기술 발전 속도 조절과 안전성 확보를 촉구하는 목소리가 커지면서, 향후 AI 산업은 무한 경쟁보다는 책임감 있는 거버넌스 구축에 집중하게 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI와 에듀테크 중심의 미래교육 전환 가속화",
+  "threads": [
+   {
+    "title": "AI 기반 수업 설계와 교원 연수",
+    "body": "대전시교육청은 AI와 디지털 기술을 활용한 IB 탐구수업 설계 교원 연수를 개최했습니다. 이와 함께 고등교육 교원들의 기술 활용 동기와 어려움을 분석한 연구 논문은 향후 현장 인프라 개선과 실무 교육의 방향성을 제시합니다.",
+    "refs": [
+     "edu-1",
+     "paper-1"
+    ]
+   },
+   {
+    "title": "AI 기술 발전과 교육계의 안전성 고민",
+    "body": "오픈AI의 확장과 통화 기능 도입 등 AI가 범용 운영체제로 진화하고 있습니다. 반면 교육계와 연구 현장에서는 AI의 블랙박스 문제와 안전성 검증의 한계에 대한 우려와 함께 책임 있는 거버넌스 구축의 필요성이 대두되고 있습니다.",
+    "refs": [
+     "tech-1",
+     "tech-5",
+     "tech-10"
+    ]
+   }
+  ],
+  "classroom": "에듀테크 도구를 활용한 수업 설계 시 기술적 편리함뿐만 아니라 학생들의 탐구 과정과 안전성도 함께 고려해 보면 어떨까요?",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "f7cd3a85b676"
+ },
+ "enrich": {
+  "hash": "203bd2807cb8",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 13,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
