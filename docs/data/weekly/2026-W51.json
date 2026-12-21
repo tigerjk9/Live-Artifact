@@ -1,0 +1,474 @@
+{
+ "key": "2026-W51",
+ "label": "2026년 12월 14일 ~ 20일",
+ "dates": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20"
+ ],
+ "days_present": 7,
+ "counts": {
+  "edu": 60,
+  "paper": 30,
+  "tech": 60
+ },
+ "total": 150,
+ "prev_total": 148,
+ "top_entities": [
+  {
+   "name": "OpenAI",
+   "kind": "org",
+   "n": 20,
+   "delta": 1
+  },
+  {
+   "name": "Claude",
+   "kind": "model",
+   "n": 17,
+   "delta": 9
+  },
+  {
+   "name": "ChatGPT",
+   "kind": "model",
+   "n": 16,
+   "delta": 2
+  },
+  {
+   "name": "생성형 AI",
+   "kind": "tech",
+   "n": 12,
+   "delta": -4
+  },
+  {
+   "name": "AI 안전·규제",
+   "kind": "tech",
+   "n": 11,
+   "delta": 8
+  },
+  {
+   "name": "Google",
+   "kind": "org",
+   "n": 11,
+   "delta": 0
+  },
+  {
+   "name": "개인화 학습",
+   "kind": "tech",
+   "n": 10,
+   "delta": 4
+  },
+  {
+   "name": "Anthropic",
+   "kind": "org",
+   "n": 10,
+   "delta": -3
+  },
+  {
+   "name": "에이전트",
+   "kind": "tech",
+   "n": 10,
+   "delta": -4
+  },
+  {
+   "name": "Meta",
+   "kind": "org",
+   "n": 8,
+   "delta": 2
+  },
+  {
+   "name": "경기도교육청",
+   "kind": "edu_org",
+   "n": 6,
+   "delta": 2
+  },
+  {
+   "name": "교육부",
+   "kind": "edu_org",
+   "n": 6,
+   "delta": 4
+  }
+ ],
+ "rising": [
+  {
+   "name": "Claude",
+   "kind": "model",
+   "n": 17,
+   "delta": 9
+  },
+  {
+   "name": "AI 안전·규제",
+   "kind": "tech",
+   "n": 11,
+   "delta": 8
+  },
+  {
+   "name": "개인화 학습",
+   "kind": "tech",
+   "n": 10,
+   "delta": 4
+  },
+  {
+   "name": "교육부",
+   "kind": "edu_org",
+   "n": 6,
+   "delta": 4
+  },
+  {
+   "name": "교사 연수",
+   "kind": "issue",
+   "n": 5,
+   "delta": 4
+  },
+  {
+   "name": "IB",
+   "kind": "issue",
+   "n": 5,
+   "delta": 3
+  }
+ ],
+ "topic_share": {
+  "edu": [
+   {
+    "id": "policy",
+    "label": "정책·행정",
+    "n": 24,
+    "pct": 40,
+    "delta": 6
+   },
+   {
+    "id": "ai_digital",
+    "label": "AI·디지털교육",
+    "n": 15,
+    "pct": 25,
+    "delta": -8
+   },
+   {
+    "id": "classroom",
+    "label": "수업·교육과정",
+    "n": 10,
+    "pct": 17,
+    "delta": 3
+   },
+   {
+    "id": "higher_ed",
+    "label": "대학·입시·평생",
+    "n": 4,
+    "pct": 7,
+    "delta": 4
+   },
+   {
+    "id": "teacher",
+    "label": "교사·교권",
+    "n": 3,
+    "pct": 5,
+    "delta": 0
+   },
+   {
+    "id": "student_care",
+    "label": "학생·돌봄·안전",
+    "n": 3,
+    "pct": 5,
+    "delta": 0
+   },
+   {
+    "id": "global",
+    "label": "해외·연구",
+    "n": 1,
+    "pct": 2,
+    "delta": -3
+   }
+  ],
+  "paper": [
+   {
+    "id": "personalized",
+    "label": "개인화·학습분석",
+    "n": 6,
+    "pct": 20,
+    "delta": 10
+   },
+   {
+    "id": "teacher_pd",
+    "label": "교사 전문성",
+    "n": 4,
+    "pct": 13,
+    "delta": -4
+   },
+   {
+    "id": "assessment",
+    "label": "평가·피드백",
+    "n": 3,
+    "pct": 10,
+    "delta": 0
+   },
+   {
+    "id": "inclusion_sel",
+    "label": "포용·정서·웰빙",
+    "n": 3,
+    "pct": 10,
+    "delta": 3
+   },
+   {
+    "id": "literacy_ethics",
+    "label": "AI 리터러시·윤리",
+    "n": 3,
+    "pct": 10,
+    "delta": 0
+   },
+   {
+    "id": "genai_tutor",
+    "label": "생성형 AI·튜터",
+    "n": 3,
+    "pct": 10,
+    "delta": 3
+   },
+   {
+    "id": "stem_ct",
+    "label": "컴퓨팅·STEM",
+    "n": 3,
+    "pct": 10,
+    "delta": -7
+   },
+   {
+    "id": "learning_sci",
+    "label": "학습과학·인지",
+    "n": 2,
+    "pct": 7,
+    "delta": 4
+   },
+   {
+    "id": "language",
+    "label": "언어·문해",
+    "n": 2,
+    "pct": 7,
+    "delta": -6
+   },
+   {
+    "id": "design_curric",
+    "label": "교수설계·교육과정",
+    "n": 1,
+    "pct": 3,
+    "delta": -4
+   }
+  ],
+  "tech": [
+   {
+    "id": "policy_safety",
+    "label": "정책·윤리·안전",
+    "n": 13,
+    "pct": 22,
+    "delta": 0
+   },
+   {
+    "id": "model",
+    "label": "모델·연구",
+    "n": 13,
+    "pct": 22,
+    "delta": 4
+   },
+   {
+    "id": "product",
+    "label": "제품·서비스",
+    "n": 13,
+    "pct": 22,
+    "delta": 5
+   },
+   {
+    "id": "industry",
+    "label": "산업·투자·인프라",
+    "n": 11,
+    "pct": 18,
+    "delta": -4
+   },
+   {
+    "id": "agent_dev",
+    "label": "에이전트·개발도구",
+    "n": 4,
+    "pct": 7,
+    "delta": -8
+   },
+   {
+    "id": "usecase",
+    "label": "활용·사례",
+    "n": 4,
+    "pct": 7,
+    "delta": 2
+   },
+   {
+    "id": "edu_ai",
+    "label": "교육 AI",
+    "n": 2,
+    "pct": 3,
+    "delta": 1
+   }
+  ]
+ },
+ "daily": [
+  {
+   "d": "2026-12-14",
+   "n": 25,
+   "head": "AI의 고도화와 교육 현장의 변화가 맞물린 하루",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-15",
+   "n": 25,
+   "head": "전국 교육청의 AI 수업 혁신과 현장 적용 방안 모색",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-16",
+   "n": 25,
+   "head": "교육 현장의 AX 전환과 에듀테크 협업 가속화",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-17",
+   "n": 25,
+   "head": "교육부의 AI 윤리 개정과 기술 발전이 맞물린 교실 속 AI 활용",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-18",
+   "n": 25,
+   "head": "인구 구조 변화와 AI 기술 확산에 대응하는 교육 혁신 방안 논의",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-19",
+   "n": 25,
+   "head": "교육 현장의 디지털 전환과 AI 기술의 다방면 확산",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-20",
+   "n": 25,
+   "head": "AI와 에듀테크 중심의 미래교육 전환 가속화",
+   "src": "ai"
+  }
+ ],
+ "picks": {
+  "edu": [
+   {
+    "d": "2026-12-19",
+    "n": 2,
+    "t": "완주 마을 강사들, 생성형 AI로 교육 역량 높인다…15명 교육과정 수료",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oeHNfMWVaMjlJNGxFdkFxQ1BoQ0lNVWZVdEs3ak9jWnhIM0Zza0UtRkk1aXNpZGdaSXNFa201V2xpUW56WkRIbjUwbG91NW5keHZjX1hDWVZhS2RDV2x6d3ROaw?oc=5",
+    "src": "더펜뉴스"
+   },
+   {
+    "d": "2026-12-17",
+    "n": 4,
+    "t": "교육부, 교육현장 AI 윤리 기준 손본다⋯개인정보·권리보호·투명성 등 9개 원칙 제시",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVVTBKZ1M2T0I2LS0yN3gzOUN1TnJwWXRWaTdmWEpSUmMxQUJ5NTQ4WWFMX0NOT0lqdWlaYkFQZ2d5Z1JHMHNKV3dLZUc5YzFSTWZ3Sl9yZTRHbWJOV0ZPRA?oc=5",
+    "src": "메트로신문"
+   },
+   {
+    "d": "2026-12-17",
+    "n": 7,
+    "t": "[교육타파] 교육부, 4년 만에 AI 윤리원칙 손질… \"학생 표정·시선으로 태도 단정 못 해\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yRjNqNzNQZkJhYXA2VDZJOEJacW1QaG1jeE44cFFGdTFHZG1LVXd1UHFSY0lTNHpqQi1WOG9NRXlLMm8zSU5yMGpVQkRaUEl5S0ZSc3BPYmI2eTc2RlU4Qw?oc=5",
+    "src": "전북미래교육신문"
+   }
+  ],
+  "paper": [
+   {
+    "d": "2026-12-15",
+    "n": 3,
+    "t": "생성형 AI 환경에서 연쇄 질문 프롬프팅이 자기조절 학습, 메타인지, 학업 성취에 미치는 영향",
+    "url": "http://dx.doi.org/10.1186/s41239-026-00632-7",
+    "src": "eric"
+   },
+   {
+    "d": "2026-12-15",
+    "n": 2,
+    "t": "대학 경제학 교육에서 블룸의 수준에 따른 인간과 생성형 AI의 상호작용",
+    "url": "http://dx.doi.org/10.1007/s44217-026-01896-x",
+    "src": "eric"
+   },
+   {
+    "d": "2026-12-20",
+    "n": 5,
+    "t": "에이전트 매개 교육을 위한 AI 강화 동적 교육과정 통합 프레임워크",
+    "url": "http://arxiv.org/abs/2612.00952v2",
+    "src": ""
+   }
+  ],
+  "tech": [
+   {
+    "d": "2026-12-17",
+    "n": 6,
+    "t": "[AI 활용팁] 구글 애널리틱스에서 챗GPT, 클로드 유입 확인하는 법",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90dktUSzlYUmhJa1BkOV9rdnR1cGhXY3pCVlRRdGRJYW41Z01rSWVZVnVnaU1sNFI5cmJpRTMtOTA4cDRyUUsyeFFuTkJUTEU?oc=5",
+    "src": "AI 매터스"
+   },
+   {
+    "d": "2026-12-16",
+    "n": 7,
+    "t": "구글, 무료 '제미나이 에이전트' 한국 등 4개국 출시…10억 이용자 앞세워 메타·오픈AI에 도전장",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmtRTzJwRk5tZFY2YnVISnctSHd4YnVieTdNUWI2N1FXZ1pXdl9rU2I3amVhZ0otVWpfb2p5dzV5M0ZBclk4NlVkdFktbjRBdzFhUVJuVHJjMHlQdUx2eUFVM0oyM19paTl4QTk0UHdPVGRYZXBOdVJqRmhfMlBTRtIBhgFBVV95cUxNTkxmc1RybkE1eF9hdlpBVWNHNThsRmMxWk82Q2p1c0Zha1FmN2NCa1dldnFXLWNYdTZJUWlEdlg5bWJfcUplRGtOckJpNDVkSEZyUXl1R01HVzlib2NfTVVDQ2hUU1B5QXBUZUJVQUZqVkNDUXl0MEp1WEUwYkFQMHRweXkyQQ?oc=5",
+    "src": "테크수다"
+   },
+   {
+    "d": "2026-12-18",
+    "n": 5,
+    "t": "초지능 개발 경쟁 법정으로…美 4개 주, 오픈AI·앤트로픽·구글·메타 등 상대 소송",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jWXpMX1k4Y0Z1Y05FZzIxZlMxc2ZIaWRZZlRGYmNLeFZhcXcyUVNKdUt0REwzZkg3SU5KUk5RR3BKZmQ5Y2xKbUQ0MVFFdDJiendReVJ4eW50UU85NWRncDAtcktVOHc?oc=5",
+    "src": "인공지능신문"
+   }
+  ]
+ },
+ "generated_at": "2026-12-21T16:50:21+09:00",
+ "synthesis": {
+  "headline": "교실 속 AI 도입과 교육 혁신 논의가 활발했던 한 주",
+  "threads": [
+   {
+    "title": "에듀테크와 AI 수업 도입",
+    "body": "경남교육청의 에듀테크 시연회와 경기도교육청의 AI교육특구 지정 등 시도교육청을 중심으로 한 AI·디지털 교육 전환 정책이 이어졌다. 이와 함께 대전교육청과 함양 등에서는 AI와 IB 교육을 결합한 탐구수업 설계 교원 연수가 다수 운영되었다.",
+    "refs": [
+     "2026-12-15:edu-3",
+     "2026-12-15:edu-4",
+     "2026-12-15:edu-5",
+     "2026-12-19:edu-1",
+     "2026-12-20:edu-1"
+    ]
+   },
+   {
+    "title": "AI 시대의 교육 윤리와 인프라",
+    "body": "교육부는 학생의 표정과 시선으로 태도를 단정할 수 없도록 하는 등 개인정보 보호와 투명성을 담은 새로운 AI 윤리 기준 9대 원칙을 마련했다. 또한 교실 현장에서 교사들이 교육용 AI를 타당하게 평가하고 선택할 수 있도록 돕는 EduAIF 평가틀 관련 연구도 발표되었다.",
+    "refs": [
+     "2026-12-15:paper-1",
+     "2026-12-17:edu-4",
+     "2026-12-17:edu-7"
+    ]
+   },
+   {
+    "title": "글로벌 테크의 에이전트 경쟁",
+    "body": "오픈아이와 앤트로픽, 구글 등 주요 빅테크 기업들이 일상 업무를 직접 수행하는 에이전트 중심의 플랫폼과 보안 성능이 강화된 신규 모델을 잇따라 선보였다. 한편 초지능 개발 경쟁과 자율적 기억 복구 등의 이슈로 인해 AI 안전성과 규제 필요성도 함께 제기되었다.",
+    "refs": [
+     "2026-12-15:tech-6",
+     "2026-12-16:tech-1",
+     "2026-12-16:tech-7",
+     "2026-12-17:tech-2",
+     "2026-12-17:tech-8"
+    ]
+   },
+   {
+    "title": "학생 주도 학습과 비판적 사고",
+    "body": "생성형 AI 환경에서 체계적인 연속 질문 프롬프팅이 학습자의 메타인지와 자기조절 학습 능력을 향상시킨다는 연구 결과가 제시되었다. 이에 발맞추어 인천시교육청 등은 학생 주도의 4P 학습과 질문 중심의 미래교육 모델을 현장에 적용하고 있다.",
+    "refs": [
+     "2026-12-15:edu-6",
+     "2026-12-15:edu-7",
+     "2026-12-15:paper-3",
+     "2026-12-16:paper-5"
+    ]
+   }
+  ],
+  "classroom": "새로운 AI 도구를 수업에 도입할 때 학생들의 주도적인 질문과 비판적 사고를 어떻게 이끌어낼지 고민해 봅시다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "62630629c983"
+ }
+}
