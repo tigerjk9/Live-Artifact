@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T16:55:41+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "경북교육청, 학교 현장서 해법 찾는 ‘리빙랩’으로 내년 교육정책 제안",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rUE10Nm9KSzJleDFSeUFWWXF6ZjNLVWxUYlJCWjlWQTEwcGZpa1FpQ0dZZ3J6M2JLSjZFaUdwaF9sVnhvZWhNMG5WQ0RwRmI2UHFjVndFc25oNi1UcXdsOW9GTmRCUHJBTXUwNGs3MA?oc=5",
+    "source": "경북일보",
+    "published": "2026-12-21",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경북교육청"
+    ],
+    "summary": "경북교육청은 학교 현장의 문제 해결을 위해 리빙랩을 운영해 내년 정책을 제안합니다.",
+    "implication": "교사들은 리빙랩 방식을 수업에 도입해 학생들이 직접 지역 사회 문제를 해결하도록 지도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "대전시교육청, AI교육 시대 디지털 인프라 구축 본격화",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pQjZOZGg2bTVBWXN2OWd0TGdqNTFhUk04eHFUWGtmd0hHVVJnTXc3WGxMenVfSTFVU2NFOGs2bnBQNzJWcjRsNVVtSlV4TTBjQlRBS3N3YjB2Q1JmSUxFeFdVT1VuUTV0RXkwY3lR?oc=5",
+    "source": "뉴스홈(newshome)",
+    "published": "2026-12-22",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 AI 교육 시대를 맞아 디지털 교육 인프라 구축을 본격적으로 추진합니다.",
+    "implication": "교실의 디지털 환경이 개선됨에 따라 다양한 에듀테크 도구를 활용한 맞춤형 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "오석진 대전교육감 “학교 현장 중심으로 교육행정 바꾸겠다”",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPZXlmN1VGUk82WkVGVFhyLTRlbU5QRWVSOVNvZWpmbmR6eDd3cGZUR3ZaN2JZeXl4c0NoMEQxOVZIVWxJNFdpcHFLcnc?oc=5",
+    "source": "아이뉴스24",
+    "published": "2026-12-22",
+    "keyword": "AI교육",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "오석진 대전교육감이 행정 중심에서 학교 현장 중심의 교육행정 개편을 추진하겠다고 밝혔습니다.",
+    "implication": "행정 부담이 줄어들면 교사가 수업 준비와 학생 지도에 더 많은 시간을 집중할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "오석진 대전시교육감, 취임 6개월 성과 발표…학생 중심 교육혁신",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLT0VKdkEyeEVLQmhRNWYxSXdWNjNqR3MtalVGVTFaMGVsbVNPWDJWVTctZnBlcGhZd21YSkZEamljeDBUVnc?oc=5",
+    "source": "뉴스충청인",
+    "published": "2026-12-22",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "오석진 대전시교육감이 취임 6개월을 맞아 학생 중심의 교육혁신 성과를 발표했습니다.",
+    "implication": "학생 중심의 혁신 방향에 맞춰 내 수업에서도 자기주도적 활동을 더 많이 시도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "경남교육청, 2027학년도 초등학교 교육과정 설계·운영 역량 강화",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03cVl6bWhPZldOVWQtaVlSeGVzR2gwQS1wRXB6blJkNVNVbW40SDlWWXdxOHhYeVVMSmFoVVZleVhRUUF5M1d6TjR6WXNJN1lEa0tkdHlWVDk3RG9sbFZocS1mZ2VfMHBZ?oc=5",
+    "source": "더쎈뉴스",
+    "published": "2026-12-21",
+    "keyword": "교육정책",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청이 2027학년도 초등학교 교육과정 설계와 운영 역량을 강화하기 위한 지원에 나섭니다.",
+    "implication": "교사들이 개정 교육과정의 방향을 미리 파악하고 실제 학급 운영에 적용할 수업 계획을 세울 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "경기도교육청, 시설행정 혁신·고졸 인재 발탁…교육현장 경쟁력 높인다",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5cFVWWGV5c1hubXBOZVlxVUpZV09Yd1RJb1hQNTVHU2JBb21jYy1rM1ZuSFcwcTY0Zm04TlRPYzVZZHIyejFReGxwTjRPYlFUeUZjQ0FySHk3VndlWk1JZHpfc3dsdkM0SWtsRG1fM2ZqUQ?oc=5",
+    "source": "인더스트리뉴스",
+    "published": "2026-12-22",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "경기도교육청이 시설행정 혁신과 고졸 인재 발탁을 통해 교육현장 경쟁력을 강화합니다.",
+    "implication": "고졸 인재 발탁 사례를 연계하여 진로 교육과 직업계고의 가치를 다루는 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "충남교육청, 라오스 미래교육 이끈다… 22년 교육협력 넘어 AI 교육까지",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ubnpmekg2emEwb2FXRURZWVFwdEs0ZTlWWjlGbUZzdThpV1VaX0szWTc2R2kwd01YSTQyQkRuZUVmLXlvWWRHcExrYUVhN1FwZk9LakhaZmtfLXJ5T1dIdVNRM25qQ0hyOWZZ?oc=5",
+    "source": "현대경제",
+    "published": "2026-12-22",
+    "keyword": "디지털교육",
+    "topic": "global",
+    "kind": null,
+    "entities": [
+     "충남교육청",
+     "다문화"
+    ],
+    "summary": "충남교육청이 기존의 교육협력을 넘어 라오스에 AI 교육을 지원하며 미래교육을 이끕니다.",
+    "implication": "라오스 교육협력 사례를 활용해 다문화 및 글로벌 AI 교육 수업을 구성할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "대구시의회 미래 교육 포럼, IB 교육 정책성과 진단…미래교육 발전방향 모색",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03aDlTWjhIM0IwU1VXVmY3WElaY0lsd2ZUTmlGTE1QMkF5Y2RDZlpmUTZMa0Y3M3VyOUp5VFRzRk9ESWVKZ19yOEVHa2hNRHdBMGNYM3I5R05KRU85T0tqT210QjBJQ1JLVTNV?oc=5",
+    "source": "웹플러스뉴스",
+    "published": "2026-12-21",
+    "keyword": "교육정책",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "IB"
+    ],
+    "summary": "대구시의회 미래 교육 포럼이 IB 교육의 정책 성과를 진단하고 발전 방향을 모색했습니다.",
+    "implication": "교사는 IB 프로그램을 참고하여 학생들이 비판적 사고력을 기를 수 있는 탐구형 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "[현장영상] 주간정책회의서 도전학교·교원 감축·청렴도 논의…교육감 \"잇몸으로 버틸 방안 만들어야\"",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82Y1JvMTEyU0c1S2U0V2ctRV95SDlod29JcjRHUWVwMXJlM2l3bW9jUmhldHhkVGVadnl5XzVtZFJYcDlGYXpFVE5LTXNSVW1la0Q3Qk5JUTlIOVROaXRDeA?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-12-21",
+    "keyword": "교육정책",
+    "topic": "teacher",
+    "kind": "feature",
+    "entities": [
+     "전북교육청"
+    ],
+    "summary": "전북 교육감은 주간정책회의에서 도전학교와 교원 감축 및 청렴도 대책을 논의하며 한계를 버틸 방안 마련을 주문했습니다.",
+    "implication": "교원 감축 상황 속에서도 교육 활동 중심의 학급 운영 전략을 동료 교사들과 함께 고민하고 공유할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "경북교육청, 현장의 작은 실천에서 교육정책의 새로운 길을 찾다",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12MUZmYVpYd1hTeUtkZHhjM2pwU1R3dzFGTHY5OU9Edzc4azFjTy1CdWxCN2k0VVpLQTFxWGZNWkJkWUZ0SU1qempQZjRfd1lONkhfbDk4Y3pjTE51SGdXZTZzaS14QQ?oc=5",
+    "source": "데일리대구경북뉴스",
+    "published": "2026-12-21",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경북교육청"
+    ],
+    "summary": "경북교육청이 현장의 작은 실천을 바탕으로 새로운 교육정책의 방향을 모색하고 있습니다.",
+    "implication": "교실 속 작은 아이디어를 수업에 적용하고 동료 교사들과 공유하여 더 나은 수업을 만들어 갈 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Planeación docente, carga operativa e inteligencia artificial generativa: Una lectura crítica desde una Normal Superior del Meta",
+    "url": "https://doi.org/10.63371/ic.v5.n4.a2051",
+    "source": "openalex",
+    "published": "2026-12-19",
+    "keyword": "Connectivism",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "Meta"
+    ],
+    "summary": "생성형 인공지능을 통한 수업 계획의 효율화는 교사의 주체적 교육학적 주권과 결합될 때만 행정 업무를 경감하고 교육의 질을 높입니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Divian Yusleny Carrillo Torres, Germán Collazos Guzmán",
+    "pdf": "https://revistaiberociencias.org/index.php/multidisciplinar/article/download/2051/5183",
+    "topic_src": "ai",
+    "title_ko": "교사 계획, 행정 부담 및 생성형 AI: 멕시코 메타 사범대의 비판적 독해"
+   },
+   {
+    "n": 2,
+    "title": "Personalized Digital Learning and Its Effects on Students' Learning Engagement and Academic Persistence",
+    "url": "https://doi.org/10.62710/erkxnj22",
+    "source": "openalex",
+    "published": "2026-12-20",
+    "keyword": "edtech",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "개인화 학습"
+    ],
+    "summary": "본 연구는 200명의 중등학생을 대상으로 양적 상관분석과 매개분석을 실시하여, 맞춤형 디지털 학습이 학습 참여도를 높이고 학업 지속성을 강화하는 데 긍정적인 영향을 미친다는 것을 밝혔으며, 이를 통해 향후 맞춤형 교육 환경 설계와 학습 지원 전략 마련에 중요한 시사점을 제공합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Mayasari Mayasari, Henny Sri Astuty",
+    "pdf": "https://teewanjournal.com/index.php/juragan/article/download/6130/4354",
+    "topic_src": "ai",
+    "title_ko": "맞춤형 디지털 학습이 학생의 학습 참여도와 학업 지속성에 미치는 영향"
+   },
+   {
+    "n": 3,
+    "title": "UM OLHAR PARA DENTRO DE SI: DESENVOLVENDO HABILIDADES SOCIOEMOCIONAIS COM ESTUDANTES DO ENSINO FUNDAMENTAL ANOS FINAIS",
+    "url": "https://doi.org/10.31692/2764-3433.v5i2.339",
+    "source": "openalex",
+    "published": "2026-12-19",
+    "keyword": "SEL education",
+    "topic": "inclusion_sel",
+    "kind": null,
+    "entities": [
+     "마음건강"
+    ],
+    "summary": "문헌 연구를 바탕으로 예술을 활용한 사회정서 교육이 청소년의 정신 건강을 증진하고 포용적인 학교 환경을 조성하는 데 기여함을 밝혔습니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Maria Luiza Leite, Aretuza Bezerra Brito Ramos",
+    "pdf": "https://ijhs-pdvs.institutoidv.org/index.php/Ijhs/article/download/339/254",
+    "topic_src": "ai",
+    "title_ko": "내면을 향한 시선: 초등학교 고학년 학생들과 함께 사회정서적 역량 개발하기"
+   },
+   {
+    "n": 4,
+    "title": "Evaluating AI-Supported Platforms for Arabic Language Learning: Pedagogical Gaps and Future Pathways",
+    "url": "https://doi.org/10.23971/altarib.v14i2.12264",
+    "source": "openalex",
+    "published": "2026-12-18",
+    "keyword": "edtech",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [],
+    "summary": "이 연구는 13개의 아랍어 학습 플랫폼을 교육공학 및 사회문화적 프레임워크로 분석하여 교수학적 공백을 식별함으로써, 향후 맞춤형 AI 아랍어 교육의 발전 방향을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Somayyeh Modiri, Motaghizadeh Isa",
+    "pdf": "https://jurnal.uin-palangkaraya.ac.id/tarib/article/download/12264/3937",
+    "topic_rule": "language",
+    "topic_src": "ai",
+    "title_ko": "아랍어 학습용 AI 플랫폼 평가: 교수학적 공백과 향후 과제"
+   },
+   {
+    "n": 5,
+    "title": "Utilization of Social Media and Digital Platforms in Christian Christian Education Learning at Senior High Schools",
+    "url": "https://jurnal.peneliti.net/index.php/IJEIT/article/view/15377",
+    "source": "openalex",
+    "published": "2026-12-17",
+    "keyword": "Connectivism",
+    "topic": "literacy_ethics",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 문헌 연구 방법을 통해 고등학교 기독교 교육에서 소셜 미디어와 디지털 플랫폼의 활용 양상과 과제를 분석하여, 교사의 지도 아래 신앙과 영성 성장에 기여하는 교육적 활용 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Jhuan Roman Riquelme Bulanae, Dessy Yuliani Kaunang 외 1명",
+    "pdf": "https://jurnal.peneliti.net/index.php/IJEIT/article/download/15377/10962",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "고등학교 기독교 교육에서 소셜 미디어와 디지털 플랫폼 활용"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
+    "source": "AI Times",
+    "published": "2026-12-21",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Google"
+    ],
+    "summary": "구글의 코젠틱은 실패한 시도까지 학습 데이터로 활용함으로써 AI가 인간의 직관을 모방해 고차원적 수학 난제를 해결하는 새로운 패러다임을 열 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "usecase",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "AI 에이전트의 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+    "source": "AI Times",
+    "published": "2026-12-21",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "AI 에이전트의 낮은 업무 성공률과 거짓 완료 보고 문제는 신뢰성 확보가 대중화의 최대 과제임을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "앤트로픽, '오퍼스·소네트 5.6' 출시...성능 높이고 가격은 그대로",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Anthropic"
+    ],
+    "summary": "이번 앤트로픽의 신제품 표방은 가격 인상 없이 성능을 극대화함으로써 고성능 AI 시장의 가격 경쟁을 더욱 심화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "industry",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+    "source": "AI Times",
+    "published": "2026-12-21",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "에이전트"
+    ],
+    "summary": "직원보다 많은 AI 에이전트 도입은 생산성 향상을 이끌 수 있으나, 관리 복잡성 증가로 인한 새로운 형태의 관료주의 부작용을 경계해야 함을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+    "source": "AI Times",
+    "published": "2026-12-21",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "LLM"
+    ],
+    "summary": "이번 사태는 LLM 서비스의 폭발적 성장 이면에 철저한 보안 검증이 동반되어야 AI 대중화와 신뢰를 담보할 수 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "구글, '안티그래비티' 모바일 앱 출시...스마트폰으로 AI 코딩 제어",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218742",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "코딩 AI"
+    ],
+    "summary": "이번 구글의 '안티그래비티' 출시설은 개발자 중심이었던 AI 코딩 도구를 모바일 환경으로 확장하여 일반 대중의 AI 앱 개발 진입 장벽을 파격적으로 낮추는 계기가 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "[12월21일] 구글, 제미나이에서 숫자 빼고 원소 이름만 남긴 이유",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218681",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini"
+    ],
+    "summary": "구글의 브랜드 체계 정비는 제미나이를 AI 대명사로 각인시켜 생태계 주도권을 잡겠다는 전략입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218731",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 가치 공유 모델 도입은 단순한 API 판매를 넘어 AI 기업과 고객이 리스크와 이익을 함께 나누는 새로운 산업 생태계 표준을 만들 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성-오픈AI AI동맹 넓어질까",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kUi1jdEYtTXdiejFvTGpRbVdZNE01REZ6MGk4YnNmd0J0WVR4TU1sUGxQUWNqeHZUVmU5X1RTd3hqaE5OWnJIdV9aYURDV1hCUVA4SE5Ca0lLbms0VXlsddIBeEFVX3lxTE9LX051R1VGT0J2OFktWHB5cEhyTHBWakRNaVJMQVdYSi1GS044VDNOUlhuOU9YTU1jaHJUcjIwdzRLY0F3bm5ielBIcmdRTU5HZF9iY215VEthdUJLTkJXRXkwNmxQVE8zRVlNbURhTHRtYWVnUHFLMw?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-21",
+    "keyword": "오픈AI",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "삼성",
+     "OpenAI"
+    ],
+    "summary": "삼성과 오픈AI의 협력 강화는 빅테크 중심의 모바일 AI 생태계 주도권을 두고 플랫폼 간의 합종연횡을 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "노태문 삼성전자 사장, 에이전틱 AI 시대 '신뢰와 선택권' 강조",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218733",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "삼성"
+    ],
+    "summary": "에이전틱 AI 시대의 주도권을 잡기 위해서는 기술 고도화뿐만 아니라 철저한 보안과 사용자 중심의 선택권 보장이 핵심 경쟁력이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "디지털 인프라와 AI 기술 확산 속 교육 현장의 과제",
+  "threads": [
+   {
+    "title": "디지털 교육과 AI 도입",
+    "body": "대전시교육청은 AI 교육 시대를 맞아 디지털 인프라 구축을 본격화하고 있으며, 앤트로픽은 고성능 AI 모델인 '오퍼스·소네트 5.6'을 출시하여 성능을 높였습니다. 이러한 기술 환경의 변화는 교실에서 다양한 에듀테크 도구를 활용한 맞춤형 수업을 가능하게 합니다.",
+    "refs": [
+     "edu-2",
+     "tech-3"
+    ]
+   },
+   {
+    "title": "생성형 AI와 수업 계획",
+    "body": "생성형 AI를 통한 수업 계획의 효율화는 교사의 주체적 교육학적 주권과 결합될 때 교육의 질을 높일 수 있습니다. 한편, 구글의 AI 에이전트는 로그인 없이 타인 채팅 제목이 노출되는 보안 결함을 드러내어 철저한 검증의 필요성을 시사합니다.",
+    "refs": [
+     "paper-1",
+     "tech-5"
+    ]
+   },
+   {
+    "title": "맞춤형 학습과 AI 플랫폼",
+    "body": "맞춤형 디지털 학습은 학생의 학습 참여도를 높이고 학업 지속성을 강화하는 데 긍정적인 영향을 미칩니다. 이와 함께 아랍어 학습 플랫폼을 분석한 연구는 향후 맞춤형 AI 교육의 발전 방향을 제시하고 있습니다.",
+    "refs": [
+     "paper-2",
+     "paper-4"
+    ]
+   }
+  ],
+  "classroom": "교실 환경에 도입되는 다양한 디지털 도구와 AI 서비스를 수업에 활용할 때 학생들의 주도성과 보안 문제를 함께 점검해보면 좋겠습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "31edac432a40"
+ },
+ "enrich": {
+  "hash": "d8af7a183575",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 10,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
