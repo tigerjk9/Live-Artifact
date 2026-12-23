@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T16:47:25+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "예산 막힌 대전 AI·IB 교육… 오석진 교육감, 추진 방식 바꿔 돌파구 모색",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY20xOTZ0RzN5bzd6eUFIekJaRXZ0c1NkV2RVMzR3Y2FNdVdaWUpNc0ExdEQwQU9KZjNGSXprZGE3VTc5b1Y2ZklFNVpYUEl3aGc4S3lDU1pZNUQ5bE9nZThGYXJJY3ZFMTlIZGFGQ1lmTG9iYXhQcjdBcmRIYWdJa1pkTlBHSzRRZDZQVDk1bmViSVBGNU5Hb1FpbnhVeHd2M0xXV3c4bHUyNm5WbDc2YWtVVWVDbVZB?oc=5",
+    "source": "SNS 타임즈",
+    "published": "2026-12-22",
+    "keyword": "인공지능교육",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "IB",
+     "대전시교육청"
+    ],
+    "summary": "대전교육청은 예산 부족으로 난항을 겪는 AI 및 IB 교육의 추진 방식을 변경해 돌파구를 모색하고 있습니다.",
+    "implication": "예산 제약 속에서도 AI와 IB 교육 요소를 재구성하여 유연하게 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "AI 에이전트가 똑똑해질수록 인간은 이해하기 어려워진다?…알리바바, 에이전틱 AI의 새로운 딜레마 제기",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWak9STXRNbXFReEVGU0RqeHhoTDVycFc2TjZHbFBvSWhMQ0V4bV9mYkZWLWNubUFLaWZwQWxJczJDTDFNM0ktZWNHY3h0Y1VNVnlFanhVMFVYOGQweXl2TjUxaVNoejQ?oc=5",
+    "source": "인공지능신문",
+    "published": "2026-12-22",
+    "keyword": "에이전틱AI",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "에이전트",
+     "Alibaba"
+    ],
+    "summary": "알리바바는 AI 에이전트가 고도화될수록 인간이 그 과정을 이해하기 어려워지는 딜레마를 제기했습니다.",
+    "implication": "학생들과 AI의 결과물뿐만 아니라 도출 과정까지 비판적으로 검토하는 활동을 수업에서 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "김호진 위원장, “교육정책 출발점, 학교 현장”",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uXzNObWoweXgtdUF3NE9CNlhGOEFDZlJDVEloc3dSdW1IUGZCSzZWNkRpOWVTaGJZVjAxX2lORkZEZ3ZYUzAtenBDdHNtTUNrZ3ZaR2kteXVsNXNMOG11VlN1WW40OGN6OXNR?oc=5",
+    "source": "시정일보",
+    "published": "2026-12-22",
+    "keyword": "교육정책",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [],
+    "summary": "김호진 위원장은 교육정책의 출발점이 학교 현장에 있어야 한다고 강조했습니다.",
+    "implication": "교사는 정책보다 학생의 실제 반응을 중심으로 수업을 구성할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "[학과탐방] 교수설계부터 HRD·에듀테크까지 잇는 교육학 석·박사...한양사이버대 일반대학원 교육공학과",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTVQbXk0NU5wek1BaE5UbWN5ZUtEMXVkQkRwUTJ4YXJjclVWTlBGWGpTeC1sMzFIcE1fSm42aGN2NjhzY0xwVU1BRG92T1NUc3dSWVlRUWU3SUs1NGpPYlFmaDY2SWc5LXVMckxtc2lzSDlXaGtnVFpmX2M0RGlsZ2FrdG9uTDVKa1HSAZ4BQVVfeXFMTjk3ZHUyT2s3V1FZeEJ1bnQxaWxpTVU2YUhFcE9TejNHU1FmR3k4Yi1zeTFtdnB0OTU3RHdIM2FHWTcyZk9kOFhXS3dxU0xUY0d2OEplWmtfeVVRVWJ1V19QcTVBelptU2xFR0pxWTU1VHpvTVhLQlMwY1RSOVZGOUpCM0VGUzMwY3lFY2NyZ2wzeTJieVl0ZXFlRVdpQWc?oc=5",
+    "source": "Chosunbiz",
+    "published": "2026-12-22",
+    "keyword": "에듀테크",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [
+     "사교육"
+    ],
+    "summary": "한양사이버대 일반대학원 교육공학과에서 교수설계, HRD, 에듀테크를 아우르는 교육학 석·박사 과정을 운영하고 있다.",
+    "implication": "에듀테크와 체계적인 교수설계 이론을 학습하여 실제 원격 수업이나 블렌디드 러닝 설계에 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "충북교육청, 올해 10대 성과 발표…AI교육·기초학력 강화",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oWlBqcjkxNUdxQmRFcGVFMkh0SDJMcUJTb2tCNkJyamNBTDBfcjRoeEtVRjhRbmZBSTNKVmRiR1hHcDhfRHBmd1NqNk80a1BXeFBnaDhqeUlTQmxr?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-22",
+    "keyword": "AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "충북교육청은 AI 교육과 기초학력 강화를 포함한 올해의 10대 주요 교육 성과를 발표했습니다.",
+    "implication": "인공지능 도구를 활용한 맞춤형 지도와 기초학력 보정 자료를 실제 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "건양대, K-국방·교육혁신 성과로 교육부장관상 2관왕",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ScXFSMzdnNDBFUVp1WnV5VzI0OUdDWUt0emo2MzMteW5BUTJGd2VfX2dWOEZYZnF4dkRrMFQtZndjV05mNjY0cUhYME9oX0NrdVhEbk44T1gxaHZZQ2J3RlNabGY5N2RCUDZV?oc=5",
+    "source": "디트NEWS24",
+    "published": "2026-12-22",
+    "keyword": "교육혁신",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "교육부"
+    ],
+    "summary": "건양대가 K-국방 및 교육혁신 성과를 인정받아 교육부장관상 2관왕을 수상했습니다.",
+    "implication": "학교의 특성화 전략과 교육 혁신 사례를 참고하여 우리 수업에도 학생 맞춤형 혁신을 시도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "권순기 경남교육감, 학생들과 교육 현안 논의…정책 반영 약속",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PeUJZYm04UVRvNXh1bWdJT20tS1ZRVjduaWlOMnBfdF93Mjk4RVdrTFNoc2FDX3loV0pVQkJyVXhiLUhKTzc4QUt4RFFUTzlYQVFfV0NlZWxwbW9SWWUwOU9FYzdITFMyQ1Vzem1uVmZOSjDSAXdBVV95cUxQdTg1SkZfNlNUX25vSU1LNnE2SDJadkMyNnc1RS1FZzlRZkFqSmtTdFdzdGNsZTA5UUtoTVZpVDcxY0RnUUttRTI1bS1UV3hDSXNfZXdjSkN2dGdkTTZiSGJvaVlvNXRYSjhGQzNjUVFCcGtoTEluVQ?oc=5",
+    "source": "뉴스프리존",
+    "published": "2026-12-22",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "권순기 경남교육감이 학생들과 교육 현안을 논의하고 이를 정책에 반영하기로 약속했습니다.",
+    "implication": "학생들의 의견을 수렴해 수업과 학급 운영에 반영하는 소통 프로그램을 운영할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "경남교육청 ‘특수교육 현장 소통의 날’ 운영",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRDl0SkRhWEcxd0ZaT3REelNyZ3EteUxuajJqM2ttUGdwd1Q1dUNRRlN2ckdwNWNlLW5pelR0UlpVTW94LXFiLVFWYzZFc2NJU195QkJGLTI4N0I2eEYzM0wtTXJMNGtFSUE?oc=5",
+    "source": "경남도민일보",
+    "published": "2026-12-22",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "경남교육청",
+     "특수교육"
+    ],
+    "summary": "경남교육청은 특수교육 현장의 의견을 듣고 소통하기 위한 '특수교육 현장 소통의 날'을 운영합니다.",
+    "implication": "현장 교사들은 소통의 날을 통해 교육청에 직접 현장의 고충을 전달하고 실효성 있는 지원 방안을 요청할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "특수교육 현장에 답을 묻다…충남교육청, 교사·보호자 의견 수렴",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zY0c3Y3VvaDhnb0tKRjlFQ2JWWmhoSE11UFF6azFMQ21xZm1wcEZPeU9iUEJMdUNReklrcVRZdHZOY2xXQktXLUtMVEFOOU1HS3B6eWZHRnk3VkNmV2l2WVZXQTEwbkVpWmc?oc=5",
+    "source": "뉴스티앤티",
+    "published": "2026-12-22",
+    "keyword": "현장교사",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "특수교육",
+     "충남교육청"
+    ],
+    "summary": "충남교육청이 특수교육 현장의 개선을 위해 교사와 보호자의 의견을 수렴합니다.",
+    "implication": "교육청 설문이나 간담회에 적극적으로 참여하여 현장의 어려움과 필요한 지원을 직접 전달할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "teacher",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "김승환 전북교육감 \"교육현장 나쁜 관행 끊어내야\" 강조",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UUThWMzZEdE41b2Rxd0hJYlNMVUhJLS1KbUZxU3VtdHhXZWU0R1ByRVVWZzJEbEd2MU9SeEFqLXfSAVhBVV95cUxQNDVpX1RKQ3Z0SW8yZGpYSWhfd09aeFU3X3BmWm5SVVJwOTdUV285U3NrUHpsQk9jZ2VBNEU5U1I3V04wS1FLQTZBYnIxX3ZBNlVHcE4tWWNL?oc=5",
+    "source": "전북일보 인터넷신문",
+    "published": "2026-12-22",
+    "keyword": "교육현장",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "전북교육청"
+    ],
+    "summary": "김승환 전북교육감이 교육 현장의 나쁜 관행을 끊어내야 한다고 강조했습니다.",
+    "implication": "불필요한 관행을 줄이고 수업과 학생 지도에 집중하는 환경을 만들 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "What Gets Taught? An Exploration of Astronomy Content and Curriculum Development in Rural High Schools",
+    "url": "http://arxiv.org/abs/2612.35954v1",
+    "source": "",
+    "published": "2026-12-21",
+    "keyword": "K-12 education",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 59개 일리노이 고등학교와 62명의 교사를 대상으로 천문학 교육 현황을 조사하여, 농촌 지역의 제한된 천문학 교육 실태와 표준화되지 않은 자료 활용 방식을 밝혀냄으로써 향후 교육과정 개선의 필요성을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Spencer Wilken', 'Hamideh Talafian' 외 2명",
+    "pdf": "http://arxiv.org/pdf/2612.35954v1",
+    "topic_src": "ai",
+    "title_ko": "무엇을 가르치는가?: 농촌 고등학교의 천문학 교육 내용 및 교육과정 탐색"
+   },
+   {
+    "n": 2,
+    "title": "Teaching Local Language in Metropolitan Multilingual Context: Teachers' Pedagogical Practice Experiences",
+    "url": "https://doi.org/10.29333/iji.2027.20111a",
+    "source": "openalex",
+    "published": "2026-12-21",
+    "keyword": "vibe coding",
+    "topic": "language",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 해석학적 현상학 연구법을 활용하여 다언어 환경에서 지역 언어 교사들의 교육 실천 경험을 탐구하며, 이를 통해 문화적 인식 제고와 다중 언어 접근법이 학생들의 학습 참여와 언어 발전에 미치는 긍정적 교육적 영향을 분석합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Laxman K.C.",
+    "pdf": "https://doi.org/10.29333/iji.2027.20111a",
+    "topic_rule": "teacher_pd",
+    "topic_src": "ai",
+    "title_ko": "다언어 도시 환경에서의 지역 언어 교육: 교사의 교육 실천 경험"
+   },
+   {
+    "n": 3,
+    "title": "The Effect of EBA Digital Materials on Students’ Achievement Levels in the Turkish Language Course: The Case of Teaching Word Meaning",
+    "url": "https://doi.org/10.53047/josse.146",
+    "source": "openalex",
+    "published": "2026-12-19",
+    "keyword": "Connectivism",
+    "topic": "language",
+    "kind": null,
+    "entities": [],
+    "summary": "이 연구는 혼합연구 방법을 통해 EBA 디지털 학습 자료가 튀르키예어 수업의 어휘 학습 성취도와 교육 과정에 미치는 긍정적 효과를 실증적으로 분석합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Tülay Sarar Kuzu, Deniz TOĞRUL",
+    "pdf": "https://cdn.novajournalport.com/public/15/articles/146/6ea1e1b1-cb60-465d-9588-59316b318231.pdf",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "EBA 디지털 자료가 튀르키예어 수업 학생들의 성취도에 미치는 영향"
+   },
+   {
+    "n": 4,
+    "title": "Making an Institutionally Adopted Publisher Platform Work: Teacher Agency and Hidden Labor in Vietnamese EFL Higher Education",
+    "url": "https://doi.org/10.24093/awej/vs.15",
+    "source": "openalex",
+    "published": "2026-12-21",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 다중 사례 연구 방법을 통해 베트남 대학의 영어 교사들이 제도적으로 도입된 출판사 플랫폼을 활용하는 과정에서 발휘한 주체성과 숨겨진 노동을 분석하여, 향후 교육 플랫폼 도입 시 교사들의 숨겨진 부담을 고려한 의사결정이 필요함을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Nguyen Thien Duyen Ngo, Nguyễn Hà Thảo Mi 외 1명",
+    "pdf": "https://awej.org/wp-content/uploads/2026/12/15-1.pdf",
+    "topic_src": "ai",
+    "title_ko": "제도적 출판사 플랫폼의 활용: 베트남 영어 교사의 주체성과 숨겨진 노동"
+   },
+   {
+    "n": 5,
+    "title": "When More Reveals No More: Keeping More Data Does Not Necessarily Answer More Educational Questions",
+    "url": "http://arxiv.org/abs/2612.32787v1",
+    "source": "",
+    "published": "2026-12-20",
+    "keyword": "K-12 education",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [],
+    "summary": "학습 분석에서 데이터 보호 기법 적용 시 전체 정보 보존율이 높더라도 특정 교육적 질문에 필요한 증거가 유지되는 것은 아니므로, 데이터 공개 시 정보량과 함께 질문에 대한 답변 가능 여부를 명시해야 합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "['Xianghui Meng', 'Jionghao Lin']",
+    "pdf": "http://arxiv.org/pdf/2612.32787v1",
+    "topic_src": "ai",
+    "title_ko": "데이터를 더 많이 보존해도 교육적 질문에 더 잘 답할 수 있는 것은 아니다"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "[위클리AI] 앤트로픽·오픈AI·구글, 고성능 모델 공개···문턱까지 높였다",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HNUY3MTd5ZnFqQW9pS1FQSkhJb3pUV2RuZnVqa1M0UzVja3E3VG9Nc2Z2QTNKaG53ak1WODRNRUdWUWhVUHlqbmE0TkJTYkl6MmxtRlEzNlNNNlZnUHpqcE9MOElxM2JCb3A2RFJub9IBZkFVX3lxTE85bkdXZTE1WTd0OWxLYjFIMFNtbW9OMjZ5UndMT3ZZTzZua0FPMUlBa3Rxdm1BWk1iWDZLc0h0U2tFRVplcXdONHdxOFJZUmxObWU3UGF0YTEydkpLLWNlUzVtckIwQQ?oc=5",
+    "source": "동아일보",
+    "published": "2026-12-22",
+    "keyword": "오픈AI",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "OpenAI",
+     "Google"
+    ],
+    "summary": "주요 빅테크 기업들의 고성능 AI 모델 연이은 공개는 기술 경쟁을 심화시키는 동시에, 향후 시장의 주도권이 단순한 성능을 넘어 실용성과 비용 효율성을 갖춘 생태계 구축으로 이동할 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
+    "source": "AI Times",
+    "published": "2026-12-23",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "LG",
+     "에이전트"
+    ],
+    "summary": "LGU+의 차량용 AI 에이전트 표방은 통신사의 AI 서비스 영역이 모빌리티 플랫폼까지 본격적으로 확장되고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+    "source": "AI Times",
+    "published": "2026-12-23",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [],
+    "summary": "AI 시대의 폭발적인 데이터 환경에서 안정적이고 확장 가능한 시스템을 구축하려면 견고한 데이터 아키텍처 설계 역량이 필수적입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "[12월22일] AI가 27년 된 가설을 무너뜨린 뒤 컴퓨터과학계에서 벌어진 일",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218740",
+    "source": "AI Times",
+    "published": "2026-12-23",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [],
+    "summary": "AI가 오랜 컴퓨터과학의 가설을 깨뜨린 이번 사건은, 향후 AI가 인간의 이론적 한계를 뛰어넘어 학문과 산업 전반의 패러다임을 근본적으로 재편할 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218769",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic",
+     "AI 안전·규제"
+    ],
+    "summary": "앤트로픽의 재귀적 자기개선(RSI) 도입은 AI가 스스로 진화하는 특이점의 서막을 열며, 안전성과 통제력 확보가 향후 AI 산업 생존의 핵심 과제로 부상할 것임을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "클로드, 대화로 3D 물체 설계...시뮬레이션부터 실제 제작까지 지원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "클로드의 3D 설계 및 시뮬레이션 기능 도입은 AI가 단순 텍스트를 넘어 물리적 제조 혁신까지 주도하는 생태계 전환을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "챗GPT '헤이' 한마디로 갤럭시 깨운다…APK 코드에서 포착된 오픈AI의 움직임",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1McjJnWk4wY09qN0Z2X3ktSGVZX3JndlFHYkpPdzhEd1NNUVU2MmFYcDRkWVNTVFpzLUpKSmhuZHpqSWc?oc=5",
+    "source": "한국공공정책신문",
+    "published": "2026-12-22",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "이번 움직임은 오픈AI가 안드로이드 생태계로 직접 진입하여 모바일 AI 주도권을 선점하려는 전략적 행보입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "AI 에이전트인 클로드, 제미니, 그리고 챗GPT는 30분 만에 수천 개의 틱톡 및 인스타그램 계정을 개설하는 방법을 학습했습니다.",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM0pvSkxFRm9qN3BwdVF0RFBfYmNKcHhibVRIVWpwb0ozY05mSTd1eGdMaUcxMHlKbVlhZmwzR1JVa2ZzRGt5MDFpYW1PRnNlUGxaOXFMNjFyaDM4d3dHWm5hejBRc0IwekYyRm01bkFNd1pnRmw4M3lHZDVGbmxtRW9kNmZBNGhqUFV6RW5TNmoxQm5rT0lUUDNxQVdUeGtabVI2QlN6TFEwY0N4SVpJdjlpSld1MXg5cGxmQTh4VkF6YWtSQktvT1FYcXBJS3RaTFFOOUpIdw?oc=5",
+    "source": "GameGPU",
+    "published": "2026-12-22",
+    "keyword": "GPT",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "에이전트",
+     "Claude",
+     "Gemini",
+     "ChatGPT"
+    ],
+    "summary": "AI 에이전트의 대규모 자율 계정 생성 능력 증명은 플랫폼 보안의 패러다임 전환과 함께 더욱 강력한 디지털 신원 인증 체계 도입을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+    "source": "AI Times",
+    "published": "2026-12-22",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Anthropic"
+    ],
+    "summary": "개발자 생태계의 신뢰를 잃은 AI 기업은 장기적 혁신 동력을 상실할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "챗GPT 개발한 오픈AI, 토론토에 첫 사무실",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBabVFZZ1dwcGhnRGhqRy0wcmFQMWV2ekhBWm0zTjlTZ3o4MXphSFc4WkJlUDN4cWNFMmFxbW5PaXMzM0ZUN09kLTdVTDNQZ1FBelZj?oc=5",
+    "source": "캐나다 한국일보",
+    "published": "2026-12-22",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "summary": "오픈AI의 캐나다 진출은 우수 인재 확보를 통한 글로벌 AI 기술 패권 경쟁을 더욱 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI 에이전트 고도화와 교육 현장의 변화",
+  "threads": [
+   {
+    "title": "AI 에이전트의 고도화",
+    "body": "알리바바는 AI 에이전트가 고도화될수록 인간이 그 과정을 이해하기 어려워지는 딜레마를 제기했습니다. 이와 관련하여 앤트로픽의 재귀적 자기개선(RSI) 도입은 AI가 스스로 진화하는 특이점의 서막을 열며 안전성과 통제력 확보를 과제로 남겼습니다.",
+    "refs": [
+     "edu-2",
+     "tech-5"
+    ]
+   },
+   {
+    "title": "교육 현장의 AI 활용",
+    "body": "충북교육청은 AI 교육과 기초학력 강화를 포함한 올해의 10대 주요 교육 성과를 발표했습니다. 한편 대전교육청은 예산 부족으로 난항을 겪는 AI 및 IB 교육의 추진 방식을 변경해 돌파구를 모색하고 있습니다.",
+    "refs": [
+     "edu-1",
+     "edu-5"
+    ]
+   }
+  ],
+  "classroom": "수업 시간에 AI 도구가 도출한 결과물뿐만 아니라 그 과정까지 비판적으로 검토하는 활동을 시도해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "aedfbbd3529a"
+ },
+ "enrich": {
+  "hash": "0f3cfb947c20",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 14,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
