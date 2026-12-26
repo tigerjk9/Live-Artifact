@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T16:46:56+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "경남교육청, ‘책임·상생·미래교육’ 학교 교육과정에 뿌리내린다",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UOGZtZFdzZi1LdVZRRXZFQXVCdGktNmQtVkJMQnBIRWpiMjdkdE1lWEJiN2syNXpGaDNEZjZaT3NjVmlhRVh5d3lPX2F5d25GUkNUSEdCQ2FZNmVuak4wMGpCc2ZIcjkzSHRkeUJRZmR1bEHSAXdBVV95cUxORlpMNWl4aW0yLWpvUkZXVjNSUmZHWFpRQUs2dnpKR1lEcTZiaGpzUC0zWFMySU5PalA4LVlXTEg0M3hzSkFhcDJWQ2tFS0RSaEp4RjltYUMwaFhOWDZkcnFpdGVMWkhZeUwwcG1WdmtTcEgxNVE3UQ?oc=5",
+    "source": "뉴스프리존",
+    "published": "2026-12-25",
+    "keyword": "교육정책",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청이 '책임·상생·미래교육'의 방향을 학교 교육과정에 본격적으로 반영합니다.",
+    "implication": "교사들은 삶과 연계된 미래교육 방향에 맞춰 자율적인 수업 설계를 시도해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "안민석 경기교육감, 학교 현장 불합리 개선… 교사 요구 100건 중 80건 추진",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MUnd3d2JNUzd2ek5VbC15MVVwWnVmXzFkSU1uWkcxYUJ1M09lcXZqSWZ2dndMZmg0aE9QR0pxS004cHpGSWZYTy1DTG52VGxfU2xOb1dNVkUzSG9OMHpyUlkzbUZtNU96enc?oc=5",
+    "source": "천지일보",
+    "published": "2026-12-25",
+    "keyword": "현장교사",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "경기도교육청"
+    ],
+    "summary": "안민석 경기교육감이 학교 현장의 불합리한 관행을 개선하기 위해 교사 요구 100건 중 80건을 추진합니다.",
+    "implication": "행정적 부담이 줄어들어 교사들이 수업과 학생 지도에 더 많은 시간을 집중할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "도교육청 제6기 학생인권참여위원회 출범…초·중·고 학생 목소리 교육정책에 반영",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZHR5SGVyOFNqQk5NbDJKLVk0QnBZREU3eC1Hc3ZXbkhQZXREZ0tDdmhVN2NDVlB1X2RjbDhJWW9QTWhMc1l6OUVZR2JyUjAxQ0otVHNhSzJTb0VFN05keG1MaUh1MGdSb05GV0ln0gFyQVVfeXFMUGRqNmZSTXZVRE5iaTFMTVBhTHlYLXlsRWhrd3dJNnBEYXkzT3ZRcGswN3JNQ01wN2xDYWdaU2pQN2EtZ0xmVmp2UjBjVk9ySzRId2Zjc0VObVJWRHpqX3dlVDZza1p4Z3ZPaV9mTkNhU2ZR?oc=5",
+    "source": "라이브제주 LIVEJEJU",
+    "published": "2026-12-25",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [],
+    "summary": "도교육청이 제6기 학생인권참여위원회를 출범하여 초중고 학생들의 목소리를 교육정책에 반영할 예정이다.",
+    "implication": "학생인권참여위원회 출범을 계기로 학급 회의를 열어 학생들이 바라는 교육정책과 학교 규칙에 대해 자유롭게 이야기 나눌 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "동화초, 생성형 AI로 수업과 업무를 바꾼다 > 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CNU1sMnhzRFR3WWhzbk56TmNEWG52allpUU00NUFYZmJTaTd3d0ZCb3RrRmFvQWoxOEozOUNmRkEyTk5CdGt2VmswSQ?oc=5",
+    "source": "더코리아",
+    "published": "2026-12-25",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI",
+     "개인화 학습"
+    ],
+    "summary": "동화초등학교가 생성형 AI를 도입하여 수업 방식과 학교 업무 환경을 혁신적으로 개선합니다.",
+    "implication": "교사가 생성형 AI를 활용하여 맞춤형 학습 자료를 손쉽게 제작하고 수업 준비 시간을 단축할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "IB 월드스쿨 5교 인증…경북, AI '꿈아이'로 'IB 2.0' 연다!",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zWDJxRXFTcExEcnczbFNfaV9yTjhpR1NpTElHdWwtUF82MjNIaFVWNFZlMGZGQlRYSUlqOWE2TV9IX0ZRd0R1a1NnV1I0VDg?oc=5",
+    "source": "뉴스N연합",
+    "published": "2026-12-25",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "IB",
+     "경북교육청"
+    ],
+    "summary": "경북교육청은 IB 월드스쿨 5곳 인증을 계기로 AI 기반의 '꿈아이'를 도입하며 'IB 2.0' 시대를 엽니다.",
+    "implication": "인공지능 기반의 '꿈아이' 플랫폼을 활용하여 학생 맞춤형 탐구 학습과 IB 수업 설계를 보다 수월하게 진행할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "충남교육청, ‘우리 아이 마이스터고 보내기’ 특강… AI·반도체 시대 진로 해법 제시",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRM1l2VWNjbl8zd0QxdGxudjlDZ0dUYkFWX015UTY0UXhjYi0xXy1XV05qXzNhMk1Zb2p2VTUtZk1LQjdGa3QyUW15cEo0TGR2TW01SFp0Y1lGZ3doSXJmUA?oc=5",
+    "source": "교육연합신문",
+    "published": "2026-12-25",
+    "keyword": "인공지능교육",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [
+     "충남교육청",
+     "GPU·데이터센터"
+    ],
+    "summary": "충남교육청이 AI·반도체 시대의 진로 해법으로 '우리 아이 마이스터고 보내기' 특강을 개최했습니다.",
+    "implication": "교사는 첨단산업 분야의 유망한 직업 세계를 안내하는 진로 지도 자료로 활용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "ai_digital",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "안민석 교육감 ‘폰프리 100일’ 결실…학생 100명 중국 탐방",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMDZvbEpTMmVydFIxMmgzMnpZRktnVGJLeDZKX1ZMOXNCcjFuSDJna2l0NFZNdjBPM1JJQXBad3VmSWZ2eTRsVUVXMWQ3QTY0T0FqNHdXdWk3a0lvazRrZkdZcXlZUnczUC1USEtuNmJNdmM?oc=5",
+    "source": "동방일보",
+    "published": "2026-12-25",
+    "keyword": "디지털교육",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [],
+    "summary": "안민석 교육감의 '폰프리 100일' 정책 성과로 학생들이 중국 탐방을 다녀왔습니다.",
+    "implication": "스마트폰 사용을 제한하는 활동을 통해 학생들의 집중력을 높이고 오프라인 소통을 유도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "\"민원은 교육감에게\"…안민석이 내놓은 10대 교육 해법",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PNzBfaWZVSURTRTN3bDdkS3Fqak5nY2lPdzZDUWtDRUd5alE2ZVVFb0hvdXdxdm5uRzNIWk4zTmVXOURkZThhdnIyLXJDSTZxTG9EOVZTNHdoQkREMHowVdIBeEFVX3lxTE9Ga3dYTml2cmJmcWZhcDl6RVZRMHRXb2xDNldSdllLZmh0NXlQeEZ2UkdGRmFtMlFJWnl6RXVETzZnNWNWcDFWTkxrb2k3Wkk5SXEtdFJfek1DQXhSYWF2UC12UFphdG9sanJfeVAwLTRiaEJzSE90Qg?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-26",
+    "keyword": "디지털교육",
+    "topic": "policy",
+    "kind": null,
+    "entities": [],
+    "summary": "안민석 의원이 학교 민원 창구를 교육감으로 일원화하는 등의 10대 교육 해법을 발표했습니다.",
+    "implication": "교사가 민원 부담에서 벗어나 교육 활동에 집중할 수 있는 환경이 조성될 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GZHczZG03eWNockpNazRPSXZsRUlCejJmcUVveWtkakl1N3FSUG9wTXd5Z0JjRVNiVDRzZG11VUk2MDZTUVBvaXg5OVBmZUtkYzFuakF4Wl9Oa1BPWkZvdG5aUEFWeEVLeGpWX2VNZEdsZXcxWUgtetIBeEFVX3lxTE1GZHczZG03eWNockpNazRPSXZsRUlCejJmcUVveWtkakl1N3FSUG9wTXd5Z0JjRVNiVDRzZG11VUk2MDZTUVBvaXg5OVBmZUtkYzFuakF4Wl9Oa1BPWkZvdG5aUEFWeEVLeGpWX2VNZEdsZXcxWUgteg?oc=5",
+    "source": "뉴시스",
+    "published": "2026-12-26",
+    "keyword": "교육혁신",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "한화생명 임직원 63%가 AI 에이전트를 직접 제작해 업무 혁신을 가속화하고 있습니다.",
+    "implication": "학생들도 노코드 AI 도구를 활용해 자신만의 학습용 에이전트를 직접 제작해 볼 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "충북교육청, AI로 업무는 줄이고 수업은 다채롭게",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VU1hES0ZBZk92X0xqcFpfd3hsdzhfWVpka0gxWFBZQ0VLMTFZb2lXWmptbkNCSVlZaUpaUUM0VTZyVlI1WWw3bjVmSGcwZkplRmJzTGZYRjU5UW9rTVREZF9EWFgycVJPdmxr?oc=5",
+    "source": "서울뉴스통신",
+    "published": "2026-12-25",
+    "keyword": "AI활용수업",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "충북교육청이 인공지능을 활용해 교원의 업무를 줄이고 수업의 다양성을 높이겠다고 밝혔다.",
+    "implication": "인공지능 도구를 활용하여 수업 자료를 손쉽게 제작하고 학생 맞춤형 활동을 운영할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "Perspectives and Current Trends in the Digitalisation of Pre-Service Teacher Education in the United Kingdom",
+    "url": "https://doi.org/10.31652/3041-1203-2026(2)-7-16",
+    "source": "openalex",
+    "published": "2026-12-23",
+    "keyword": "edtech",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 문헌 분석과 비교 교육 연구를 통해 영국 예비교원 양성 과정의 디지털화 동향을 체계화하고 인공지능 통합 방안을 제시하여, 향후 교육 분야에서 교사의 전문 디지털 역량 강화와 체계적인 디지털 교육 생태계 구축에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Микита Сапогов",
+    "pdf": "https://intranet.vspu.edu.ua/pedeutology/index.php/journal/article/download/45/47",
+    "topic_src": "ai",
+    "title_ko": "영국 예비교원 양성 과정의 디지털화 동향과 전망"
+   },
+   {
+    "n": 2,
+    "title": "Agentic artificial intelligence as a driver of transformation in learning, teaching and academic activities in higher education",
+    "url": "https://doi.org/10.31652/3041-1203-2026(2)-17-27",
+    "source": "openalex",
+    "published": "2026-12-23",
+    "keyword": "edtech",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "본 연구는 통합적 문헌 고찰을 통해 자율적이고 복합적인 작업을 수행하는 에이전틱 인공지능이 고등교육의 학습, 교수, 연구 활동을 혁신하는 방안을 분석하고 책임 있는 통합 조건을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Yana Hapchuk",
+    "pdf": "https://intranet.vspu.edu.ua/pedeutology/index.php/journal/article/download/46/48",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "고등교육에서 학습, 교수, 연구 활동 혁신의 동력으로서 에이전틱 AI"
+   },
+   {
+    "n": 3,
+    "title": "Artificial Intelligence in the Teaching and Learning Process: A New Paradigm Shift",
+    "url": "https://doi.org/10.64823/ijctr.2601007",
+    "source": "openalex",
+    "published": "2026-12-24",
+    "keyword": "",
+    "topic": "learning_sci",
+    "kind": null,
+    "entities": [],
+    "summary": "인공지능을 단순한 보조자가 아닌 교수 매개자로 보는 새로운 교육 패러다임 속에서, 교사는 탐구 환경의 설계자로 전환되고 과정 중심의 평가가 요구됩니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Jaiganesh Venu, S. Ravichandran",
+    "pdf": "https://ioro.org/download/292728507434",
+    "topic_rule": "assessment",
+    "topic_src": "ai",
+    "title_ko": "교수학습 과정에서의 인공지능: 새로운 패러다임 전환"
+   },
+   {
+    "n": 4,
+    "title": "Students’ Challenges and Experiences in Learning Cell Division through Gamified Courseware: An Interpretive Qualitative Study",
+    "url": "https://doi.org/10.15294/biosaintifika.v18i3.65592",
+    "source": "openalex",
+    "published": "2026-12-24",
+    "keyword": "SEL education",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 중등 학생들이 세포 분열 학습에서 겪는 인지적·개념적 어려움을 질적 연구 방법을 통해 분석하고, 게이미피케이션 기반 학습 도구가 학생들의 정의적·인지적 경험에 미치는 영향을 탐구하여 향후 효과적인 생물학 디지털 교육 자료 설계에 기여합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Hafizatul Asyrin Zulkhairi, Siti Alimah 외 1명",
+    "pdf": "https://journal.unnes.ac.id/journals/biosaintifika/article/download/65592/12724",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "게이미피케이션 교재를 통한 세포 분열 학습에서 학생들이 겪는 어려움과 경험"
+   },
+   {
+    "n": 5,
+    "title": "Intelligent Tutoring System",
+    "url": "https://www.semanticscholar.org/paper/7c1c00432906bee81b2f771edd77e68f7bb84575",
+    "source": "semantic_scholar",
+    "published": "",
+    "keyword": "",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [
+     "AI 튜터",
+     "개인화 학습"
+    ],
+    "summary": "이 논문은 학습자의 행동과 인지적 특성을 활용해 맞춤형 학습을 제공하는 지능형 튜토리얼 시스템의 최신 동향과 자기주도학습에 대한 통찰을 제시하며 교육의 효과성을 높입니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "A. S. Rathore, S. Arjaria",
+    "pdf": "http://www.research.ed.ac.uk/portal/files/18641119/Steinhauser_Campbell_ET_AL_2011_Talk_Like_an_Electrician_Student_Dialogue_Mimicking_Behavior_in_an_Intelligent_Tutoring_System.pdf",
+    "topic_rule": "genai_tutor",
+    "topic_src": "ai",
+    "title_ko": "지능형 튜토어링 시스템"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "Gemini",
+     "Anthropic",
+     "ChatGPT",
+     "생성형 AI"
+    ],
+    "summary": "앤트로픽의 클로드의 급성장은 챗GPT 중심의 생성형 AI 시장이 다극 체제로 전환되며 플랫폼 간 기술 경쟁이 한층 더 치열해질 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+    "source": "AI Times",
+    "published": "2026-12-25",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Apple",
+     "온디바이스 AI",
+     "생성형 AI"
+    ],
+    "summary": "애플의 온디바이스 3D 생성 AI 도입은 하드웨어와 결합된 공간 컴퓨팅 대중화를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+    "source": "AI Times",
+    "published": "2026-12-25",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Microsoft",
+     "에이전트"
+    ],
+    "summary": "AI 에이전트의 실전 배치 비용이 30달러에 불과할 정도로 낮아진 만큼, 향후 사이버 보안 위협은 인간 중심에서 고도화된 자동화 공격으로 완전히 전환될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "[2024~2026년 주요 AI 모델 총정리: 챗봇에서 자율 에이전트로] OpenAI, Google, Anthropic, Meta, DeepSeek의 발표는 이 분야가 얼마나 빠르게 넓어졌는지를 보여준다.",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uZ0haUG9uaG1FWkc5T3pXQWZybVpoOThzSXplRF9qZUVuQTZPYjktNGk3alFtWmVqZ21Lc1F0eXY?oc=5",
+    "source": "AI넷",
+    "published": "2026-12-25",
+    "keyword": "Anthropic",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "에이전트",
+     "OpenAI",
+     "Google",
+     "Anthropic",
+     "Meta",
+     "DeepSeek"
+    ],
+    "summary": "주요 빅테크 기업들의 급속한 모델 고도화는 AI가 단순 챗봇을 넘어 자율 에이전트 중심의 산업 생태계로 재편되고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Google",
+     "에이전트"
+    ],
+    "summary": "구글의 안티그래비티 다국어 지원 확대는 언어 장벽을 허물며 글로벌 AI 에이전트 서비스의 대중화와 경쟁을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+    "source": "AI Times",
+    "published": "2026-12-25",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "코딩 AI",
+     "에이전트"
+    ],
+    "summary": "클로드 코드의 대기 시간과 메모리 효율화 성공은 향후 AI 에이전트의 자원 소모를 줄이고 실행 속도를 극대화하여 실제 산업 현장 도입을 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+    "source": "AI Times",
+    "published": "2026-12-25",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "Amazon",
+     "OpenAI",
+     "생성형 AI"
+    ],
+    "summary": "이번 사태는 생성형 AI의 폭발적인 성장 이면에 경제적 실효성과 비즈니스 모델에 대한 빅테크의 냉정한 검증이 본격화되었음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "[생활TIP] AI 챗봇에 쓴 대화, 학습에 쓰일까…챗GPT·제미나이·클로드 학습 설정 확인하고 끄는 법",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YOXhpNjE1TGRNVzhpR0thSHNKdmRidTh2aEVQWGJIaUdfd3E1LTJVbF9YajZTX2w1T2dELVRNYmhWT2xBVFhiZzFJTDd6VlEyYnlDWWZpLVkwY1BKMUxfaG1RaTY?oc=5",
+    "source": "위런치",
+    "published": "2026-12-25",
+    "keyword": "GPT",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "Gemini",
+     "Claude"
+    ],
+    "summary": "AI 서비스의 프라이버시 설정 관리 중요성이 커지면서, 향후 기업들은 데이터 수집 투명성을 높여 사용자 신뢰를 확보하는 것이 경쟁력의 핵심이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Microsoft",
+     "코딩 AI",
+     "에이전트"
+    ],
+    "summary": "멀티 에이전트 협업 기술의 발전은 소프트웨어 개발의 생산성을 극적으로 혁신하며 AI가 실질적 노동 대체로 나아가는 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "\"빗소리 깔고 천둥소리 넣어줘\"…오픈AI, 챗GPT·코덱스에 음향 생성 AI 도입",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcjBmTkRXcllOQmNBSXBQQUwzYWpIUGNLeDJNNzl0MDdOOHUzUVVBbzF5eVVHdVVGS21xRDdSb2R4QWZmVW5rSi1fLVJFMFBfNUo2MndzLUFYN2xqaUhUQnlSLVBSMno2U2FuTnl6bmgyT0tmZGFpbUpoTXBJZ3o2Vw?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-25",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "생성형 AI"
+    ],
+    "summary": "오픈AI의 음향 생성 AI 도입은 텍스트 중심의 생성형 AI가 멀티모달 크리에이티브 영역으로 확장되는 중요한 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI와 에이전트 기술의 교실 도입과 행정 혁신 가속화",
+  "threads": [
+   {
+    "title": "AI 교육 혁신과 현장 도입",
+    "body": "동화초등학교와 충북교육청이 생성형 AI와 인공지능을 도입해 수업 자료 제작과 업무 환경을 혁신하는 가운데, 인공지능을 단순 보조자가 아닌 교수 매개자로 보는 새로운 교육 패러다임 논문이 발표되었습니다. 이러한 흐름은 교사들이 수업 설계를 바꾸고 학생 맞춤형 활동을 운영하는 데 도움을 줍니다.",
+    "refs": [
+     "edu-4",
+     "edu-10",
+     "paper-3"
+    ]
+   },
+   {
+    "title": "자율 에이전트와 디지털 교육",
+    "body": "빅테크 기업들이 자율 에이전트 중심의 산업 생태계로 재편되는 기술 변화 속에서, 고등교육의 학습과 연구를 혁신하는 에이전틱 인공지능 연구가 주목받고 있습니다. 이는 향후 교실 현장에서도 AI 에이전트를 활용한 맞춤형 학습과 업무 지원 체계로 이어질 수 있습니다.",
+    "refs": [
+     "tech-4",
+     "paper-2",
+     "edu-9"
+    ]
+   }
+  ],
+  "classroom": "생성형 AI와 에이전트 기술을 활용해 수업 자료를 간소화하고 학생 맞춤형 탐구 활동을 어떻게 설계할지 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "b13546de7232"
+ },
+ "enrich": {
+  "hash": "837551f3687a",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 13,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
