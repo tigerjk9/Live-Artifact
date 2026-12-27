@@ -1,0 +1,500 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T16:44:47+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "충북교육청, 교직원에 생성형 AI 도구·영상 9종 보급",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sbHM2SGFtRXRDV1hYVU53UHkxdXdxMGJ0VVpBaDlBTklqV0oyOXBUeWFwdkI4SkRDeHF0bEstcUFhSDJHNnF5d3VjWUVVR2xEZ2Q0?oc=5",
+    "source": "유스연합",
+    "published": "2026-12-27",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충북교육청",
+     "생성형 AI"
+    ],
+    "summary": "충북교육청이 교직원을 위해 생성형 AI 도구와 영상 9종을 보급했습니다.",
+    "implication": "교사들이 AI 도구를 활용해 디지털 기반의 맞춤형 수업 자료를 손쉽게 제작할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "교육부, 2030년까지 국공립 4459개교에 태양광 설치…학교 전력 20% 자급 목표",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxdVdhQXRJOHNVTjRWb1gxcjREZ3AtR3owNl8wSUJ1V1MzeGdBVjgzMG5nclg5WUpNWlFrcG0yWG9XRENFZ0RrRVpUSGlnR2g4T05aalc3cEt6VGpYa0NDSQ?oc=5",
+    "source": "전북미래교육신문",
+    "published": "2026-12-26",
+    "keyword": "교육정책",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "교육부"
+    ],
+    "summary": "교육부는 2030년까지 국공립 4459개교에 태양광을 설치하여 전력의 20%를 자급할 계획입니다.",
+    "implication": "학교의 태양광 발전 데이터를 활용하여 실생활 속 신재생에너지의 효율성을 직접 분석하는 융합 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "박상근 시의원, 서울시교육청 정보화 조례 개정안 본회의 통과",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwSmwtdVlCUFJOUmU2dk9wOHFraWlXWEJDMEhPT284My05OEprMmJ0MDN1cDFxNnFNTWQ1Q3h0WGtQcnJvUTZJS1dib2lQY3QyWHdSVkRJdTJQSnpXa0pOaXZSdEVES0Z4Umhfd3NsSQ?oc=5",
+    "source": "동북일보",
+    "published": "2026-12-26",
+    "keyword": "에듀테크",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "서울시교육청"
+    ],
+    "summary": "서울시의회 본회의에서 박상근 시의원이 발의한 서울시교육청 정보화 조례 개정안이 통과되었습니다.",
+    "implication": "학교 정보화 환경이 개선되면서 디지털 기기를 활용한 다양한 디지털 기반 수업을 더욱 원활하게 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "의정부시의회, 의원·직원 대상 생성형 AI 활용 교육",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTjNtalI0NGdJdEpSaUxCdEt4bjZBR1JFdFJKSXl4ck9XRUY2SGZTaHFGSG1UcUd6c0pSYllTYTBPdUFZdDgxZ2JFQTlwVEp0ZkxEcHVKbjVMUG9hSjR1T0drSXFsYVUzREI3M0FLQXQ?oc=5",
+    "source": "신아일보",
+    "published": "2026-12-26",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI",
+     "개인화 학습"
+    ],
+    "summary": "의정부시의회가 의원과 직원을 대상으로 생성형 AI 활용 교육을 실시했습니다.",
+    "implication": "교사들은 생성형 AI를 활용해 맞춤형 학습 자료를 손쉽게 제작하고 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "중랑구, 생성형 AI로 제설작업 안전교육 영상 제작",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0YkhVdEdTUTUwbExmNGpWN0VjejE0a3hxdWVmclNsVjA5bGQ3M2szZnhobm5MZ2pfWFVmSnpTN25PUUpHVmltRC1jSW9SZzFUdi01TEEzdUppTGdYR0ZMT1Q1U0NWY0p2bGZMNzQ0V3U?oc=5",
+    "source": "신아일보",
+    "published": "2026-12-26",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "중랑구가 생성형 AI 기술을 활용하여 제설작업 안전교육용 영상을 직접 제작했습니다.",
+    "implication": "생성형 AI를 활용해 안전교육 영상이나 시청각 자료를 직접 제작하여 수업에 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "[윤성임 AI에이전트] 피클·뮤즈·버드 무료 앱 1~3위… 개인정보 설정, 무엇을 먼저 끄고 볼까",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NT0YtdV9EYy1SZml3NERGMmc2S3JERkcyQmp2elpxUE82X3MwdnNoSWVBMlJBdDN6ZmkwSldqdkNLOTdBOHZ4MmpkdGU1UlRtalQ2bUpiT1I4Z0JSU1h1b3ZlQVFyT1U?oc=5",
+    "source": "파이낸스투데이",
+    "published": "2026-12-26",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "에이전트"
+    ],
+    "summary": "무료 AI 앱 순위 상위권을 차지한 피클, 뮤즈, 버드의 개인정보 설정 확인이 필요하다.",
+    "implication": "교사는 학생들이 AI 앱을 활용할 때 개인정보 보호 설정을 스스로 점검하도록 지도할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "영주 동산여중, 경북 첫 IB 중등과정 인증…후보 승인 16개월 만",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HN3BuZWxjRHZMN251bF9rdUIySGlJSlFTMFliRVRTX2RLcWhkalFsVnZiM2xwTFhrNkNXQUpTaEw0amgyLTYwQmRHUE1adWNpSWFEM1ZIdGVvNUtqWnVYdU5WelVJUQ?oc=5",
+    "source": "교육을 비추다",
+    "published": "2026-12-26",
+    "keyword": "디지털교육",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "IB"
+    ],
+    "summary": "영주 동산여중이 후보 승인 16개월 만에 경북에서 처음으로 IB 중등과정 인증을 획득했습니다.",
+    "implication": "개념 기반 탐구 학습과 과정 중심 평가 설계를 교실 수업에 본격적으로 도입할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\"",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91N0lRQWxrdVpwWkhxSmtxbUc0TFpjVHc0c3UtQlN3d25hRlhCdDA4cFJJYWFid1E0cUd2M3VRbllCS20zc3dXMEdXelgtT25xc0VLR1FB?oc=5",
+    "source": "뉴스1",
+    "published": "2026-12-26",
+    "keyword": "AI교육",
+    "topic": "policy",
+    "kind": null,
+    "entities": [
+     "경기도교육청",
+     "교육부"
+    ],
+    "summary": "안민석 경기교육감이 한 달 이상 이어진 교육장관 공백 사태를 조속히 해결할 지명을 촉구했습니다.",
+    "implication": "교육부 수장 공백에 따른 정책 혼란 속에서도 교사는 흔들리지 않고 학급 경영과 수업에 집중할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "전국 최초, 서울시교육청 「AX시대, 교사 개발자를 위한 문제 해결 안내서」 발간",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40R3BROEdlRWIyVkN3dExoSjg0cnl3dUpmLUF6Q1hTT21pY0pYem1OZVhxQmo4OFI2T2hmTTRZSkYzR3pDWDMyNXRUZDZlWDlyVGNr0gFTQVVfeXFMTjRHcFE4R2VFYjJWQ3d0TGhKODRyeXd1SmYtQXpDWFNPbWljSlh6bU5lWHFCajg4UjZPaGZNNFlKRjNHekNYMzI1dFRkNmVYOXJUY2s?oc=5",
+    "source": "세계타임즈",
+    "published": "2026-12-27",
+    "keyword": "AI교육",
+    "topic": "teacher",
+    "kind": null,
+    "entities": [
+     "서울시교육청"
+    ],
+    "summary": "서울시교육청이 전국 최초로 AI·DX 시대 교사 개발자를 위한 문제 해결 안내서를 발간했습니다.",
+    "implication": "디지털 도구를 활용해 자신만의 교육용 앱이나 자료를 손쉽게 제작하고 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "ai_digital",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "충북교육청, AI로 업무는 줄이고 수업은 다채롭게",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ga0tpWWVyc1BUa3NydGJBcXQxNGk0NjBWdVRzSWkwSENJUjNaLVItTFdoYk1SNnByeGQtYS1HaHdkZ085ejE4Y1BMWFpJNXJZeTBCWEU1NEY5V1HSAVNBVV95cUxQTWRQZ0t0UGdNaVYzb1VDSXVJbkVEU2NwdHpab0FOZ09HY0p5RW9ROHpLQnFpWmFyaXExY2VkRnl0VUVxcklQSEJnTmZrX2JIWnRJQQ?oc=5",
+    "source": "세계타임즈",
+    "published": "2026-12-26",
+    "keyword": "생성형AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충북교육청"
+    ],
+    "summary": "충북교육청이 인공지능을 활용해 교사의 행정 업무를 줄이고 수업의 다양성을 높이고 있다.",
+    "implication": "교사가 인공지능 도구를 활용해 행정 업무 시간을 줄이고 학생 맞춤형 수업 자료를 쉽게 제작할 수 있습니다.",
+    "ai": true,
+    "dup_of": "2026-12-26",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "The Economics of AI in Education: Parental Willingness to Pay in Low-Resource Settings",
+    "url": "https://doi.org/10.51244/ijrsi.2026.1312000117",
+    "source": "openalex",
+    "published": "2026-12-24",
+    "keyword": "edtech",
+    "topic": "personalized",
+    "kind": null,
+    "entities": [],
+    "summary": "케냐의 학부모 560명을 대상으로 한 설문조사를 통해 AI 학습 도구에 대한 지불 의사를 분석한 결과, 학교 지원 방식이 비용 부담을 완화하여 교육 격차 해소와 공평한 AI 보급에 기여함을 확인합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Antony Mbithi",
+    "pdf": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss12-pg1634-1658-202612_pdf.pdf",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "AI 교육의 경제학: 저자원 환경에서의 학부모 지불 의사 분석"
+   },
+   {
+    "n": 2,
+    "title": "The Rise of Intelligent Apprentices: Development of TVET-AI Model by Integrating Virtual Apprenticeship Paradigm for the Future of Technical Workforce",
+    "url": "https://doi.org/10.47772/ijriss.2026.1026edu0795",
+    "source": "openalex",
+    "published": "2026-12-25",
+    "keyword": "Connectivism",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 문헌 검토를 바탕으로 가상 도제 패러다임을 AI와 결합한 'TVET-AI 모델'을 개발하여 미래 기술 인력 양성을 위한 체계적이고 윤리적인 교육 생태계를 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Ramlee Mustapha, Regina Lambin 외 1명",
+    "pdf": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss26-pg10855-10872-202612_pdf.pdf",
+    "topic_rule": "literacy_ethics",
+    "topic_src": "ai",
+    "title_ko": "지능형 도제의 부상: 미래 기술 인력을 위한 가상 도제 패러다임 결합 TVET-AI 모델 개발"
+   },
+   {
+    "n": 3,
+    "title": "Implementing virtual reality in a learning resource centre: A case study of the world skill center, Bhubaneswar",
+    "url": "https://doi.org/10.18231/j.ijlsit.17563.1796120678",
+    "source": "openalex",
+    "published": "2026-12-24",
+    "keyword": "edtech",
+    "topic": "stem_ct",
+    "kind": null,
+    "entities": [],
+    "summary": "인도 직업훈련센터의 도서관 기반 가상현실(VR) 도입 사례를 분석한 이 연구는, VR 시뮬레이션이 학습자의 참여도와 복잡한 개념 이해도를 높여 직업교육의 몰입형 학습 환경 구축에 기여함을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Niranjan Mohapatra",
+    "pdf": "https://ijlsit.org/archive/volume/11/issue/4/article/28524/pdf",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "학습 자원 센터의 가상현실 구현: 부바네스바르 세계 기술 센터 사례 연구"
+   },
+   {
+    "n": 4,
+    "title": "การพัฒนานวัตกรรมการบริหารเชิงบูรณาการบนฐานระบบนิเวศการเรียนรู้ดิจิทัลสำหรับสถานศึกษาขั้นพื้นฐานในพื้นที่นวัตกรรมการศึกษา เพื่อส่งเสริมการเรียนรู้ตลอดชีวิตอย่างยั่งยืน",
+    "url": "https://so05.tci-thaijo.org/index.php/Kanchana-editor/article/view/291618",
+    "source": "openalex",
+    "published": "2026-12-21",
+    "keyword": "Connectivism",
+    "topic": "design_curric",
+    "kind": null,
+    "entities": [],
+    "summary": "본 논문은 혼합 연구 방법을 통해 디지털 학습 생태계 기반의 통합 관리 혁신 모형을 개발하고 현장 적용한 결과, 학교 경영 품질과 학생들의 지속 가능한 평생 학습 역량을 유의미하게 향상시킴을 입증합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Phumphakhawat Phumphongkhochasorn",
+    "pdf": "https://so05.tci-thaijo.org/index.php/Kanchana-editor/article/download/291618/191897",
+    "topic_src": "ai",
+    "title_ko": "지속 가능한 평생 학습 증진을 위한 교육 혁신 지역 내 기초 교육기관 디지털 학습 생태계 기반 통합 관리 혁신 모형 개발"
+   },
+   {
+    "n": 5,
+    "title": "Revitalizing Trumon kingdom’s civilizational values through ethno-pedagogy: a model for strengthening character education",
+    "url": "https://doi.org/10.29210/1202627036",
+    "source": "openalex",
+    "published": "2026-12-12",
+    "keyword": "CBCI",
+    "topic": "inclusion_sel",
+    "kind": null,
+    "entities": [],
+    "summary": "인도네시아 트루몬 왕국의 역사적 가치를 민족교육학적 모델로 재구성한 질적 사례연구를 통해 학생들의 품성 교육과 정체성 형성을 강화하는 문화 기반 품성 내면화 이론을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Sri Fitri Wahyuni, Sudarwan Danim",
+    "pdf": "https://jurnal.iicet.org/index.php/j-edu/article/download/7036/3395",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "민족교육학을 통한 트루몬 왕국 문명 가치 재생: 품성 교육 강화를 위한 모델"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "NVIDIA"
+    ],
+    "summary": "젠슨 황의 네모트론 전략은 고비용의 범용 AI 경쟁에서 벗어나 기업 맞춤형 특화 모델로 시장을 세분화하여 수익성을 극대화하는 전환점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "industry",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "Microsoft"
+    ],
+    "summary": "마이크로소프트의 이번 시도는 단순한 기능 업데이트를 넘어, 소프트웨어 개발 전 과정에서 AI가 생산을 주도하고 인간은 최종 감수만 하는 새로운 개발 표준을 제시할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "이번 클로드의 양자 위상수학 체계화는 AI가 단순한 연산을 넘어 복잡한 학술적 난제 해결과 검증의 주체로 도약했음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "GPU·데이터센터"
+    ],
+    "summary": "소프트뱅크의 데이터센터 상장 보류는 막대한 AI 인프라 투자 비용이 빅테크의 재무적 한계에 부딪히며 AI 생태계 전반의 자금 조달 방식에 제동이 걸리고 있음을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+    "source": "AI Times",
+    "published": "2026-12-26",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "이번 사건은 멀티모달 AI가 방대한 비정형 역사 데이터를 분석해 인간이 놓친 중대한 과학·안보적 사실을 발굴함으로써, 향후 다양한 전문 분야의 연구와 분석 패러다임을 혁신적으로 바꿀 것임을 보여줍니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2VwcURZRGpPMVhhVkFPNXcxYlFPOVhEa3RMcXVXeU1acGlGS2t0Q3ByaWg1R245YWdELW8tTmNtV2dySkhDMFZ0WGtYYm5PdC1mby1vQTBOYmFjNWdlRFFRS3JQaEEzV0ZDNXkyWGMtOGl5Sl94TU1HeVBObjk3WA?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-26",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "ChatGPT",
+     "Gemini",
+     "Anthropic",
+     "OpenAI",
+     "Google"
+    ],
+    "summary": "앤스로픽의 클로드가 급성장하며 오픈AI와 구글 중심의 AI 시장이 3강 체제로 재편되고, 향후 기술력과 사용자 경험을 둘러싼 경쟁이 더욱 치열해질 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "빗소리부터 천둥까지 말로 만든다 - 오픈AI, 챗GPT·코덱스에 사운드 생성",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjNElvVzd6OTl2dVczdzI5eUxxbi05UDRkOExMaS1CamljN20zeFhST2l0SGRmUEtOZl9zV0JLcml0LWZxR0tlWkpMTTg?oc=5",
+    "source": "한국AI부동산신문",
+    "published": "2026-12-26",
+    "keyword": "오픈AI",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI의 음향 생성 기능 도입은 단순 텍스트를 넘어 멀티모달 콘텐츠 제작의 패러다임을 혁신할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "오픈AI, 금융 전문가용 챗GPT에 ‘GPT-6.3 아스트라’ 적용…문서 검색과 오피스 연동 강화",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93bE1QWTQ1Z3k5dGp4ZDh6OVNkVG8xSlhuX3lwaE1MS25TZ1ZkbWI2ZE10RV9CdU4yLWd6Y3hBcDlXUm1OdUFjcEVqRFN4NHNEMzhjLUFxcWY4Z2NlU2NfaTNXdDFrdHBtV2VLVdIBcEFVX3lxTE1IWnJsZUlndkhBMFVCRmVrdlBnQUpZT1dQZmVIWUFUaVJVM1hocVNicDQ0RDF5WmNDT3BwRkpLd0EtcHNEcHZxRHBjdzZVY2trRlpWMXhsRWhNdWtjdnRkR05naUZqWUQzNE9BUUxWQ1A?oc=5",
+    "source": "한국미디어창업뉴스",
+    "published": "2026-12-26",
+    "keyword": "오픈AI",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI의 금융 전문 챗GPT 도입은 고성능 AI 모델의 버티컬 산업 특화와 실무 연동을 가속화하며 엔터프라이즈 AI 시장 경쟁을 본격화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "오픈AI의 크리스마스 선물…챗GPT·코덱스 사용 한도 이틀 연속 초기화",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzTlNSVFdtS0xuZ095Q2RzLThIdVByNl9ITUh3TE1TNUhJa0FPdlh0V1QtYUVUQkRSSjh6c3N6WGgxY2c3TzJPQ0YzVzlxVG9Pd0pxV1hJTFloRFZvUjY3TFBNbjZvMEhaU2NB?oc=5",
+    "source": "대한데일리",
+    "published": "2026-12-26",
+    "keyword": "오픈AI",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "생성형 AI"
+    ],
+    "summary": "오픈AI의 사용량 한도 초기화는 연말 트래픽 급증 속에서 사용자 경험을 유지하고 생성형 AI의 대중적 확산을 가속화하는 전략적 조치입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "챗GPT 검색 결과, 왜 사람마다 다를까",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE03X0RaN3pUY3VIU2FVby1tMHJhOTdKdFpIVDJNT1hzSkt1QzlpNUZFWHJNRG1HbXVPQ0ZEczhyblZ4bDNCbEo3T0ZB?oc=5",
+    "source": "뉴스N연합",
+    "published": "2026-12-26",
+    "keyword": "오픈AI",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "ChatGPT",
+     "개인화 학습",
+     "AI 검색"
+    ],
+    "summary": "챗GPT의 개인화된 검색 결과 제공은 사용자 맞춤형 정보 소비를 가속화하며 향후 AI 검색 시장의 경쟁 구도를 심화시킬 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "교육 현장의 생성형 AI 활용 확대와 기술·정책적 과제",
+  "threads": [
+   {
+    "title": "교육 현장의 생성형 AI 도입",
+    "body": "교육청과 지자체가 교직원을 위한 생성형 AI 도구와 활용 교육을 보급하며 맞춤형 수업 자료 제작을 지원하고 있습니다. 이와 함께 클로드 같은 AI 앱의 급성장에 따라 학생들의 개인정보 보호 설정 점검 필요성도 제기되고 있습니다.",
+    "refs": [
+     "edu-1",
+     "edu-4",
+     "edu-6"
+    ]
+   },
+   {
+    "title": "AI의 고도화와 교육적 적용",
+    "body": "오픈AI의 사운드 생성 등 멀티모달 기술이 고도화되면서 시청각 자료 제작의 폭이 넓어지고 있습니다. 이는 중랑구의 생성형 AI 안전교육 영상 제작 사례처럼 교실에서 다양한 시청각 자료로 활용될 수 있습니다.",
+    "refs": [
+     "edu-5",
+     "tech-7"
+    ]
+   }
+  ],
+  "classroom": "수업에 생성형 AI를 도입할 때 학생들이 개인정보 보호 설정을 스스로 점검하도록 지도하는 방안을 고민해 볼 수 있습니다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "e15a86014e55"
+ },
+ "enrich": {
+  "hash": "b56eccac6b51",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 8,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
