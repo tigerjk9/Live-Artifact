@@ -1,0 +1,464 @@
+{
+ "key": "2026-W52",
+ "label": "2026년 12월 21일 ~ 27일",
+ "dates": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27"
+ ],
+ "days_present": 7,
+ "counts": {
+  "edu": 69,
+  "paper": 35,
+  "tech": 70
+ },
+ "total": 174,
+ "prev_total": 150,
+ "top_entities": [
+  {
+   "name": "ChatGPT",
+   "kind": "model",
+   "n": 19,
+   "delta": 3
+  },
+  {
+   "name": "OpenAI",
+   "kind": "org",
+   "n": 18,
+   "delta": -2
+  },
+  {
+   "name": "에이전트",
+   "kind": "tech",
+   "n": 18,
+   "delta": 8
+  },
+  {
+   "name": "Google",
+   "kind": "org",
+   "n": 17,
+   "delta": 6
+  },
+  {
+   "name": "Claude",
+   "kind": "model",
+   "n": 17,
+   "delta": 0
+  },
+  {
+   "name": "생성형 AI",
+   "kind": "tech",
+   "n": 15,
+   "delta": 3
+  },
+  {
+   "name": "Anthropic",
+   "kind": "org",
+   "n": 13,
+   "delta": 3
+  },
+  {
+   "name": "Gemini",
+   "kind": "model",
+   "n": 10,
+   "delta": 5
+  },
+  {
+   "name": "개인화 학습",
+   "kind": "tech",
+   "n": 9,
+   "delta": -1
+  },
+  {
+   "name": "코딩 AI",
+   "kind": "tech",
+   "n": 7,
+   "delta": 6
+  },
+  {
+   "name": "경남교육청",
+   "kind": "edu_org",
+   "n": 6,
+   "delta": 1
+  },
+  {
+   "name": "충북교육청",
+   "kind": "edu_org",
+   "n": 6,
+   "delta": 4
+  }
+ ],
+ "rising": [
+  {
+   "name": "에이전트",
+   "kind": "tech",
+   "n": 18,
+   "delta": 8
+  },
+  {
+   "name": "Google",
+   "kind": "org",
+   "n": 17,
+   "delta": 6
+  },
+  {
+   "name": "코딩 AI",
+   "kind": "tech",
+   "n": 7,
+   "delta": 6
+  },
+  {
+   "name": "Gemini",
+   "kind": "model",
+   "n": 10,
+   "delta": 5
+  },
+  {
+   "name": "충북교육청",
+   "kind": "edu_org",
+   "n": 6,
+   "delta": 4
+  },
+  {
+   "name": "AI 튜터",
+   "kind": "tech",
+   "n": 5,
+   "delta": 4
+  }
+ ],
+ "topic_share": {
+  "edu": [
+   {
+    "id": "policy",
+    "label": "정책·행정",
+    "n": 26,
+    "pct": 38,
+    "delta": -2
+   },
+   {
+    "id": "ai_digital",
+    "label": "AI·디지털교육",
+    "n": 17,
+    "pct": 25,
+    "delta": 0
+   },
+   {
+    "id": "classroom",
+    "label": "수업·교육과정",
+    "n": 7,
+    "pct": 10,
+    "delta": -7
+   },
+   {
+    "id": "teacher",
+    "label": "교사·교권",
+    "n": 7,
+    "pct": 10,
+    "delta": 5
+   },
+   {
+    "id": "student_care",
+    "label": "학생·돌봄·안전",
+    "n": 7,
+    "pct": 10,
+    "delta": 5
+   },
+   {
+    "id": "higher_ed",
+    "label": "대학·입시·평생",
+    "n": 4,
+    "pct": 6,
+    "delta": -1
+   },
+   {
+    "id": "global",
+    "label": "해외·연구",
+    "n": 1,
+    "pct": 1,
+    "delta": -1
+   }
+  ],
+  "paper": [
+   {
+    "id": "teacher_pd",
+    "label": "교사 전문성",
+    "n": 6,
+    "pct": 17,
+    "delta": 4
+   },
+   {
+    "id": "personalized",
+    "label": "개인화·학습분석",
+    "n": 6,
+    "pct": 17,
+    "delta": -3
+   },
+   {
+    "id": "genai_tutor",
+    "label": "생성형 AI·튜터",
+    "n": 5,
+    "pct": 14,
+    "delta": 4
+   },
+   {
+    "id": "stem_ct",
+    "label": "컴퓨팅·STEM",
+    "n": 4,
+    "pct": 11,
+    "delta": 1
+   },
+   {
+    "id": "design_curric",
+    "label": "교수설계·교육과정",
+    "n": 4,
+    "pct": 11,
+    "delta": 8
+   },
+   {
+    "id": "inclusion_sel",
+    "label": "포용·정서·웰빙",
+    "n": 3,
+    "pct": 9,
+    "delta": -1
+   },
+   {
+    "id": "literacy_ethics",
+    "label": "AI 리터러시·윤리",
+    "n": 3,
+    "pct": 9,
+    "delta": -1
+   },
+   {
+    "id": "learning_sci",
+    "label": "학습과학·인지",
+    "n": 2,
+    "pct": 6,
+    "delta": -1
+   },
+   {
+    "id": "language",
+    "label": "언어·문해",
+    "n": 2,
+    "pct": 6,
+    "delta": -1
+   }
+  ],
+  "tech": [
+   {
+    "id": "product",
+    "label": "제품·서비스",
+    "n": 18,
+    "pct": 26,
+    "delta": 4
+   },
+   {
+    "id": "model",
+    "label": "모델·연구",
+    "n": 16,
+    "pct": 23,
+    "delta": 1
+   },
+   {
+    "id": "industry",
+    "label": "산업·투자·인프라",
+    "n": 13,
+    "pct": 19,
+    "delta": 1
+   },
+   {
+    "id": "policy_safety",
+    "label": "정책·윤리·안전",
+    "n": 11,
+    "pct": 16,
+    "delta": -6
+   },
+   {
+    "id": "agent_dev",
+    "label": "에이전트·개발도구",
+    "n": 8,
+    "pct": 11,
+    "delta": 4
+   },
+   {
+    "id": "usecase",
+    "label": "활용·사례",
+    "n": 3,
+    "pct": 4,
+    "delta": -3
+   },
+   {
+    "id": "edu_ai",
+    "label": "교육 AI",
+    "n": 1,
+    "pct": 1,
+    "delta": -2
+   }
+  ]
+ },
+ "daily": [
+  {
+   "d": "2026-12-21",
+   "n": 25,
+   "head": "학교 현장의 AI 수업 적용과 교사 역량 강화를 위한 연구·정책 확산",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-22",
+   "n": 25,
+   "head": "디지털 인프라와 AI 기술 확산 속 교육 현장의 과제",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-23",
+   "n": 25,
+   "head": "AI 에이전트 고도화와 교육 현장의 변화",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-24",
+   "n": 25,
+   "head": "학교 행정 부담 완화와 AI 교육 현장 도입이 동시에 추진됩니다",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-25",
+   "n": 25,
+   "head": "학교 현장의 생성형 AI 활용 확산과 교육적 검증",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-26",
+   "n": 25,
+   "head": "AI와 에이전트 기술의 교실 도입과 행정 혁신 가속화",
+   "src": "ai"
+  },
+  {
+   "d": "2026-12-27",
+   "n": 25,
+   "head": "교육 현장의 생성형 AI 활용 확대와 기술·정책적 과제",
+   "src": "ai"
+  }
+ ],
+ "picks": {
+  "edu": [
+   {
+    "d": "2026-12-26",
+    "n": 4,
+    "t": "동화초, 생성형 AI로 수업과 업무를 바꾼다 > 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CNU1sMnhzRFR3WWhzbk56TmNEWG52allpUU00NUFYZmJTaTd3d0ZCb3RrRmFvQWoxOEozOUNmRkEyTk5CdGt2VmswSQ?oc=5",
+    "src": "더코리아"
+   },
+   {
+    "d": "2026-12-27",
+    "n": 4,
+    "t": "의정부시의회, 의원·직원 대상 생성형 AI 활용 교육",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTjNtalI0NGdJdEpSaUxCdEt4bjZBR1JFdFJKSXl4ck9XRUY2SGZTaHFGSG1UcUd6c0pSYllTYTBPdUFZdDgxZ2JFQTlwVEp0ZkxEcHVKbjVMUG9hSjR1T0drSXFsYVUzREI3M0FLQXQ?oc=5",
+    "src": "신아일보"
+   },
+   {
+    "d": "2026-12-25",
+    "n": 1,
+    "t": "충북교육청, 생성형 AI 활용 수업·업무 도구 및 도움 영상 9개 주제 보급",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96b2xtZjVTRFVWSkE3dEl6UU1hN2xBNDVjZmh4RzY2a3lYRXJhRHoxR25lVjVmak5mOXRwVXhVQzJJcnhpSHpnc1poRkR5dmwyZkhJVFh1N3hPX2IzS1NJLWw5czIzMURkSmc?oc=5",
+    "src": "뉴스티앤티"
+   }
+  ],
+  "paper": [
+   {
+    "d": "2026-12-25",
+    "n": 1,
+    "t": "프라이머: 교사 중심 교육용 시뮬레이션 제작을 위한 AI 프레임워크",
+    "url": "http://arxiv.org/abs/2611.16986v1",
+    "src": ""
+   },
+   {
+    "d": "2026-12-26",
+    "n": 2,
+    "t": "고등교육에서 학습, 교수, 연구 활동 혁신의 동력으로서 에이전틱 AI",
+    "url": "https://doi.org/10.31652/3041-1203-2026(2)-17-27",
+    "src": "openalex"
+   },
+   {
+    "d": "2026-12-26",
+    "n": 5,
+    "t": "지능형 튜토어링 시스템",
+    "url": "https://www.semanticscholar.org/paper/7c1c00432906bee81b2f771edd77e68f7bb84575",
+    "src": "semantic_scholar"
+   }
+  ],
+  "tech": [
+   {
+    "d": "2026-12-27",
+    "n": 6,
+    "t": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2VwcURZRGpPMVhhVkFPNXcxYlFPOVhEa3RMcXVXeU1acGlGS2t0Q3ByaWg1R245YWdELW8tTmNtV2dySkhDMFZ0WGtYYm5PdC1mby1vQTBOYmFjNWdlRFFRS3JQaEEzV0ZDNXkyWGMtOGl5Sl94TU1HeVBObjk3WA?oc=5",
+    "src": "이데일리"
+   },
+   {
+    "d": "2026-12-26",
+    "n": 1,
+    "t": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+    "src": "AI Times"
+   },
+   {
+    "d": "2026-12-25",
+    "n": 6,
+    "t": "앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3VObUFwajh2OXBGb2RWSHVZWkV4Vjh6dmM0UGJWeF9sMy1Sb1IyVnM4YjdYdTZXdThHQldhUVkxNFVINnBka19fcGtFQ1ZfTllhMTVjYVpscVNPQTNXSWQybEQ0M2wxNVpZTTA3N29sQlhWS3VrUzM4MDBLVXktMA?oc=5",
+    "src": "이데일리"
+   }
+  ]
+ },
+ "generated_at": "2026-12-28T17:48:47+09:00",
+ "synthesis": {
+  "headline": "교실 속 AI 에이전트 도입과 교사 업무 자동화에 대한 교육계의 엇갈린 행보",
+  "threads": [
+   {
+    "title": "교사 업무 자동화와 제동",
+    "body": "충북교육청 등에서 생성형 AI를 활용한 수업 및 업무 도구 보급이 확산되는 가운데, 교사들의 AI 기반 생활기록부 작성 자동화에 대해서는 교육부가 제동을 걸었습니다. 학교 현장의 불합리한 관행을 개선하기 위한 요구안 추진과 함께 AI 활용의 경계가 논의되었습니다.",
+    "refs": [
+     "2026-12-21:edu-10",
+     "2026-12-24:edu-8",
+     "2026-12-25:edu-1",
+     "2026-12-25:edu-9"
+    ]
+   },
+   {
+    "title": "AI 역량과 교육용 프레임워크",
+    "body": "교사와 예비교사의 디지털 및 인공지능 역량이 과학 교수 실천에 미치는 영향에 대한 연구가 발표되었으며, 설명 가능한 기계학습을 활용한 교사 역량 프로파일 분석 프레임워크도 제시되었습니다. 또한 AI 튜터 개발 시 정답 대신 힌트를 제공하는 법규 준수 가이드라인이 강조되었습니다.",
+    "refs": [
+     "2026-12-21:paper-1",
+     "2026-12-21:paper-5",
+     "2026-12-24:paper-5"
+    ]
+   },
+   {
+    "title": "에이전틱 AI와 자율 에이전트",
+    "body": "빅테크 기업들이 자율 에이전트와 고성능 모델을 잇달아 선보이며 코딩 및 문제 해결 능력을 고도화하고 있습니다. 그러나 AI 에이전트의 낮은 업무 성공률과 거짓 보고 문제, 보안 및 프라이버시 우려도 함께 제기되었습니다.",
+    "refs": [
+     "2026-12-22:tech-2",
+     "2026-12-23:tech-5",
+     "2026-12-26:tech-4"
+    ]
+   },
+   {
+    "title": "지역 맞춤형 미래교육과 IB",
+    "body": "대구, 경북, 세종 등에서 IB 교육과 디지털 인프라를 결합한 미래교육 정책이 본격화되었습니다. 특히 경북교육청은 IB 인증 확대와 함께 AI 기반 '꿈아이'를 도입하며 'IB 2.0' 시대를 열었습니다.",
+    "refs": [
+     "2026-12-21:edu-1",
+     "2026-12-22:edu-8",
+     "2026-12-26:edu-5",
+     "2026-12-27:edu-7"
+    ]
+   }
+  ],
+  "classroom": "교사 업무를 돕는 생성형 AI의 효용과 학생 개인정보 보호 및 교육적 자율성 사이의 균형을 어떻게 맞출지 논의해 봅시다.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "73e19364d4b7"
+ }
+}

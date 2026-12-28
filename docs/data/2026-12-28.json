@@ -1,0 +1,511 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T17:48:37+09:00",
+ "sections": {
+  "edu": [
+   {
+    "n": 1,
+    "title": "[전재학 칼럼] 2027년, 이재명 정부가 진정으로 교육을 살리려면",
+    "url": "https://www.edpl.co.kr/news/articleView.html?idxno=22415",
+    "source": "교육플러스",
+    "published": "2026-12-27",
+    "keyword": "",
+    "topic": "policy",
+    "kind": "opinion",
+    "entities": [
+     "수능·대입"
+    ],
+    "summary": "한국 교육의 근본적인 문제인 입시 경쟁과 대학 서열화를 해체하고 공동체 안전망 구축을 위한 개혁이 필요합니다.",
+    "implication": "경쟁 중심의 수업에서 벗어나 학생 간 격차를 줄이고 관계와 존엄을 회복하는 협력 학습을 시도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "higher_ed",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "대전시교육청, IB 교육 기반 ‘D-KB 미래교육 모델’ 개발 추진",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZnNkYldhU3d1alhZUllZTUF3dXBjOE5sTUxjbjVxMVNKSDJqTlVKdExFVmh4ZnhSTUtFWWZlT3Rnb2x2MS1XT3c1alVsUy01djB6TVBiMnZuZ3BFc0NuSllrQWQzcWJma1pkUTNR?oc=5",
+    "source": "뉴스홈(newshome)",
+    "published": "2026-12-28",
+    "keyword": "교육혁신",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "대전시교육청",
+     "IB"
+    ],
+    "summary": "대전시교육청이 IB 교육을 기반으로 한 ‘D-KB 미래교육 모델’ 개발을 추진합니다.",
+    "implication": "탐구 중심 수업과 논·서술형 평가 설계를 통해 학생들의 비판적 사고력을 기를 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "충북교육청, 생성형 AI 활용 업무 도구·도움 영상 보급",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sNXNWb2hnMGpfUkJzWEZmZ3RmajNDZy1JdTdiN2h0ZFljLVJyak9QZ0Y1M19iSTV4RWJvUGVmR21FZEJrOEQ4TVBnY1pqRTB3TzBucHd5SEJWMi1lbXRqdG5mTkt6bnRPTXlF?oc=5",
+    "source": "BBS불교방송",
+    "published": "2026-12-27",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "충북교육청",
+     "생성형 AI"
+    ],
+    "summary": "충북교육청이 생성형 AI를 활용한 업무 도구와 도움 영상을 제작하여 보급했습니다.",
+    "implication": "교사들이 행정 업무 효율화를 통해 확보한 시간을 수업 준비에 집중할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "경남교육청, ‘책임·상생·미래교육’ 학교 교육과정에 담는다",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51ZXRlRGFqZ2dUc3h0ejFZLTZWOGx5bzE4SDJmYThVYU5fUEhTVGs5M042T2tzcm5xTlZ6ejhEUkFydkdIcDBSMXpDWWFZMmhDVVcxLVp1RUJXX2hmMEZxbXUxaw?oc=5",
+    "source": "대한민국교육신문",
+    "published": "2026-12-27",
+    "keyword": "교육정책",
+    "topic": "classroom",
+    "kind": null,
+    "entities": [
+     "경남교육청"
+    ],
+    "summary": "경남교육청이 책임, 상생, 미래교육의 가치를 학교 교육과정에 반영하여 운영할 계획입니다.",
+    "implication": "교사들은 핵심 가치를 바탕으로 학생 맞춤형 미래 역량 강화 수업을 디자인할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "대전시교육청, AI교육 시대 핵심 디지털 인프라 기반 마련",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCUWNPdkRHeVlnSDJfTzBuX3ZsLWh4a1hzVk15T1RyZjFKRVp6RTNaeDlLOEFFemx0YzV6dGYxMlliUFhYcHFDR1BnN1BzTk1ZWnVtRExMeHZBODBzTzVWTUVPWQ?oc=5",
+    "source": "대한민국교육신문",
+    "published": "2026-12-27",
+    "keyword": "AI디지털도구",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 AI 교육 시대에 대응하기 위한 핵심 디지털 인프라 기반을 마련했습니다.",
+    "implication": "향상된 디지털 인프라를 활용하여 교실에서 더욱 안정적이고 다양한 AI 기반 수업을 진행할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "[과학 논구술] 2028 물리 논구술 대비 – 2015/2022 개정 교육과정 비교분석1",
+    "url": "https://www.veritas-a.com/news/articleView.html?idxno=644970",
+    "source": "베리타스알파",
+    "published": "2026-12-28",
+    "keyword": "",
+    "topic": "higher_ed",
+    "kind": null,
+    "entities": [
+     "수능·대입"
+    ],
+    "summary": "2028학년도 대입 물리 논구술 대비를 위해 2015 및 2022 개정 교육과정의 물리학 관련 과목과 내용 요소를 비교 분석합니다.",
+    "implication": "2022 개정 교육과정에 따른 과목 및 내용 요소의 변화를 파악하여 변화된 대입 물리 논구술에 효율적으로 대비할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "\"AI시대 우리아이들 미래교육!\" 도성훈 인천교육감의 '읽걷쓰'X안민석 경기도교육감의 'RAS' 손잡았다",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa0hLNXJWa0xmdW9XWTZrQkloaEpoQjRwbG5ROHNEZGloVEdybDNjOUVwSjJ0cTlwYy1RQjRuSHFYRV9kdzRvN2VsOUZ3WmFvTTZqZ3RSeFNXVkR0OUloQUw5UjdYYXZlZU5qTGRKVlYxUVVrRURCMkYxVHVBTmZ2cUtoR2pTcW1nWEg0?oc=5",
+    "source": "조선일보",
+    "published": "2026-12-27",
+    "keyword": "인공지능교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "인천시교육청",
+     "경기도교육청"
+    ],
+    "summary": "인천의 '읽걷쓰'와 경기도의 'RAS'가 협력하여 AI 시대에 맞춘 미래교육을 추진합니다.",
+    "implication": "인문적 소질과 디지털 역량을 융합한 독서·토론 기반 수업을 교실에서 시도할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "classroom",
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "대전시교육청, 선생님이 만드는 인공지능(AI) 교과서로 미래교육을 열다",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44ajNDR3loWjhyLTl5bmliSFVLQUo5ZXdnVnJkMjlFWFozbXkzUW1zREs0OWdJeThiQ25qeHdITnlJS1Ytai1OQlVHeVlHcmhTWHA5TEFlNUZHR29iRnlUQXliRQ?oc=5",
+    "source": "대한민국교육신문",
+    "published": "2026-12-27",
+    "keyword": "AI교육",
+    "topic": "ai_digital",
+    "kind": null,
+    "entities": [
+     "대전시교육청"
+    ],
+    "summary": "대전시교육청이 교사가 직접 제작하는 AI 교과서를 도입해 미래교육을 추진합니다.",
+    "implication": "교사가 수업 목적에 맞게 인공지능 교과서를 직접 만들어 학생 지에 활용할 수 있습니다.",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "[아침논단] 교원양성대학총장협의회 프레지던트 서밋 (김성규 진주교육대학교 총장)",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVXBIN0x4bUFwMzBEa2FIQW9tUjFPN29jYWtLV0Rwa2FQdUtYb0RGSkFidUJLcmRRaGpEVEFfc0taaGJva3RwMXlvekFiZ0NleVg2WXdLZkk4SF95UWdhTmcyTUV4VnhpWk1B?oc=5",
+    "source": "경남일보",
+    "published": "2026-12-27",
+    "keyword": "AI디지털교육",
+    "topic": "teacher",
+    "kind": "opinion",
+    "entities": [],
+    "summary": "김성규 진주교대 총장이 교원양성대학총장협의회 프레지던트 서밋에 대한 아침논단을 기고했습니다.",
+    "implication": "총장협의회의 논의 결과를 바탕으로 변화하는 교육 정책의 흐름을 파악하고 수업에 적용할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "강원도교육청, 학생의 목소리를 교육정책으로! 2027년 ‘강원도 청소년의회’ 출범… 학생자치 대폭 확대",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xRDk2VTBQQXdqTWdXamhzQmMyMWhlV0RDOWJTOElJNFZxUy1fU1Y2TVBycURpLXNPVHViUnRoTGRlclNwTFVFYXhuWXVvdzcxVTNXaHpGa2xyRUVIbHdObThPdw?oc=5",
+    "source": "대한민국교육신문",
+    "published": "2026-12-27",
+    "keyword": "교육정책",
+    "topic": "student_care",
+    "kind": null,
+    "entities": [
+     "강원교육청"
+    ],
+    "summary": "강원도교육청이 학생 자치 확대를 위해 2027년 '강원도 청소년의회'를 출범합니다.",
+    "implication": "교실에서 민주주의와 토론 과정을 직접 경험하는 수업을 설계할 수 있습니다.",
+    "ai": true,
+    "topic_rule": "policy",
+    "topic_src": "ai"
+   }
+  ],
+  "paper": [
+   {
+    "n": 1,
+    "title": "A Review of Artificial Intelligence in K-12 Education",
+    "url": "https://www.semanticscholar.org/paper/13b6a5b49b105535a3ad338a4589a303ec2adb82",
+    "source": "semantic_scholar",
+    "published": "",
+    "keyword": "K-12 education",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 2010년부터 2023년까지의 체계적 문헌들을 종합하여 K-12 교육에서의 인공지능 활용에 따른 기회와 과제를 분석하고, 교육적 성과 향상을 위한 방향을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Antoine Azzam, Tendai Charles",
+    "pdf": "https://www.scirp.org/pdf/ojapps2024148_102312589.pdf",
+    "topic_rule": "design_curric",
+    "topic_src": "ai",
+    "title_ko": "K-12 교육에서의 인공지능 활용 동향 검토"
+   },
+   {
+    "n": 2,
+    "title": "Embedding Social-Emotional Learning in Pedagogy: Effects on Social Harmony among Primary School Children",
+    "url": "https://doi.org/10.71257/jse.v3i2.6180",
+    "source": "openalex",
+    "published": "2026-12-25",
+    "keyword": "SEL education",
+    "topic": "inclusion_sel",
+    "kind": null,
+    "entities": [],
+    "summary": "초등학생의 사회적 조화를 증진하기 위해 교수법에 사회정서학습(SEL)을 통합 적용한 결과, 내적 조화와 공감 능력이 향상되어 시간 제약이 큰 학교 시스템에서 기존 교육 방식을 개선하는 효과적인 대안이 됨을 입증합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Javeria Azam, Muhammad Athar Hussain",
+    "pdf": "https://journals.uol.edu.pk/jse/article/download/6180/2578",
+    "topic_src": "ai",
+    "title_ko": "교수법에 사회정서학습 통합: 초등학생 간 사회적 조화에 미치는 영향"
+   },
+   {
+    "n": 3,
+    "title": "K-12 Leaders' Perspectives on the Implications of Artificial Intelligence for the Work of K-12 Educators",
+    "url": "http://dx.doi.org/10.1007/s44217-026-01209-2",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "K-12 education",
+    "topic": "teacher_pd",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 교육 지도자들을 대상으로 한 인터뷰를 통해 인공지능이 K-12 교육자의 업무 환경과 실무에 미치는 잠재적 영향과 수용성을 분석하여 교육 분야에서의 AI 활용 방안을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Raffaella Borasi, Patricia Vaughan-Brogan 외 1명",
+    "pdf": "http://dx.doi.org/10.1007/s44217-026-01209-2",
+    "topic_src": "ai",
+    "title_ko": "K-12 교육자의 업무에 미치는 인공지능의 시사점에 대한 교육 지도자들의 관점"
+   },
+   {
+    "n": 4,
+    "title": "Exploring Teachers' Views on Student Assessment Literacy",
+    "url": "http://dx.doi.org/10.1080/0969594X.2026.2687495",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "",
+    "topic": "assessment",
+    "kind": null,
+    "entities": [],
+    "summary": "본 연구는 반구조화된 인터뷰와 주제 분석을 통해 고등학교 교사 10명이 인식하는 학생 평가 소양의 개념을 탐색하고 기존 프레임워크를 정교화하여 향후 교육 연구와 교실 수업 실천에 중요한 시사점을 제공합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "C. Hannigan, D. Alonzo",
+    "pdf": "http://dx.doi.org/10.1080/0969594X.2026.2687495",
+    "topic_rule": "literacy_ethics",
+    "topic_src": "ai",
+    "title_ko": "학생 평가 소양에 대한 교사들의 인식 탐색"
+   },
+   {
+    "n": 5,
+    "title": "Transforming Policy and Practice through AI-Driven Educational Leadership",
+    "url": "http://doi.org/10.4018/979-8-3373-4908-4",
+    "source": "eric",
+    "published": "2026-01-01",
+    "keyword": "educational AI",
+    "topic": "genai_tutor",
+    "kind": null,
+    "entities": [],
+    "summary": "이 논문은 인공지능 기반의 통찰력을 활용해 교육 정책과 행정을 혁신함으로써, 교육 리더들이 더욱 포용적이고 공정한 의사결정을 내릴 수 있도록 지원하는 미래 지향적 리더십 모델을 제시합니다.",
+    "implication": "",
+    "ai": true,
+    "authors": "Areej ElSayary, Editor 외 4명",
+    "pdf": "http://doi.org/10.4018/979-8-3373-4908-4",
+    "title_ko": "AI 기반 교육 리더십을 통한 정책과 실천의 전환"
+   }
+  ],
+  "tech": [
+   {
+    "n": 1,
+    "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218894",
+    "source": "AI Times",
+    "published": "2026-12-27",
+    "keyword": "",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "NVIDIA",
+     "코딩 AI"
+    ],
+    "summary": "엔비디아의 3D 제작 도구 공개는 AI 기반 콘텐츠 생성이 게임과 메타버스 산업의 제작 공정을 혁신적으로 단축하는 기점이 될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "agent_dev",
+    "topic_src": "ai"
+   },
+   {
+    "n": 2,
+    "title": "[북한 암호화폐 해킹, AI·사회공학 결합…FBI \"피해 4억 달러 이상\"] 해커들은 구글의 제미나이(Gemini), 앤스로픽의 클로드(Claude), 오픈AI의 챗GPT, xAI의 그록(Grok) 등 미국 기업이 개발한 다양한 AI 도구를 사용",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5JNEg1czNkX1dBeHhJUmdMS2V2S21fcHh2SGRqaHVOb2FFbV9aa0NFS05Dd1JYak82bjRxY0Z3aGg?oc=5",
+    "source": "AI넷",
+    "published": "2026-12-27",
+    "keyword": "구글",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Google",
+     "Gemini",
+     "Anthropic",
+     "Claude",
+     "OpenAI",
+     "ChatGPT",
+     "xAI",
+     "생성형 AI"
+    ],
+    "summary": "북한 해커들의 미국 생성형 AI 악용은 향후 AI 모델에 대한 강력한 보안 가이드라인과 철저한 오남용 방지 대책 마련을 더욱 촉진할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 3,
+    "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+    "source": "AI Times",
+    "published": "2026-12-27",
+    "keyword": "",
+    "topic": "model",
+    "kind": null,
+    "entities": [
+     "Claude"
+    ],
+    "summary": "모든 주요 AI가 스스로 성능을 개선하는 자기개선 단계에 진입함에 따라, 향후 기술 발전 속도가 인간의 개입 없이 기하급수적으로 가속화될 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 4,
+    "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218898",
+    "source": "AI Times",
+    "published": "2026-12-27",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "Claude",
+     "AI 안전·규제"
+    ],
+    "summary": "이슈 중심의 과장된 AI 안전성 논쟁보다는 실질적인 기술 성능과 한계에 집중해야 AI 산업이 건전하게 성장할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "model",
+    "topic_src": "ai"
+   },
+   {
+    "n": 5,
+    "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+    "source": "AI Times",
+    "published": "2026-12-27",
+    "keyword": "",
+    "topic": "policy_safety",
+    "kind": null,
+    "entities": [
+     "생성형 AI"
+    ],
+    "summary": "생성형 AI의 환각 현상으로 인한 가짜 논문 인용 급증은 학술 생태계의 신뢰를 무너뜨리며, 향후 AI 검증 기술 도입과 인용 윤리 규제의 강화로 이어질 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 6,
+    "title": "엔비디아·오픈AI·마이크로소프트 AI 에이전트 상호운용성 추진",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzEwdUZFcERIOW9RdDVwdzA3TFFrTE9RNC1xRDhsNXZGR3lGNncwanJ2SG56TU0yY3FhVi01aTl3c0xsM05zWDNnalIzZlhxVTZMSGhFYUlBeU9hc3o5UUthd3ozaWFyU3JaRVgzSUt2VlRuZE5SUXFFM2d3Uk9wV2UwMkRnaS1S?oc=5",
+    "source": "FinanceFeeds",
+    "published": "2026-12-27",
+    "keyword": "오픈AI",
+    "topic": "agent_dev",
+    "kind": null,
+    "entities": [
+     "NVIDIA",
+     "OpenAI",
+     "Microsoft",
+     "에이전트"
+    ],
+    "summary": "주요 빅테크 기업들의 AI 에이전트 상호운용성 추진은 폐쇄적 생태계를 넘어선 표준화와 협업을 가속화하여 실질적인 AI 대중화 시대를 앞당길 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "industry",
+    "topic_src": "ai"
+   },
+   {
+    "n": 7,
+    "title": "빅테크, ‘프롬프트 없는 AI’ 경쟁…MS·메타·오픈AI·구글 격돌",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yc3Y0emRwZmRSMkRKZHJFLUw4bWZsajIzRVBLa2lNOVI4dVpNSmZWRnZkNE1TX3dGM3BiVTgyakVfUzUxdnRaZUk2REc3NTZCc2lpeFV3d0ZEQmExbFlFTVE2OXk?oc=5",
+    "source": "위런치",
+    "published": "2026-12-28",
+    "keyword": "구글",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "Microsoft",
+     "Meta",
+     "OpenAI",
+     "Google"
+    ],
+    "summary": "빅테크의 프롬프트 없는 AI 경쟁은 사용자 경험을 수동적 입력에서 능동적 예측으로 전환하여 AI 대중화를 가속화할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 8,
+    "title": "오픈AI 사장 \"내년 상장 가장 유력\"…챗GPT 주간 이용자 12억명",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlI2c1UtZUVBQnhyaVR6aTJlanlwTjNOTnh6eE9zR3ZWOTRXYlRLOFh6a2tTelZLV2FQX25nRV90NUNETE9XQzl4V2JRZlgweUFMeGMyeGg4ZnN0ckQ1TmVSTFc0Y2RaQmZsX21oZ3lyRXhDQXNPY00zT1g4aHJvQlR3?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-27",
+    "keyword": "GPT",
+    "topic": "industry",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "summary": "오픈AI의 내년 상장 추진과 압도적인 사용자 지표는 AI 산업이 거대 자본을 바탕으로 본격적인 수익화와 시장 재편 단계로 진입함을 시사합니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   },
+   {
+    "n": 9,
+    "title": "오픈AI 챗GPT 검색, 메모리 꺼도 위치·맞춤 지침·연결 앱이 결과를 바꾼다",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hZjZHbmNEV0JxSFdzUWNTeGxpWHJXRjMxVVNqSXgzMU1yRzVlSjh2blNsZEh2dmJDVG5zMmV1am4wVVFpblNqNVFJUzVCM1d5dktDM01R?oc=5",
+    "source": "위키트리",
+    "published": "2026-12-27",
+    "keyword": "GPT",
+    "topic": "product",
+    "kind": null,
+    "entities": [
+     "OpenAI",
+     "ChatGPT",
+     "개인화 학습"
+    ],
+    "summary": "오픈AI의 검색 결과 맞춤화는 사용자 편의를 높이는 동시에, 보이지 않는 개인화 변수들로 인해 정보의 객관성과 투명성 검증이 새로운 과제로 부상할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_src": "ai"
+   },
+   {
+    "n": 10,
+    "title": "테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218900",
+    "source": "AI Times",
+    "published": "2026-12-27",
+    "keyword": "",
+    "topic": "usecase",
+    "kind": null,
+    "entities": [
+     "xAI",
+     "생성형 AI"
+    ],
+    "summary": "테슬라의 FSD 음성 제어 도입은 생성형 AI가 물리적 자율주행 인터페이스와 결합하여 모빌리티 사용성의 패러다임을 전환할 것입니다.",
+    "implication": "",
+    "ai": true,
+    "topic_rule": "product",
+    "topic_src": "ai"
+   }
+  ]
+ },
+ "fallback": {},
+ "notes": {},
+ "synthesis": {
+  "headline": "AI 인프라 확충과 교사 맞춤형 활용이 교육 현장 전반으로 확산",
+  "threads": [
+   {
+    "title": "행정과 수업의 AI 전환",
+    "body": "충북교육청이 생성형 AI 활용 업무 도구를 보급하여 교사의 행정 부담을 줄이는 동시에, 대전시교육청은 교사가 직접 제작하는 AI 교과서를 도입합니다. 이처럼 교육청의 인프라 지원과 교사의 직접 참여는 교실 내 AI 기반 수업 환경을 빠르게 조성하고 있습니다.",
+    "refs": [
+     "edu-3",
+     "edu-5",
+     "edu-8",
+     "paper-3"
+    ]
+   },
+   {
+    "title": "AI 역량 강화와 기술 신뢰",
+    "body": "인천과 경기도교육청이 독서·토론과 디지털 역량을 융합한 미래교육을 추진하는 가운데, 학술 생태계에서는 AI의 가짜 논문 인용 문제 등 신뢰성 검증 과제가 대두되고 있습니다. 따라서 학교 현장에서는 학생들에게 기술 수용과 함께 비판적 사고력을 기르는 교육이 중요해지고 있습니다.",
+    "refs": [
+     "edu-2",
+     "edu-7",
+     "paper-1",
+     "tech-5"
+    ]
+   }
+  ],
+  "classroom": "교실에서 AI 도구를 활용할 때, 편리함 뒤에 숨겨진 정보의 정확성을 비판적으로 검토하는 활동을 함께 설계해 보면 어떨까요.",
+  "model": "gemini-3.5-flash-lite",
+  "items_hash": "44af3a77d8df"
+ },
+ "enrich": {
+  "hash": "fd1bab88e8ee",
+  "model": "gemini-3.5-flash-lite",
+  "topics": 13,
+  "title_ko": 5,
+  "summaries": 0
+ }
+}
